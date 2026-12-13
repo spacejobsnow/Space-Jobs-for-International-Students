@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "52 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, HawkEye 360, Relativity Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "52 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), HawkEye 360, E-Space, Relativity Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**52 open at 18 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, HawkEye 360, Relativity Space. Updated 13 Dec 2026.**
+**52 open at 18 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), HawkEye 360, E-Space, Relativity Space. Updated 13 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

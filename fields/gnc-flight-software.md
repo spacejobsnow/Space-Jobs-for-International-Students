@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC space jobs open to international students (US)"
-description: "69 open flight software and gnc roles at US space companies (E-Space, Relativity Space, Intuitive Machines, Loft Orbital, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "69 open flight software and gnc roles at US space companies (E-Space, Relativity Space, Intuitive Machines, Amazon Leo, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Flight software and GNC space jobs open to international students (US)
 
-**69 open at 20 companies, most at E-Space, Relativity Space, Intuitive Machines, Loft Orbital, Amazon Leo. Updated 13 Dec 2026.**
+**69 open at 20 companies, most at E-Space, Relativity Space, Intuitive Machines, Amazon Leo, Loft Orbital. Updated 13 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
