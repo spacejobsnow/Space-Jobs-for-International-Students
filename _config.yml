@@ -1,0 +1,11 @@
+title: Space Jobs and Internships for International Students (US)
+description: US space and aerospace jobs and internships whose posting states no US citizenship, export-control or clearance requirement, updated daily by SpaceJobs.Now.
+theme: jekyll-theme-primer
+url: https://spacejobsnow.github.io
+baseurl: /Space-Jobs-for-International-Students
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - scripts
