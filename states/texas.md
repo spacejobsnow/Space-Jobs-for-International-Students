@@ -5,7 +5,7 @@ description: "282 open space roles in Texas (AST SpaceMobile, Intuitive Machines
 
 # Space jobs in Texas open to international students
 
-**282 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems. Updated 13 Dec 2026.**
+**282 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems. Updated 14 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -146,8 +146,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Mechanisms Technician 3rd shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-3rd-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 2nd shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 1st shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-1st-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
-| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list) | Cedar Park, TX |  | Oct 20 |
+| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **Firefly Aerospace** | [Technical Project Manager II-GSE](https://spacejobs.now/jobs/firefly-aerospace/technical-project-manager-ii-gse?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **The Exploration Company** | [Senior Software System Engineer](https://spacejobs.now/jobs/the-exploration-company/senior-software-system-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 2 more |  | Oct 16 |
 | **Intuitive Machines** | [Configuration and Data Management Specialist, Product Lifecycle](https://spacejobs.now/jobs/intuitive-machines/configuration-and-data-management-specialist-product-lifecycle?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 16 |
@@ -189,13 +189,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Intuitive Machines** | [Assembly & Integration Engineer](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 23 |
 | **Intuitive Machines** | [Avionics Engineer – Test Engineer](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 23 |
-| **Intuitive Machines** | [Avionics Engineer - Systems Integrator](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-systems-integrator?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Intuitive Machines** | [Sr. Structural Dynamics Test Engineer](https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
+| **Intuitive Machines** | [Avionics Engineer - Systems Integrator](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-systems-integrator?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Intuitive Machines** | [Aerospace Welding Engineer](https://spacejobs.now/jobs/intuitive-machines/aerospace-welding-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
 | **Intuitive Machines** | [Radiation Safety Officer](https://spacejobs.now/jobs/intuitive-machines/radiation-safety-officer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
-| **Intuitive Machines** | [Orbital Welder](https://spacejobs.now/jobs/intuitive-machines/orbital-welder?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Quality Engineer](https://spacejobs.now/jobs/intuitive-machines/quality-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
+| **Intuitive Machines** | [Orbital Welder](https://spacejobs.now/jobs/intuitive-machines/orbital-welder?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Weld Inspector, Aerospace Level II](https://spacejobs.now/jobs/intuitive-machines/weld-inspector-aerospace-level-ii?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **AST SpaceMobile** | [Associate Test Engineer (Electrical)](https://spacejobs.now/jobs/ast-spacemobile/associate-test-engineer-electrical?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 16 |
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Sep 11 |

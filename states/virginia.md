@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "104 open space roles in Virginia (HawkEye 360, Iridium, Virginia Space, National Radio Astronomy Observatory, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "80 open space roles in Virginia (Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**104 open at 16 companies, most at HawkEye 360, Iridium, Virginia Space, National Radio Astronomy Observatory, Amazon Leo. Updated 13 Dec 2026.**
+**80 open at 16 companies, most at Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo. Updated 14 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,18 +13,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more |  | Dec 11 |
+| **NASA** | [Director, Space Transportation/Infrastructure Advance Technology Office](https://spacejobs.now/jobs/nasa/director-space-transportation-infrastructure-advance-technology-office?utm_source=github&utm_medium=intl-list) | Wallops Island, VA and 2 more | $210,812–$217,332/yr | Dec 14 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more |  | Dec 11 |
+| **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [COR - Fiscal - Senior Accountant](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cor-fiscal-senior-accountant?utm_source=github&utm_medium=intl-list) | Dunn Loring, VA and 1 more | $90,000–$110,000/yr | Dec 11 |
-| **National Radio Astronomy Observatory** | [Systems Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [Mgmt Info Systems - BI Developer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/mgmt-info-systems-bi-developer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more | $87,390–$105,788/yr year | Dec 11 |
+| **National Radio Astronomy Observatory** | [Systems Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Dec 11 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
 | **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $42.48–$70.43/hr | Dec 11 |
 | **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $39.68–$109.58/hr | Dec 11 |
-| **HawkEye 360** | [Senior SIGINT Systems Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-sigint-systems-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $150,000–$200,000/yr | Dec 9 |
-| **HawkEye 360** | [Senior RF Systems Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-systems-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $150,000–$200,000/yr | Dec 9 |
-| **HawkEye 360** | [Principal Systems Engineer](https://spacejobs.now/jobs/hawkeye-360/principal-systems-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $200,000–$240,000/yr | Dec 9 |
-| **HawkEye 360** | [Principal Systems Architect](https://spacejobs.now/jobs/hawkeye-360/principal-systems-architect?utm_source=github&utm_medium=intl-list) | Herndon, VA | $200,000–$240,000/yr | Dec 9 |
 | **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **ASRC Federal** | [Schedule - NASA Langley](https://spacejobs.now/jobs/asrc-federal/schedule-nasa-langley?utm_source=github&utm_medium=intl-list) | Hampton, VA |  | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=intl-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
@@ -48,24 +45,17 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Staff](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-staff?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $135,700–$251,900/yr | Nov 18 |
 | **HawkEye 360** | [Senior Electronic Warfare (EW) Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-electronic-warfare-ew-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 18 |
 | **BAE Systems Space & Mission Systems** | [Entry Level SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 17 |
-| **HawkEye 360** | [Senior Communications Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-communications-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 17 |
 | **Iridium** | [Senior Systems Design Engineer](https://spacejobs.now/jobs/iridium/senior-systems-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Nov 17 |
 | **Amazon Leo** | [SAP Procure to Pay Functional , ALEET Procure to Pay](https://spacejobs.now/jobs/amazon-leo/sap-procure-to-pay-functional-aleet-procure-to-pay?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $153,600–$207,800/yr | Nov 16 |
 | **Iridium** | [Senior Software Design Engineer](https://spacejobs.now/jobs/iridium/senior-software-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$165,000/yr | Nov 14 |
-| **National Radio Astronomy Observatory** | [Facilities Manager](https://spacejobs.now/jobs/national-radio-astronomy-observatory/facilities-manager?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 13 |
 | **Virginia Space** | [Summer Camp Administrator](https://spacejobs.now/jobs/virginia-space/summer-camp-administrator?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $96,385–$125,760/yr | Nov 10 |
-| **HawkEye 360** | [Director, Global Strategic Events & Industry Engagement](https://spacejobs.now/jobs/hawkeye-360/director-global-strategic-events-industry-engagement?utm_source=github&utm_medium=intl-list) | Herndon, VA | $150,000–$200,000/yr | Nov 10 |
-| **HawkEye 360** | [Strategic Communications & Marketing Manager](https://spacejobs.now/jobs/hawkeye-360/strategic-communications-marketing-manager?utm_source=github&utm_medium=intl-list) | Herndon, VA | $110,000–$150,000/yr | Nov 10 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | Nov 10 |
 | **Planet** | [Customer Success Manager](https://spacejobs.now/jobs/planet/customer-success-manager?utm_source=github&utm_medium=intl-list) | Arlington, VA and 1 more |  | Nov 9 |
-| **HawkEye 360** | [Spacecraft Payload Engineer - Embedded Systems](https://spacejobs.now/jobs/hawkeye-360/spacecraft-payload-engineer-embedded-systems?utm_source=github&utm_medium=intl-list) | Herndon, VA | $70,000–$115,000/yr | Nov 9 |
 | **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 9 |
 | **SES** | [Media Service Architect, Network Planning 1](https://spacejobs.now/jobs/ses/media-service-architect-network-planning-1?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Nov 8 |
 | **National Radio Astronomy Observatory** | [Software Engineer III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-iii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $79,000–$121,000/yr | Nov 6 |
 | **Iridium** | [Test Engineer III](https://spacejobs.now/jobs/iridium/test-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Nov 3 |
-| **HawkEye 360** | [Software Integration & Test Engineer - ELINT Systems](https://spacejobs.now/jobs/hawkeye-360/software-integration-test-engineer-elint-systems?utm_source=github&utm_medium=intl-list) | Herndon, VA | $110,000–$145,000/yr | Nov 2 |
-| **HawkEye 360** | [Principal ELINT Processing Engineer](https://spacejobs.now/jobs/hawkeye-360/principal-elint-processing-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $170,000–$220,000/yr | Nov 2 |
 | **SES** | [Senior Engineer, Spacecraft Subsystems, Payload](https://spacejobs.now/jobs/ses/senior-engineer-spacecraft-subsystems-payload?utm_source=github&utm_medium=intl-list) | McLean, VA | $110,000–$167,000/yr | Oct 30 |
 | **SES** | [Data Service Architect, Network Planning](https://spacejobs.now/jobs/ses/data-service-architect-network-planning?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Oct 30 |
 | **SES** | [Head of Business Continuity Management](https://spacejobs.now/jobs/ses/head-of-business-continuity-management?utm_source=github&utm_medium=intl-list) | McLean, VA | $135,000–$198,000/yr | Oct 30 |
@@ -80,16 +70,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **National Radio Astronomy Observatory** | [Data Center & Network - Group Lead, EIT](https://spacejobs.now/jobs/national-radio-astronomy-observatory/data-center-network-group-lead-eit?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more |  | Oct 30 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | FL and 1 more | $85,300–$178,100/yr | Oct 27 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
-| **HawkEye 360** | [FP&A Manager, Engineering & Program Finance Business Partner](https://spacejobs.now/jobs/hawkeye-360/fp-a-manager-engineering-program-finance-business-partner?utm_source=github&utm_medium=intl-list) | Herndon, VA | $110,000–$150,000/yr | Oct 26 |
-| **HawkEye 360** | [Finance Operations Analyst](https://spacejobs.now/jobs/hawkeye-360/finance-operations-analyst?utm_source=github&utm_medium=intl-list) | Herndon, VA | $85,000–$100,000/yr | Oct 26 |
-| **HawkEye 360** | [Manager, Financial Systems](https://spacejobs.now/jobs/hawkeye-360/manager-financial-systems?utm_source=github&utm_medium=intl-list) | Herndon, VA | $110,000–$150,000/yr | Oct 26 |
-| **HawkEye 360** | [Director, Enterprise IT & Applications](https://spacejobs.now/jobs/hawkeye-360/director-enterprise-it-applications?utm_source=github&utm_medium=intl-list) | Herndon, VA | $155,000–$200,000/yr | Oct 26 |
 | **Elveo Mobile** | [Propulsion Design Engineer](https://spacejobs.now/jobs/elveo-mobile/propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 23 |
-| **HawkEye 360** | [Principal RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/principal-rf-electrical-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $170,000–$200,000/yr | Oct 20 |
 | **HawkEye 360** | [Space Test Engineer](https://spacejobs.now/jobs/hawkeye-360/space-test-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $70,000–$115,000/yr | Oct 16 |
 | **Elveo Mobile** | [Wireless Engineer - Cellular](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-cellular?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
 | **Elveo Mobile** | [Wireless Engineer - Satellite](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-satellite?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
-| **HawkEye 360** | [Sovereign Program Manager](https://spacejobs.now/jobs/hawkeye-360/sovereign-program-manager?utm_source=github&utm_medium=intl-list) | Herndon, VA | $170,000–$200,000/yr | Oct 12 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer Stf - Level 4 (10K Sign-On)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-level-4-10k-sign-on?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $118,000–$219,100/yr | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5 (10K Sign-On)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5-10k-sign-on?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Oct 8 |
@@ -107,13 +91,5 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Network Dev Engineer, Amazon Leo Enterprise Network Infrastructure](https://spacejobs.now/jobs/amazon-leo/network-dev-engineer-amazon-leo-enterprise-network-infrastructure?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $136,000–$184,000/yr | Sep 29 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
-| **HawkEye 360** | [Mechanical Engineer](https://spacejobs.now/jobs/hawkeye-360/mechanical-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $70,000–$115,000/yr | Sep 23 |
-| **HawkEye 360** | [Space Team Intern](https://spacejobs.now/jobs/hawkeye-360/space-team-intern?utm_source=github&utm_medium=intl-list) | Herndon, VA | $25/hr | Sep 21 |
 | **Elveo Mobile** | [Software Engineer](https://spacejobs.now/jobs/elveo-mobile/software-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Sep 21 |
-| **HawkEye 360** | [RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/rf-electrical-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $90,000–$125,000/yr | Sep 17 |
-| **HawkEye 360** | [Senior Accountant, External Financial Reporting](https://spacejobs.now/jobs/hawkeye-360/senior-accountant-external-financial-reporting?utm_source=github&utm_medium=intl-list) | Herndon, VA | $95,000–$135,000/yr | Aug 25 |
-| **HawkEye 360** | [Manager, External Financial Reporting](https://spacejobs.now/jobs/hawkeye-360/manager-external-financial-reporting?utm_source=github&utm_medium=intl-list) | Herndon, VA | $120,000–$150,000/yr | Aug 25 |
-| **HawkEye 360** | [Accounting Manager](https://spacejobs.now/jobs/hawkeye-360/accounting-manager?utm_source=github&utm_medium=intl-list) | Herndon, VA | $120,000–$150,000/yr | Aug 25 |
 | **Amazon Leo** | [Sr Atlassian Admin Engineer, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/sr-atlassian-admin-engineer-amazon-leo-productivity-engineering-application-services?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $135,500–$183,300/yr | Aug 5 |
-| **HawkEye 360** | [Senior RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-electrical-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$175,000/yr | Jul 10 |
-| **HawkEye 360** | [Spacecraft Assembly Technician](https://spacejobs.now/jobs/hawkeye-360/spacecraft-assembly-technician?utm_source=github&utm_medium=intl-list) | Herndon, VA | $70,000–$115,000/yr | Jun 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "207 open space roles in Colorado (Lockheed Martin, Loft Orbital, US Space Force, Agile Space Industries, Blue Canyon Technologies), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "202 open space roles in Colorado (Lockheed Martin, Loft Orbital, US Space Force, Agile Space Industries, BAE Systems Space & Mission Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**207 open at 17 companies, most at Lockheed Martin, Loft Orbital, US Space Force, Agile Space Industries, Blue Canyon Technologies. Updated 13 Dec 2026.**
+**202 open at 16 companies, most at Lockheed Martin, Loft Orbital, US Space Force, Agile Space Industries, BAE Systems Space & Mission Systems. Updated 14 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Unit Program Coordinator](https://spacejobs.now/jobs/us-space-force/unit-program-coordinator?utm_source=github&utm_medium=intl-list) | Schriever AFB, CO | $41,811–$67,331/yr | Dec 14 |
 | **US Space Force** | [Security and Facility Director, SWAC](https://spacejobs.now/jobs/us-space-force/security-and-facility-director-swac?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $140,239–$197,200/yr | Dec 11 |
 | **US Space Force** | [Deputy Program Manager, SAIO](https://spacejobs.now/jobs/us-space-force/deputy-program-manager-saio?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $104,349–$161,313/yr | Dec 11 |
 | **Agile Space Industries** | [Senior Software Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-software-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO | $114,000–$160,000/yr | Dec 11 |
@@ -52,7 +53,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 4 more | $85,300–$198,000/yr | Dec 3 |
 | **Lockheed Martin** | [Director, Deputy Orion Program Manager](https://spacejobs.now/jobs/lockheed-martin/director-deputy-orion-program-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $195,000–$350,000/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
-| **Relativity Space** | [Senior Avionics PCB Engineer](https://spacejobs.now/jobs/relativity-space/senior-avionics-pcb-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California and 1 more | $136,000–$204,000/yr | Dec 3 |
 | **US Space Force** | [Heating Ventilation Air Conditioning Equipment Mechani](https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechani?utm_source=github&utm_medium=intl-list) | Schriever AFB, CO | $66,179–$77,199/yr | Dec 3 |
 | **Blue Canyon Technologies** | [Business Development Manager II](https://spacejobs.now/jobs/blue-canyon-technologies/business-development-manager-ii?utm_source=github&utm_medium=intl-list) | Boulder, CO | $105,000–$160,000/yr | Dec 3 |
 | **Lockheed Martin** | [Cyber Security Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/cyber-security-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Boulder, CO and 1 more | $22.66–$31.67/hr | Dec 2 |
@@ -63,7 +63,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Project Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/project-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Littleton, CO | $145,100–$269,500/yr | Dec 1 |
 | **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Dec 1 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
-| **Relativity Space** | [Senior Wire Harness Design Engineer](https://spacejobs.now/jobs/relativity-space/senior-wire-harness-design-engineer?utm_source=github&utm_medium=intl-list) | Colorado | $132,000–$198,000/yr | Nov 26 |
 | **Lunar Outpost** | [Marketing Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/marketing-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Golden, CO | $24.00/hr | Nov 25 |
 | **Lunar Outpost** | [Crew Systems Intern - Summer 2027](https://spacejobs.now/jobs/lunar-outpost/crew-systems-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Golden, CO | $24.00/hr | Nov 25 |
 | **Blue Canyon Technologies** | [Sr. Technician](https://spacejobs.now/jobs/blue-canyon-technologies/sr-technician?utm_source=github&utm_medium=intl-list) | Boulder, CO | $34.00–$42.00/hr | Nov 25 |
@@ -100,7 +99,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Facilities Projects Rep Stf - E4](https://spacejobs.now/jobs/lockheed-martin/facilities-projects-rep-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
 | **BAE Systems Space & Mission Systems** | [Technician III - Development Technician](https://spacejobs.now/jobs/bae-systems-space/technician-iii-development-technician?utm_source=github&utm_medium=intl-list) | Westminster, CO | $57,319–$91,710/yr | Nov 11 |
 | **Blue Canyon Technologies** | [Sr. Contracts Compliance Manager](https://spacejobs.now/jobs/blue-canyon-technologies/sr-contracts-compliance-manager?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $100,000–$150,000/yr | Nov 11 |
-| **Voyager Technologies** | [Executive Vice President, Engineering — Space, Defense & National Security](https://spacejobs.now/jobs/voyager/executive-vice-president-engineering-space-defense-national-security?utm_source=github&utm_medium=intl-list) | Denver, CO and 1 more | $290,000–$340,000/yr | Nov 10 |
 | **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $156,000–$210,000/yr | Nov 10 |
 | **Lockheed Martin** | [Numerical Control Operator Spec - N3](https://spacejobs.now/jobs/lockheed-martin/numerical-control-operator-spec-n3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $56,600–$105,000/yr | Nov 10 |
 | **Agile Space Industries** | [Director of Program Management](https://spacejobs.now/jobs/agile-space-industries/director-of-program-management?utm_source=github&utm_medium=intl-list) | Durango, CO | $200,000–$250,000/yr | Nov 10 |
@@ -116,6 +114,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Stellar Solutions** | [RF Communications Engineer](https://spacejobs.now/jobs/stellar-solutions/rf-communications-engineer?utm_source=github&utm_medium=intl-list) | Denver, CO | $110,000–$170,000/yr | Nov 9 |
 | **Peraton** | [Senior Logistics Support](https://spacejobs.now/jobs/peraton/senior-logistics-support?utm_source=github&utm_medium=intl-list) | Schriever AFB, CO | $66,000–$106,000/yr | Nov 8 |
 | **Planet** | [Customer Success Manager II, Commercial Markets](https://spacejobs.now/jobs/planet/customer-success-manager-ii-commercial-markets?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $121,840–$152,320/yr | Nov 7 |
+| **Bluestaq** | [Senior Database Engineer](https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $115,000–$140,000/yr | Nov 6 |
 | **Lockheed Martin** | [Stock Assistant](https://spacejobs.now/jobs/lockheed-martin/stock-assistant?utm_source=github&utm_medium=intl-list) | Littleton, CO | $40,000–$74,400/yr | Nov 6 |
 | **Lockheed Martin** | [Integrated Program Planner - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sda-programs?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $74,900–$139,100/yr | Nov 5 |
 | **Lockheed Martin** | [Integrated Program Planner Sr - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sr-sda-programs?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $81,500–$151,300/yr | Nov 5 |
@@ -145,14 +144,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [Test Engineer](https://spacejobs.now/jobs/loft-orbital/test-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$149,500/yr | Oct 27 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **Lunar Outpost** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-site-reliability-engineer?utm_source=github&utm_medium=intl-list) | Golden, Colorado |  | Oct 26 |
-| **Relativity Space** | [Senior Fluids Analyst, Combustion Devices](https://spacejobs.now/jobs/relativity-space/senior-fluids-analyst-combustion-devices?utm_source=github&utm_medium=intl-list) | Colorado | $132,000–$198,000/yr | Oct 24 |
-| **Relativity Space** | [Principal Turbomachinery Engineer, Turbine Development](https://spacejobs.now/jobs/relativity-space/principal-turbomachinery-engineer-turbine-development?utm_source=github&utm_medium=intl-list) | Colorado | $185,000–$277,000/yr | Oct 22 |
 | **Loft Orbital** | [Manager, Financial Reporting and Accounting Operations](https://spacejobs.now/jobs/loft-orbital/manager-financial-reporting-and-accounting-operations?utm_source=github&utm_medium=intl-list) | Golden, CO | $140,000–$160,000/yr | Oct 22 |
 | **Lockheed Martin** | [Manufacturing Support Team Member/MRP - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-mrp-level-2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $67,400–$125,200/yr | Oct 22 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer II – FPGA Lead & Design Engineer - $20K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-fpga-lead-design-engineer-20k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, Colorado | $132,962–$226,035/yr | Oct 22 |
-| **Relativity Space** | [Staff Engine Systems Development Engineer](https://spacejobs.now/jobs/relativity-space/staff-engine-systems-development-engineer?utm_source=github&utm_medium=intl-list) | Colorado and 1 more | $164,000–$246,000/yr | Oct 21 |
-| **Relativity Space** | [Senior Propulsion Structural Analysis Engineer](https://spacejobs.now/jobs/relativity-space/senior-propulsion-structural-analysis-engineer?utm_source=github&utm_medium=intl-list) | Colorado | $132,000–$198,000/yr | Oct 21 |
-| **Relativity Space** | [Senior Propulsion Engineer, Integrated Design](https://spacejobs.now/jobs/relativity-space/senior-propulsion-engineer-integrated-design?utm_source=github&utm_medium=intl-list) | Colorado | $132,000–$198,000/yr | Oct 21 |
 | **Lockheed Martin** | [Control Account Manager-Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/control-account-manager-project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Englewood, CO | $118,000–$219,100/yr | Oct 20 |
 | **Lockheed Martin** | [Electro-Optical Lead Systems Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-lead-systems-engineer-senior-staff?utm_source=github&utm_medium=intl-list) | Louisville, CO | $166,900–$309,900/yr | Oct 20 |
 | **Lockheed Martin** | [Electro-Optical Systems Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-optical-systems-engineer-senior?utm_source=github&utm_medium=intl-list) | Louisville, CO | $110,300–$204,900/yr | Oct 20 |
@@ -217,6 +211,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [Senior Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-product-systems-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $160,000–$230,000/yr | Jun 5 |
 | **Lunar Outpost** | [Lead Mission Director](https://spacejobs.now/jobs/lunar-outpost/lead-mission-director?utm_source=github&utm_medium=intl-list) | Golden, Colorado |  | Jun 2 |
 | **MMA Design** | [Manufacturing + Test Engineer II](https://spacejobs.now/jobs/mma-design/manufacturing-test-engineer-ii?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $64,000–$130,000/yr | May 27 |
+| **Bluestaq** | [Delivery Engineer - Cloud & Automation](https://spacejobs.now/jobs/bluestaq/delivery-engineer-cloud-automation?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $110,000–$200,000/yr | May 8 |
 | **Loft Orbital** | [Facilities Lead](https://spacejobs.now/jobs/loft-orbital/facilities-lead?utm_source=github&utm_medium=intl-list) | Golden, CO | $80,000–$120,000/yr | Mar 2 |
 | **Loft Orbital** | [Senior Cloud Infrastructure Engineer](https://spacejobs.now/jobs/loft-orbital/senior-cloud-infrastructure-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more | $180,000–$240,000/yr | May 6 |
 | **Red Canyon Engineering & Software** | [Add Your Resume to Our Database!](https://spacejobs.now/jobs/red-canyon-software/add-your-resume-to-our-database?utm_source=github&utm_medium=intl-list) | Denver, CO and 1 more |  | Jul 27 |
