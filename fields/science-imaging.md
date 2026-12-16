@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "44 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, TRL11, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "41 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, TRL11, US Space Force, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**44 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, TRL11, AST SpaceMobile. Updated 16 Dec 2026.**
+**41 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, TRL11, US Space Force, AST SpaceMobile. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,14 +13,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **US Space Force** | [Operations Research Analyst](https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 11 |
+| **US Space Force** | [Operations Research Analyst](https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 15 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Maturation of Millimeter Wave in-situ Sensing Systems](https://spacejobs.now/jobs/jpl/jpl-postdoc-maturation-of-millimeter-wave-in-situ-sensing-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 14 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 8 |
-| **US Space Force** | [LTRS Technical Program Specialist, SYD 80 RM](https://spacejobs.now/jobs/us-space-force/ltrs-technical-program-specialist-syd-80-rm?utm_source=github&utm_medium=intl-list) | Patrick AFB, FL | $90,173–$139,398/yr | Dec 7 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optomechancial Engineer II](https://spacejobs.now/jobs/jpl/optomechancial-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $125,736–$151,944/yr | Dec 7 |
 | **US Space Force** | [Space Mission Area Program Expert](https://spacejobs.now/jobs/us-space-force/space-mission-area-program-expert?utm_source=github&utm_medium=intl-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 4 |
 | **NASA** | [Space Scientist, AST, Planetary Studies (Direct Hire)](https://spacejobs.now/jobs/nasa/space-scientist-ast-planetary-studies-direct-hire?utm_source=github&utm_medium=intl-list) | Houston, TX | $122,749–$159,575/yr | Dec 3 |
-| **US Space Force** | [Data Scientist](https://spacejobs.now/jobs/us-space-force/data-scientist?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $91,870–$142,022/yr | Dec 2 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optical Engineer IV](https://spacejobs.now/jobs/jpl/optical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $185,952–$231,712/yr | Nov 30 |
 | **Relativity Space** | [Staff Data Scientist & Robotics Engineer](https://spacejobs.now/jobs/relativity-space/staff-data-scientist-robotics-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $175,000–$263,000/yr | Nov 24 |
@@ -40,7 +39,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advance coronagraphic mask design and modeling with the Habitable Worlds Observatory (HWO)](https://spacejobs.now/jobs/jpl/postdoc-advance-coronagraphic-mask-design-and-modeling-with-the-habitable-worlds?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 27 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Mars Process Geomorphology/Geology](https://spacejobs.now/jobs/jpl/postdoc-mars-process-geomorphology-geology?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Data Scientist II](https://spacejobs.now/jobs/jpl/data-scientist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $127,504–$138,008/yr | Oct 20 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: JWST High-Contrast Imaging Data Analysis](https://spacejobs.now/jobs/jpl/postdoc-jwst-high-contrast-imaging-data-analysis?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Signal Analysis Engineer III](https://spacejobs.now/jobs/jpl/signal-analysis-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $142,792–$175,760/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Remote Sensing of WildFires](https://spacejobs.now/jobs/jpl/jpl-postdoc-remote-sensing-of-wildfires?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Spaceborne Retrieval of River Speed](https://spacejobs.now/jobs/jpl/jpl-postdoc-spaceborne-retrieval-of-river-speed?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 14 |
@@ -52,7 +50,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Millimeter-Wave Radar Systems, Remote Sensing, and Machine Learning](https://spacejobs.now/jobs/jpl/postdoc-millimeter-wave-radar-systems-remote-sensing-and-machine-learning?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Aug 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Jul 2 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Quantum Gases, Matter-Wave Interferometry, and Cold Atom Systems](https://spacejobs.now/jobs/jpl/postdoc-quantum-gases-matter-wave-interferometry-and-cold-atom-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Jun 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientist IV](https://spacejobs.now/jobs/jpl/scientist-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $171,704–$215,072/yr | Apr 1 |
 | **Universities Space Research Association** | [Scientist, Computer Sciences](https://spacejobs.now/jobs/usra/scientist-computer-sciences?utm_source=github&utm_medium=intl-list) | Cleveland, OH | $79,065–$90,000/yr | Mar 19 |
 | **TRL11** | [Jr Algorithms/Video Engineer](https://spacejobs.now/jobs/trl11/jr-algorithms-video-engineer?utm_source=github&utm_medium=intl-list) | Irvine, California |  | May 30 |

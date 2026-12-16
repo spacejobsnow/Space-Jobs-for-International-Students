@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Mississippi open to international students"
-description: "15 open space roles in Mississippi (Relativity Space, Lockheed Martin, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "12 open space roles in Mississippi (Relativity Space, Lockheed Martin, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Mississippi open to international students
 
-**15 open at 3 companies, most at Relativity Space, Lockheed Martin, ASRC Federal. Updated 16 Dec 2026.**
+**12 open at 3 companies, most at Relativity Space, Lockheed Martin, ASRC Federal. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mississippi?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,9 +14,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=intl-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
-| **Lockheed Martin** | [Quality Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-e2?utm_source=github&utm_medium=intl-list) | Courtland, AL and 4 more | $70,500–$147,300/yr | Dec 2 |
-| **Lockheed Martin** | [Manufacturing Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $85,300–$178,100/yr | Nov 24 |
-| **Lockheed Martin** | [Technician Sr](https://spacejobs.now/jobs/lockheed-martin/technician-sr?utm_source=github&utm_medium=intl-list) | MS and 1 more | $41,900–$87,500/yr | Nov 16 |
 | **Lockheed Martin** | [Industrial Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | MS and 4 more | $85,300–$178,100/yr | Nov 16 |
 | **Relativity Space** | [Senior NDE Inspector, Radiography, First Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-first-shift?utm_source=github&utm_medium=intl-list) | Mississippi | $35.20–$52.80/hr | Oct 29 |
 | **Lockheed Martin** | [Facilities Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-e2?utm_source=github&utm_medium=intl-list) | MS | $70,500–$130,900/yr | Oct 29 |

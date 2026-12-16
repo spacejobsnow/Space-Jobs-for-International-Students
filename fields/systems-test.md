@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "133 open systems, integration and test roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "130 open systems, integration and test roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**133 open at 34 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL). Updated 16 Dec 2026.**
+**130 open at 34 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL). Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,16 +13,16 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III (Support Equipment Hardware)](https://spacejobs.now/jobs/jpl/systems-engineer-iii-support-equipment-hardware?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Dec 11 |
 | **BAE Systems Space & Mission Systems** | [Tactical Solutions Systems Engineering Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/tactical-solutions-systems-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Westminster, CO | $26.50–$35.75/hr | Dec 9 |
+| **Lockheed Martin** | [Project Engineer - Lab Manager](https://spacejobs.now/jobs/lockheed-martin/project-engineer-lab-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $65,500–$121,700/yr | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III(Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iii-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 9 |
 | **NASA** | [Aerospace Engineer, AST Aerospace Vehicle Design and Mission Analysis (Direct Hire)](https://spacejobs.now/jobs/nasa/aerospace-engineer-ast-aerospace-vehicle-design-and-mission-analysis-direct-hire?utm_source=github&utm_medium=intl-list) | Hampton, VA | $90,838–$140,426/yr | Dec 9 |
-| **Viasat** | [Senior Ground Station Systems Engineer](https://spacejobs.now/jobs/viasat/senior-ground-station-systems-engineer?utm_source=github&utm_medium=intl-list) | Duluth, GA | $180,500–$285,000/yr | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $184,900–$250,200/yr | Dec 8 |
 | **Reflect Orbital** | [Lead Avionics Test Engineer](https://spacejobs.now/jobs/reflect-orbital/lead-avionics-test-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Dec 4 |
 | **TRL11** | [Systems Engineer](https://spacejobs.now/jobs/trl11/systems-engineer?utm_source=github&utm_medium=intl-list) | Irvine, California | $120,000–$200,000/yr | Dec 4 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV](https://spacejobs.now/jobs/jpl/systems-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 4 |
 | **E-Space** | [Senior Robotics Engineer — GNC](https://spacejobs.now/jobs/e-space/senior-robotics-engineer-gnc?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Dec 3 |
 | **E-Space** | [Test Engineer — Embedded Systems and Avionics (Hardware)](https://spacejobs.now/jobs/e-space/test-engineer-embedded-systems-and-avionics-hardware?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$195,000/yr | Dec 2 |
 | **Aerodyne Industries** | [Test Director (R0176131) (A)](https://spacejobs.now/jobs/aerodyne-industries/test-director-r0176131-a?utm_source=github&utm_medium=intl-list) | Houston, TX | $83,700–$110,000/yr | Dec 1 |
@@ -44,14 +44,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Astrolab** | [Sr. Integration Technician](https://spacejobs.now/jobs/astrolab/sr-integration-technician?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $35–$51/hr | Nov 17 |
 | **Iridium** | [Senior Systems Design Engineer](https://spacejobs.now/jobs/iridium/senior-systems-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Nov 17 |
 | **TRL11** | [Test Engineer](https://spacejobs.now/jobs/trl11/test-engineer?utm_source=github&utm_medium=intl-list) | Irvine, California |  | Nov 17 |
-| **Loft Orbital** | [Production Planner](https://spacejobs.now/jobs/loft-orbital/production-planner?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$149,500/yr | Nov 16 |
+| **Loft Orbital** | [Production Planner](https://spacejobs.now/jobs/loft-orbital/production-planner?utm_source=github&utm_medium=intl-list) | Golden, CO | $93,000–$140,000/yr | Nov 16 |
 | **Intuitive Machines** | [Avionics Engineer – Test Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-test-engineer-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Intuitive Machines** | [Integrated Testing Intern](https://spacejobs.now/jobs/intuitive-machines/integrated-testing-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Amazon Leo** | [ASIC Characterization Engineer, Silicon](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Nov 14 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Test Conductor](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list) | FL | $104,900–$194,700/yr | Nov 12 |
 | **Aerodyne Industries** | [Project Engineer - Cold Stowage (R0174910) (A)](https://spacejobs.now/jobs/aerodyne-industries/project-engineer-cold-stowage-r0174910-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 10 |
-| **Lockheed Martin** | [Systems Engineering - Systems Safety Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-systems-safety-engineering-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $145,100–$269,500/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/systems-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$155,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer - Huntsville, AL](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-huntsville-al?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
@@ -61,9 +60,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [Test Engineer III](https://spacejobs.now/jobs/iridium/test-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Nov 3 |
-| **Lockheed Martin** | [Electro-Optical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-staff?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $135,700–$280,000/yr | Nov 3 |
 | **X-Bow Systems** | [Solid Rocket Motor (SRM) Systems Engineer](https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-systems-engineer?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 1 more |  | Nov 3 |
-| **Lockheed Martin** | [EMC Engineer](https://spacejobs.now/jobs/lockheed-martin/emc-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $95,900–$178,100/yr | Nov 2 |
 | **Sidus Space** | [Systems Engineering Manager](https://spacejobs.now/jobs/sidus-space/systems-engineering-manager?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL |  | Nov 2 |
 | **Lockheed Martin** | [Environmental and Functional Test](https://spacejobs.now/jobs/lockheed-martin/environmental-and-functional-test?utm_source=github&utm_medium=intl-list) | Littleton, CO | $21.32–$42.33/hr | Nov 2 |
 | **Amazon Leo** | [Senior Manufacturing Test Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/senior-manufacturing-test-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Nov 2 |
@@ -81,7 +78,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Principle Systems Engineering- Software](https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 29 |
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 28 |
 | **X-Bow Systems** | [Lead Systems Engineer - Energetic Manufacturing](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-energetic-manufacturing?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 28 |
-| **Loft Orbital** | [Test Engineer](https://spacejobs.now/jobs/loft-orbital/test-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$149,500/yr | Oct 27 |
+| **Loft Orbital** | [Test Engineer](https://spacejobs.now/jobs/loft-orbital/test-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$155,000/yr | Oct 27 |
 | **ThinKom Solutions** | [SATCOM Systems Engineer](https://spacejobs.now/jobs/thinkom/satcom-systems-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $80,000–$135,000/yr | Oct 26 |
 | **AST SpaceMobile** | [Senior Director, Device Validation](https://spacejobs.now/jobs/ast-spacemobile/senior-director-device-validation?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
 | **Viasat** | [Senior Staff Satellite Assembly, Integration, and Test (AI&T) Lead](https://spacejobs.now/jobs/viasat/senior-staff-satellite-assembly-integration-and-test-ai-t-lead?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 22 |
@@ -108,6 +105,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Relativity Space** | [Senior Propulsion Test Responsible Engineer](https://spacejobs.now/jobs/relativity-space/senior-propulsion-test-responsible-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $132,000–$198,000/yr | Sep 30 |
 | **Intuitive Machines** | [Integrated Testing and Verification Engineer](https://spacejobs.now/jobs/intuitive-machines/integrated-testing-and-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 30 |
 | **E-Space** | [Senior Communications Systems Engineer – Satellite & NTN](https://spacejobs.now/jobs/e-space/senior-communications-systems-engineer-satellite-ntn?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Sep 29 |
+| **Viasat** | [Senior Ground Station Systems Engineer](https://spacejobs.now/jobs/viasat/senior-ground-station-systems-engineer?utm_source=github&utm_medium=intl-list) | Duluth, GA | $180,500–$285,000/yr | Sep 29 |
 | **Intuitive Machines** | [Nebula Simulation Software Engineer](https://spacejobs.now/jobs/intuitive-machines/nebula-simulation-software-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 24 |
 | **Lockheed Martin** | [Sr Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/sr-systems-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $95,900–$178,100/yr | Sep 23 |
 | **Intuitive Machines** | [Avionics Engineer – Test Engineer](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 23 |
@@ -124,25 +122,24 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Principal Automation and AI Operations Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-automation-and-ai-operations-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Aug 11 |
 | **Intuitive Machines** | [Propulsion Test Engineer](https://spacejobs.now/jobs/intuitive-machines/propulsion-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 24 |
 | **Intuitive Machines** | [Radiation Test Engineer](https://spacejobs.now/jobs/intuitive-machines/radiation-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 23 |
-| **Loft Orbital** | [Test Engineer, RF](https://spacejobs.now/jobs/loft-orbital/test-engineer-rf?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,500–$155,000/yr | Jul 21 |
 | **CACI** | [Environmental Systems Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Jun 29 |
 | **E-Space** | [5G Core System Engineering Lead](https://spacejobs.now/jobs/e-space/5g-core-system-engineering-lead?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $180,000–$220,000/yr | Jun 25 |
 | **Loft Orbital** | [Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/product-systems-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more | $125,000–$195,000/yr | Jun 9 |
 | **Loft Orbital** | [Senior Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-product-systems-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $160,000–$230,000/yr | Jun 5 |
 | **AST SpaceMobile** | [Environmental Test Technician Supervisor- Weekend Night Shift](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-supervisor-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 12 |
-| **AST SpaceMobile** | [Lead Environmental Test Engineer-Weekend Night Shift](https://spacejobs.now/jobs/ast-spacemobile/lead-environmental-test-engineer-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 12 |
+| **AST SpaceMobile** | [Environmental Test Engineer-Weekend Night Shift](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-engineer-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 12 |
 | **AST SpaceMobile** | [Lead Environmental Test Engineer-Night Shift](https://spacejobs.now/jobs/ast-spacemobile/lead-environmental-test-engineer-night-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 12 |
 | **AST SpaceMobile** | [Environmental Test Engineer-Weekend Day Shift](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-engineer-weekend-day-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 12 |
-| **E-Space** | [Senior DV Engineer](https://spacejobs.now/jobs/e-space/senior-dv-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$220,000/yr | May 5 |
-| **E-Space** | [Staff DV Engineer](https://spacejobs.now/jobs/e-space/staff-dv-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$220,000/yr | May 5 |
-| **E-Space** | [Principal DV Engineer](https://spacejobs.now/jobs/e-space/principal-dv-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$220,000/yr | May 5 |
+| **E-Space** | [Senior DV Engineer](https://spacejobs.now/jobs/e-space/senior-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
+| **E-Space** | [Staff DV Engineer](https://spacejobs.now/jobs/e-space/staff-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
+| **E-Space** | [Principal DV Engineer](https://spacejobs.now/jobs/e-space/principal-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
 | **Relativity Space** | [Propulsion Test Engineer I](https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-i?utm_source=github&utm_medium=intl-list) | Mississippi | $90,000–$136,000/yr | Apr 23 |
 | **Skylo** | [Director, System Test](https://spacejobs.now/jobs/skylo/director-system-test?utm_source=github&utm_medium=intl-list) | Mountain View, CA |  | Mar 30 |
 | **AST SpaceMobile** | [Senior RF Testing and Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-rf-testing-and-integration-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Mar 11 |
 | **AST SpaceMobile** | [RF System Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-system-integration-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Feb 27 |
 | **Telesat** | [Senior Test Engineering Specialist](https://spacejobs.now/jobs/telesat/senior-test-engineering-specialist?utm_source=github&utm_medium=intl-list) | Bethesda, MD |  | Feb 23 |
 | **Relativity Space** | [Propulsion Test Engineer II](https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-ii?utm_source=github&utm_medium=intl-list) | Mississippi | $104,000–$156,000/yr | Feb 5 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$200,000/yr | Jan 20 |
-| **E-Space** | [Staff Electrical Engineer – Test Systems](https://spacejobs.now/jobs/e-space/staff-electrical-engineer-test-systems?utm_source=github&utm_medium=intl-list) | Saratoga, CA |  | Sep 8 |
+| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jan 20 |
+| **E-Space** | [Staff Electrical Engineer – Test Systems](https://spacejobs.now/jobs/e-space/staff-electrical-engineer-test-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | Sep 8 |
 | **AST SpaceMobile** | [Environmental Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-engineer?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 5 |
 | **E-Space** | [Principal RF System & Test Engineer](https://spacejobs.now/jobs/e-space/principal-rf-system-test-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | Jul 23 |

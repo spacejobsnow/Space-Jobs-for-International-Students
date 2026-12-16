@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "73 open space roles in Washington (Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "81 open space roles in Washington (Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**73 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 16 Dec 2026.**
+**81 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,16 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Senior SDM, Software Architecture & Specifications Amazon Leo, D2D Software, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-sdm-software-architecture-specifications-amazon-leo-d2d-software-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
+| **Amazon Leo** | [Senior Software Development Manager, Payload Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-payload-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
+| **Amazon Leo** | [Senior Software Development Manager, Platform Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-platform-software-satellite-software-amazon-leo-d2d?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
+| **Agile Space Industries** | [Program Manager - Biprops](https://spacejobs.now/jobs/agile-space-industries/program-manager-biprops?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $160,000–$220,000/yr | Dec 14 |
+| **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
+| **Kymeta** | [Senior Marketing Manager](https://spacejobs.now/jobs/kymeta/senior-marketing-manager?utm_source=github&utm_medium=intl-list) | Woodinville, WA |  | Dec 14 |
+| **Amazon Leo** | [ERP Test Automation Engineer, Amazon Leo SAP Enterprise Technology and Infrastructure](https://spacejobs.now/jobs/amazon-leo/erp-test-automation-engineer-amazon-leo-sap-enterprise-technology-and-infrastructure?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $115,800–$160,000/yr | Dec 14 |
+| **Amazon Leo** | [Senior Software Development Engineer, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $168,100–$227,400/yr | Dec 14 |
+| **Amazon Leo** | [Senior Software Development Manager Manager, Bus Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-manager-bus-software-satellite-software-amazon-leo?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 14 |
+| **Amazon Leo** | [Software Development Manager, Leo Payload Core Team](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-payload-core-team?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 14 |
 | **Amazon Leo** | [MFG Engineering Manager](https://spacejobs.now/jobs/amazon-leo/mfg-engineering-manager?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $151,000–$204,300/yr | Dec 12 |
 | **Amazon Leo** | [SSL Functional Tech II](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Amazon Leo** | [SSL Functional Tech II, Amazon Leo, SSL](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
@@ -22,7 +32,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 9 |
 | **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $184,900–$250,200/yr | Dec 8 |
-| **Amazon Leo** | [Executive Assistant, Amazon Leo, Amazon Leo Direct to Device](https://spacejobs.now/jobs/amazon-leo/executive-assistant-amazon-leo-amazon-leo-direct-to-device?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $82,700–$129,800/yr | Dec 7 |
 | **Amazon Leo** | [Software Development Engineer II, Leo Production Engineering Platform](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-leo-production-engineering-platform?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $143,700–$194,400/yr | Dec 6 |
 | **Amazon Leo** | [Software Development Engineer II, Leo Production Engineering Platforms](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-leo-production-engineering-platforms?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $143,700–$194,400/yr | Dec 6 |
 | **Amazon Leo** | [Software Development Engineer, Leo Manufacturing Software Systems](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-manufacturing-software-systems?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $143,700–$194,400/yr | Dec 6 |
@@ -49,7 +58,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [IT Application Engineer I, Amazon Leo, ALM365](https://spacejobs.now/jobs/amazon-leo/it-application-engineer-i-amazon-leo-alm365?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $90,700–$158,700/yr | Nov 10 |
 | **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $146,000–$210,000/yr | Nov 9 |
 | **Amazon Leo** | [ECAD Application Engineer](https://spacejobs.now/jobs/amazon-leo/ecad-application-engineer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $98,200–$174,800/yr | Nov 9 |
 | **Amazon Leo** | [Sr. System Development Engineer](https://spacejobs.now/jobs/amazon-leo/sr-system-development-engineer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $151,200–$204,600/yr | Nov 6 |
 | **Amazon Leo** | [System Development Engineer](https://spacejobs.now/jobs/amazon-leo/system-development-engineer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $99,100–$174,800/yr | Nov 6 |
@@ -59,7 +67,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Art Director](https://spacejobs.now/jobs/amazon-leo/senior-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **Amazon Leo** | [Video Editor & Media Manager, Amazon Leo Marketing](https://spacejobs.now/jobs/amazon-leo/video-editor-media-manager-amazon-leo-marketing?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **Amazon Leo** | [Systems Engineer, Leo Core Infrastructure Development](https://spacejobs.now/jobs/amazon-leo/systems-engineer-leo-core-infrastructure-development?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $104,500–$160,000/yr | Oct 29 |
-| **Quindar** | [Sr. Software Engineer, Command & Control](https://spacejobs.now/jobs/quindar/sr-software-engineer-command-control?utm_source=github&utm_medium=intl-list) | Denver, CO and 2 more |  | Oct 27 |
+| **Quindar** | [Sr. Software Engineer, Command & Control](https://spacejobs.now/jobs/quindar/sr-software-engineer-command-control?utm_source=github&utm_medium=intl-list) | Denver, CO and 4 more |  | Oct 27 |
 | **Kymeta** | [Senior Solutions Engineer](https://spacejobs.now/jobs/kymeta/senior-solutions-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, Washington and 1 more | $130,000–$180,000/yr | Oct 23 |
 | **Amazon Leo** | [Senior Technical Program Mgr, Leo Customer Terminals](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-mgr-leo-customer-terminals?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $148,700–$201,200/yr | Oct 21 |
 | **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | Oct 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Arizona open to international students"
-description: "43 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "41 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Arizona open to international students
 
-**43 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 16 Dec 2026.**
+**41 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,16 +13,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Dec 15 |
 | **Comtech** | [Staff Hardware Engineer - SATCOM Modems](https://spacejobs.now/jobs/comtech/staff-hardware-engineer-satcom-modems?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
 | **Comtech** | [Staff FPGA Engineer](https://spacejobs.now/jobs/comtech/staff-fpga-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
 | **Viasat** | [Engineering Technician](https://spacejobs.now/jobs/viasat/engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $23.80–$50.96/hr | Dec 7 |
-| **Viasat** | [Staff Wiring Harness & Cable Design Engineer](https://spacejobs.now/jobs/viasat/staff-wiring-harness-cable-design-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $141,500–$224,000/yr | Dec 7 |
 | **Iridium** | [Software Engineer II](https://spacejobs.now/jobs/iridium/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ and 1 more | $83,000–$105,000/yr | Nov 25 |
 | **Iridium** | [Software Test Engineer I](https://spacejobs.now/jobs/iridium/software-test-engineer-i?utm_source=github&utm_medium=intl-list) | Chandler, AZ | $65,000–$81,000/yr | Nov 24 |
 | **Viasat** | [Quality Engineering Technician](https://spacejobs.now/jobs/viasat/quality-engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $24.28–$38.46/hr | Nov 12 |
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=intl-list) | Phoenix, AZ |  | Nov 12 |
 | **Comtech** | [Senior Manager, Contracts](https://spacejobs.now/jobs/comtech/senior-manager-contracts?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Nov 6 |
-| **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Nov 3 |
 | **Virgin Galactic** | [Manager, Manufacturing Operations](https://spacejobs.now/jobs/virgin-galactic/manager-manufacturing-operations?utm_source=github&utm_medium=intl-list) | Phoenix-Mesa, Arizona | $99,498–$151,719/yr | Oct 31 |
 | **Viasat** | [RF Payload Solutions Architect](https://spacejobs.now/jobs/viasat/rf-payload-solutions-architect?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $141,500–$224,000/yr | Oct 30 |
 | **Virgin Galactic** | [GSE Mechanic 2](https://spacejobs.now/jobs/virgin-galactic/gse-mechanic-2?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico and 1 more | $53,040–$72,665/yr | Oct 30 |
@@ -48,7 +47,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Senior Design Verification Engineer (Space)](https://spacejobs.now/jobs/viasat/senior-design-verification-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 23 |
 | **Solestial** | [Senior Thin Film Deposition Engineer](https://spacejobs.now/jobs/solestial/senior-thin-film-deposition-engineer?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Sep 21 |
 | **Viasat** | [Hardware/FPGA Engineer](https://spacejobs.now/jobs/viasat/hardware-fpga-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 17 |
-| **Solestial** | [Facilities & Equipment Technician](https://spacejobs.now/jobs/solestial/facilities-equipment-technician?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Sep 17 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Aug 21 |
 | **Viasat** | [Hardware Design Engineer](https://spacejobs.now/jobs/viasat/hardware-design-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Aug 14 |
 | **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |

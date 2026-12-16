@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Maryland open to international students"
-description: "45 open space roles in Maryland (AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "47 open space roles in Maryland (AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Maryland open to international students
 
-**45 open at 7 companies, most at AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL. Updated 16 Dec 2026.**
+**47 open at 7 companies, most at AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **ASRC Federal** | [Senior Project Support Specialist - Mission Operations GSFC](https://spacejobs.now/jobs/asrc-federal/senior-project-support-specialist-mission-operations-gsfc?utm_source=github&utm_medium=intl-list) | Greenbelt, MD |  | Dec 15 |
 | **ASRC Federal** | [Senior Project Support Specialist - NASA GSFC FPD](https://spacejobs.now/jobs/asrc-federal/senior-project-support-specialist-nasa-gsfc-fpd?utm_source=github&utm_medium=intl-list) | Greenbelt, MD |  | Dec 10 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
 | **AST SpaceMobile** | [Lead Harness Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-harness-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 3 |
@@ -21,7 +22,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Aeronautical Engineer IV](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-iv?utm_source=github&utm_medium=intl-list) | Severn, MD | $118,000–$219,100/yr | Nov 25 |
 | **Intuitive Machines** | [Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mechanisms-engineering-intern?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD |  | Nov 20 |
 | **Intuitive Machines** | [Logistics and Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/logistics-and-mechanisms-engineering-intern?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD |  | Nov 13 |
-| **ASRC Federal** | [Senior Communications Specialist - NASA Goddard](https://spacejobs.now/jobs/asrc-federal/senior-communications-specialist-nasa-goddard?utm_source=github&utm_medium=intl-list) | Greenbelt, MD |  | Nov 10 |
 | **Intuitive Machines** | [Network Engineer (Cisco & Extreme / FISMA](https://spacejobs.now/jobs/intuitive-machines/network-engineer-cisco-extreme-fisma?utm_source=github&utm_medium=intl-list) | Greenbelt, MD | $110,000–$120,000/yr | Nov 5 |
 | **Viasat** | [Senior Communications Systems Engineer](https://spacejobs.now/jobs/viasat/senior-communications-systems-engineer?utm_source=github&utm_medium=intl-list) | Germantown, MD | $120,500–$190,000/yr | Oct 30 |
 | **AST SpaceMobile** | [Assoc Electrical Software Test Engr Part Time](https://spacejobs.now/jobs/ast-spacemobile/assoc-electrical-software-test-engr-part-time?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 29 |
@@ -31,6 +31,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Senior Principal Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-principal-systems-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 20 |
 | **AST SpaceMobile** | [Mid-Level Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/mid-level-systems-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 20 |
 | **AST SpaceMobile** | [Electrical Engineer - Mid/Senior Level](https://spacejobs.now/jobs/ast-spacemobile/electrical-engineer-mid-senior-level?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 19 |
+| **AST SpaceMobile** | [Technical Project Manager](https://spacejobs.now/jobs/ast-spacemobile/technical-project-manager?utm_source=github&utm_medium=intl-list) | Hyderabad, Telangana, India and 3 more |  | Oct 5 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **AST SpaceMobile** | [RAN Wireless NOC Engineer](https://spacejobs.now/jobs/ast-spacemobile/ran-wireless-noc-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Sep 23 |
@@ -42,6 +43,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 25 |
 | **AST SpaceMobile** | [Principal FSW Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-fsw-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 24 |
 | **AST SpaceMobile** | [Senior NTN Service Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-ntn-service-validation-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 21 |
+| **AST SpaceMobile** | [Automation Developer - Service Enablement](https://spacejobs.now/jobs/ast-spacemobile/automation-developer-service-enablement?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 21 |
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 15 |
 | **AST SpaceMobile** | [Dynamic Scheduler DSP Algorithm Engineer](https://spacejobs.now/jobs/ast-spacemobile/dynamic-scheduler-dsp-algorithm-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 15 |
 | **Johns Hopkins APL** | [2027 Co-op – Spacecraft Power Engineering](https://spacejobs.now/jobs/johns-hopkins-apl/2027-co-op-spacecraft-power-engineering?utm_source=github&utm_medium=intl-list) | Laurel, MD | $22.60/hr | Aug 13 |

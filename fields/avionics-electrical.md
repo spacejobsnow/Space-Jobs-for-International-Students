@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "90 open avionics and electrical roles at US space companies (E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Viasat, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "89 open avionics and electrical roles at US space companies (E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**90 open at 28 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Viasat, Astrolab. Updated 16 Dec 2026.**
+**89 open at 28 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [System Engineer III (Power Systems Engineering)](https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
 | **Aerodyne Industries** | [Remote PCB Designer - NASA Avionics Systems (R0173086) (A)](https://spacejobs.now/jobs/aerodyne-industries/remote-pcb-designer-nasa-avionics-systems-r0173086-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 10 |
 | **Comtech** | [Staff Hardware Engineer - SATCOM Modems](https://spacejobs.now/jobs/comtech/staff-hardware-engineer-satcom-modems?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
 | **Comtech** | [Staff FPGA Engineer](https://spacejobs.now/jobs/comtech/staff-fpga-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
@@ -22,7 +23,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 9 |
 | **Sierra Lobo** | [Electrical Engineer, Facilities](https://spacejobs.now/jobs/sierra-lobo/electrical-engineer-facilities?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 7 |
-| **Viasat** | [Staff Wiring Harness & Cable Design Engineer](https://spacejobs.now/jobs/viasat/staff-wiring-harness-cable-design-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $141,500–$224,000/yr | Dec 7 |
 | **Anduril** | [Senior Signal Integrity Engineer, Space](https://spacejobs.now/jobs/anduril/senior-signal-integrity-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $167,000–$222,000/yr | Dec 3 |
 | **AST SpaceMobile** | [Lead Harness Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-harness-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 3 |
 | **Lockheed Martin** | [Hardware Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=intl-list) | MD | $65,500–$121,700/yr | Dec 2 |
@@ -60,7 +60,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **X-Bow Systems** | [Hardware Engineer – Ordnance and Energetic Safety Systems](https://spacejobs.now/jobs/x-bow-systems/hardware-engineer-ordnance-and-energetic-safety-systems?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Oct 14 |
 | **X-Bow Systems** | [Sr. Electrical Engineer (eISD, ESAD, Fuzing, Initiators)](https://spacejobs.now/jobs/x-bow-systems/sr-electrical-engineer-eisd-esad-fuzing-initiators?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Oct 14 |
 | **BAE Systems Space & Mission Systems** | [Senior Principal FPGA Verification Engineer - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-fpga-verification-engineer-30k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, Colorado | $132,962–$226,035/yr | Oct 14 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Hardware Engineer III](https://spacejobs.now/jobs/jpl/guidance-and-control-hardware-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $145,808–$182,728/yr | Oct 7 |
 | **Red Canyon Engineering & Software** | [Electrical Engineer III](https://spacejobs.now/jobs/red-canyon-software/electrical-engineer-iii?utm_source=github&utm_medium=intl-list) | Louisville, CO | $50–$100/hr | Oct 6 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Lockheed Martin** | [Electronics Engineer III, Digital Circuit Design](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-digital-circuit-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,300–$204,900/yr | Sep 30 |
@@ -84,11 +83,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Senior Opto/Electrical Harness Engineer — Antenna Systems](https://spacejobs.now/jobs/e-space/senior-opto-electrical-harness-engineer-antenna-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$190,000/yr | Jun 22 |
 | **E-Space** | [PV Design Engineer](https://spacejobs.now/jobs/e-space/pv-design-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Jun 1 |
 | **E-Space** | [PCB Design Engineer – Altium / Schematic & Layout](https://spacejobs.now/jobs/e-space/pcb-design-engineer-altium-schematic-layout?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $130,000–$200,000/yr | May 17 |
-| **E-Space** | [Senior ASIC Design Engineer – Processor Subsystem](https://spacejobs.now/jobs/e-space/senior-asic-design-engineer-processor-subsystem?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $150,000–$220,000/yr | May 8 |
-| **E-Space** | [SoC Power Architecture Engineer - Processor Subsystem](https://spacejobs.now/jobs/e-space/soc-power-architecture-engineer-processor-subsystem?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $150,000–$220,000/yr | May 8 |
+| **E-Space** | [Senior ASIC Design Engineer – Processor Subsystem](https://spacejobs.now/jobs/e-space/senior-asic-design-engineer-processor-subsystem?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 8 |
+| **E-Space** | [SoC Power Architecture Engineer - Processor Subsystem](https://spacejobs.now/jobs/e-space/soc-power-architecture-engineer-processor-subsystem?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 8 |
 | **E-Space** | [Senior Static Timing Analysis (STA) Methodology Engineer](https://spacejobs.now/jobs/e-space/senior-static-timing-analysis-sta-methodology-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
-| **E-Space** | [Senior EM/IR Engineer](https://spacejobs.now/jobs/e-space/senior-em-ir-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$220,000/yr | May 6 |
-| **E-Space** | [FPGA / VLSI Engineer](https://spacejobs.now/jobs/e-space/fpga-vlsi-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$220,000/yr | May 6 |
+| **E-Space** | [Senior EM/IR Engineer](https://spacejobs.now/jobs/e-space/senior-em-ir-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
+| **E-Space** | [FPGA / VLSI Engineer](https://spacejobs.now/jobs/e-space/fpga-vlsi-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | May 6 |
 | **E-Space** | [Silicon Platform Engineer](https://spacejobs.now/jobs/e-space/silicon-platform-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 1 |
 | **Anduril** | [Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $132,000–$175,000/yr | Apr 15 |
 | **Anduril** | [Staff Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/staff-electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $183,000–$243,000/yr | Apr 15 |
@@ -96,10 +95,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [HW Development Engineer](https://spacejobs.now/jobs/amazon-leo/hw-development-engineer?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $117,300–$160,000/yr | Mar 30 |
 | **E-Space** | [Staff Harness & Interconnect Engineer](https://spacejobs.now/jobs/e-space/staff-harness-interconnect-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Mar 18 |
 | **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Jan 20 |
-| **E-Space** | [Staff Satellite Electrical Engineer – Mixed Signal Circuits](https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $120,000–$200,000/yr | Oct 9 |
+| **E-Space** | [Staff Satellite Electrical Engineer – Mixed Signal Circuits](https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$200,000/yr | Oct 9 |
 | **Anduril** | [Senior Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/senior-electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $147,000–$196,000/yr | Sep 12 |
-| **E-Space** | [Staff Battery Electrical Engineer](https://spacejobs.now/jobs/e-space/staff-battery-electrical-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA |  | Sep 5 |
-| **E-Space** | [Staff Satellite FPGA Engineer (Digital Logic)](https://spacejobs.now/jobs/e-space/staff-satellite-fpga-engineer-digital-logic?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $150,000–$250,000/yr | Aug 29 |
-| **E-Space** | [Avionics Engineering Lead](https://spacejobs.now/jobs/e-space/avionics-engineering-lead?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $150,000–$220,000/yr | Jul 24 |
-| **E-Space** | [System Electrical Engineer](https://spacejobs.now/jobs/e-space/system-electrical-engineer?utm_source=github&utm_medium=intl-list) | Saratoga, CA | $110,000–$200,000/yr | Mar 4 |
+| **E-Space** | [Staff Battery Electrical Engineer](https://spacejobs.now/jobs/e-space/staff-battery-electrical-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | Sep 5 |
+| **E-Space** | [Staff Satellite FPGA Engineer (Digital Logic)](https://spacejobs.now/jobs/e-space/staff-satellite-fpga-engineer-digital-logic?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$250,000/yr | Aug 29 |
+| **E-Space** | [Avionics Engineering Lead](https://spacejobs.now/jobs/e-space/avionics-engineering-lead?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Jul 24 |
+| **E-Space** | [System Electrical Engineer](https://spacejobs.now/jobs/e-space/system-electrical-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $110,000–$200,000/yr | Mar 4 |
 | **Reflect Orbital** | [Avionics Engineer](https://spacejobs.now/jobs/reflect-orbital/avionics-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Feb 7 |

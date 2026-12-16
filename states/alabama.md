@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "25 open space roles in Alabama (Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "27 open space roles in Alabama (Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**25 open at 8 companies, most at Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries. Updated 16 Dec 2026.**
+**27 open at 9 companies, most at Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, US Space Force. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,12 +13,14 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **US Space Force** | [Operations Research Analyst](https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 11 |
+| **NASA** | [Government Information Specialist (FOIA)](https://spacejobs.now/jobs/nasa/government-information-specialist-foia?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $89,508–$172,980/yr | Dec 16 |
+| **US Space Force** | [Security Cooperation Analyst](https://spacejobs.now/jobs/us-space-force/security-cooperation-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 15 |
+| **US Space Force** | [Operations Research Analyst](https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 15 |
+| **Lockheed Martin** | [Subcontract Administration](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $67,400–$125,200/yr | Dec 10 |
+| **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-level-3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $85,300–$178,100/yr | Dec 10 |
 | **Aerodyne Industries** | [Thermography Engineering Technician (R0163220) (J)](https://spacejobs.now/jobs/aerodyne-industries/thermography-engineering-technician-r0163220-j?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $30–$50/hr | Dec 9 |
-| **Lockheed Martin** | [Quality Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 4 more | $85,300–$198,000/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
-| **Lockheed Martin** | [Quality Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-e2?utm_source=github&utm_medium=intl-list) | Courtland, AL and 4 more | $70,500–$147,300/yr | Dec 2 |
-| **Lockheed Martin** | [Manufacturing Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $85,300–$178,100/yr | Nov 24 |
+| **Lockheed Martin** | [Manufacturing Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $85,300–$178,100/yr | Nov 24 |
 | **Lockheed Martin** | [Shipping & Receiving Assistant Spec](https://spacejobs.now/jobs/lockheed-martin/shipping-receiving-assistant-spec?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $42,700–$79,300/yr | Nov 23 |
 | **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Nov 23 |
 | **Lockheed Martin** | [Industrial Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | MS and 4 more | $85,300–$178,100/yr | Nov 16 |

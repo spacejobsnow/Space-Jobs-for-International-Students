@@ -13,11 +13,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **US Space Force** | [Telecommunications Specialist](https://spacejobs.now/jobs/us-space-force/telecommunications-specialist?utm_source=github&utm_medium=intl-list) | Wheeler Army Airfield, HI and 1 more | $91,870–$144,457/yr | Dec 8 |
 | **NASA** | [Chief, Aircraft Operations Division](https://spacejobs.now/jobs/nasa/chief-aircraft-operations-division?utm_source=github&utm_medium=intl-list) | Houston, TX | $197,201–$210,811/yr | Dec 8 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level 2](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-2?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
+| **US Space Force** | [Narrowband SATCOM Planner](https://spacejobs.now/jobs/us-space-force/narrowband-satcom-planner?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $91,870–$119,434/yr | Nov 21 |
 | **Intuitive Machines** | [Mission Operations Support Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mission-operations-support-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Intuitive Machines** | [Lunar Lander Mission Operations Intern](https://spacejobs.now/jobs/intuitive-machines/lunar-lander-mission-operations-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 13 |
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 13 |

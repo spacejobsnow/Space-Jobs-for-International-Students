@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "25 open propulsion roles at US space companies (Intuitive Machines, X-Bow Systems, Lockheed Martin, Blue Canyon Technologies, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "24 open propulsion roles at US space companies (Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**25 open at 10 companies, most at Intuitive Machines, X-Bow Systems, Lockheed Martin, Blue Canyon Technologies, Virgin Galactic. Updated 16 Dec 2026.**
+**24 open at 9 companies, most at Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,7 +17,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Blue Canyon Technologies** | [Principal Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/principal-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $130,000–$230,000/yr | Nov 16 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $156,000–$210,000/yr | Nov 10 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Propulsion Systems Engineer II](https://spacejobs.now/jobs/jpl/propulsion-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Nov 10 |
 | **X-Bow Systems** | [Propellant Chemist I / II](https://spacejobs.now/jobs/x-bow-systems/propellant-chemist-i-ii?utm_source=github&utm_medium=intl-list) | Socorro, NM |  | Nov 6 |
 | **Blue Canyon Technologies** | [Sr. Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list) | Lafayette, Colorado |  | Nov 4 |
 | **X-Bow Systems** | [Solid Rocket Motor (SRM) Ballistics Engineer (4+ yrs Industry Experience)](https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-ballistics-engineer-4-yrs-industry-experience?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Nov 3 |

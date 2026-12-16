@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in New Mexico open to international students"
-description: "41 open space roles in New Mexico (Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "40 open space roles in New Mexico (Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in New Mexico open to international students
 
-**41 open at 4 companies, most at Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems. Updated 16 Dec 2026.**
+**40 open at 5 companies, most at Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems, US Space Force. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/new-mexico?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -21,11 +21,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Civil Engineer](https://spacejobs.now/jobs/sierra-lobo/civil-engineer?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
 | **Sierra Lobo** | [Mechanical Engineer, Facilities 3/4](https://spacejobs.now/jobs/sierra-lobo/mechanical-engineer-facilities-3-4?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=intl-list) | NM | $18.94–$29.00/hr | Dec 4 |
-| **National Radio Astronomy Observatory** | [Software Engineer Group Lead, Science User Applications](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-group-lead-science-user-applications?utm_source=github&utm_medium=intl-list) | Socorro, NM and 2 more | $123,000–$153,000/yr | Dec 4 |
+| **US Space Force** | [Senior Financial Management Analyst](https://spacejobs.now/jobs/us-space-force/senior-financial-management-analyst?utm_source=github&utm_medium=intl-list) | Kirtland AFB, NM | $90,479–$139,871/yr | Dec 4 |
 | **National Radio Astronomy Observatory** | [Electronics Engineer II-III, UPDATED](https://spacejobs.now/jobs/national-radio-astronomy-observatory/electronics-engineer-ii-iii-updated?utm_source=github&utm_medium=intl-list) | Albuquerque, NM | $87,000–$121,000/yr | Nov 20 |
 | **National Radio Astronomy Observatory** | [Assistant Scientist/A](https://spacejobs.now/jobs/national-radio-astronomy-observatory/assistant-scientist-a?utm_source=github&utm_medium=intl-list) | Socorro, NM and 1 more |  | Nov 20 |
-| **Sierra Lobo** | [Mechanic Welder](https://spacejobs.now/jobs/sierra-lobo/mechanic-welder?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
 | **Sierra Lobo** | [Metrology Technician C](https://spacejobs.now/jobs/sierra-lobo/metrology-technician-c?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
+| **Sierra Lobo** | [Mechanic Welder](https://spacejobs.now/jobs/sierra-lobo/mechanic-welder?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
 | **Sierra Lobo** | [Pipefitter - Surge Worker](https://spacejobs.now/jobs/sierra-lobo/pipefitter-surge-worker?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
 | **National Radio Astronomy Observatory** | [Software Engineer III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-iii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $79,000–$121,000/yr | Nov 6 |
 | **National Radio Astronomy Observatory** | [Engineer Group Lead, VLA](https://spacejobs.now/jobs/national-radio-astronomy-observatory/engineer-group-lead-vla?utm_source=github&utm_medium=intl-list) | Socorro, NM and 1 more | $123,000–$153,000/yr | Nov 6 |
@@ -52,5 +52,4 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virgin Galactic** | [SpaceWrench, Avionics Technician](https://spacejobs.now/jobs/virgin-galactic/spacewrench-avionics-technician?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $64,235–$90,235/yr | Oct 30 |
 | **Virgin Galactic** | [Supervisor, Tool Control](https://spacejobs.now/jobs/virgin-galactic/supervisor-tool-control?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $80,855–$123,342/yr | Oct 30 |
 | **National Radio Astronomy Observatory** | [Division Head, Information Security](https://spacejobs.now/jobs/national-radio-astronomy-observatory/division-head-information-security?utm_source=github&utm_medium=intl-list) | Socorro, NM and 2 more |  | Oct 30 |
-| **National Radio Astronomy Observatory** | [Data Center & Network - Group Lead, EIT](https://spacejobs.now/jobs/national-radio-astronomy-observatory/data-center-network-group-lead-eit?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more |  | Oct 30 |
 | **National Radio Astronomy Observatory** | [Telescope Mechanic II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/telescope-mechanic-ii-iii?utm_source=github&utm_medium=intl-list) | NM | $22.75–$32.31/hr | Oct 20 |
