@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "42 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Viasat, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "42 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Viasat, Elveo Mobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**42 open at 17 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Viasat, US Space Force. Updated 14 Dec 2026.**
+**42 open at 17 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Viasat, Elveo Mobile. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

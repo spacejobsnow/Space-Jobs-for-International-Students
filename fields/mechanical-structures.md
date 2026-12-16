@@ -5,7 +5,7 @@ description: "111 open mechanical, structures and thermal roles at US space comp
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**111 open at 29 companies, most at Relativity Space, Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile. Updated 14 Dec 2026.**
+**111 open at 29 companies, most at Relativity Space, Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

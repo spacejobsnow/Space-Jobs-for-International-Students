@@ -5,7 +5,7 @@ description: "246 open business and programs roles at US space companies (NASA J
 
 # Business and programs space jobs open to international students (US)
 
-**246 open at 45 companies, most at NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Lockheed Martin, AST SpaceMobile, Viasat. Updated 14 Dec 2026.**
+**246 open at 45 companies, most at NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Lockheed Martin, AST SpaceMobile, Viasat. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

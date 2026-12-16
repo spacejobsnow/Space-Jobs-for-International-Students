@@ -5,7 +5,7 @@ description: "44 open science, imaging and earth data roles at US space companie
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**44 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, TRL11, AST SpaceMobile. Updated 14 Dec 2026.**
+**44 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, TRL11, AST SpaceMobile. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

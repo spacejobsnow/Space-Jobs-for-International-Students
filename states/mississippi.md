@@ -5,7 +5,7 @@ description: "15 open space roles in Mississippi (Relativity Space, Lockheed Mar
 
 # Space jobs in Mississippi open to international students
 
-**15 open at 3 companies, most at Relativity Space, Lockheed Martin, ASRC Federal. Updated 14 Dec 2026.**
+**15 open at 3 companies, most at Relativity Space, Lockheed Martin, ASRC Federal. Updated 16 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mississippi?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
