@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "103 open mechanical, structures and thermal roles at US space companies (Relativity Space, Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "84 open mechanical, structures and thermal roles at US space companies (Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**103 open at 29 companies, most at Relativity Space, Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space. Updated 16 Dec 2026.**
+**84 open at 28 companies, most at Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, Lockheed Martin. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -20,8 +20,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Reflect Orbital** | [Structural Dynamics Engineer](https://spacejobs.now/jobs/reflect-orbital/structural-dynamics-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Dec 11 |
 | **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $39.68–$109.58/hr | Dec 11 |
 | **Lockheed Martin** | [Senior Thermal Engineer, Orion Program](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-engineer-orion-program?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 9 |
-| **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=intl-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Engineer IV](https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $159,952–$190,632/yr | Dec 8 |
 | **Intuitive Machines** | [Thermal Protection System Engineer](https://spacejobs.now/jobs/intuitive-machines/thermal-protection-system-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
 | **TRL11** | [Lead Mechanical Engineer](https://spacejobs.now/jobs/trl11/lead-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Irvine, California |  | Dec 4 |
 | **MMA Design** | [Principal Mechanical Engineer (IV)](https://spacejobs.now/jobs/mma-design/principal-mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $105,000–$207,000/yr | Dec 3 |
@@ -31,10 +29,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Mechanical Engineer III: Machine-Ground Interaction Specialist](https://spacejobs.now/jobs/jpl/robotics-mechanical-engineer-iii-machine-ground-interaction-specialist?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $152,360–$189,280/yr | Dec 2 |
 | **Busek** | [Electro-Mechanical Engineer (Engineering / Design Team)](https://spacejobs.now/jobs/busek/electro-mechanical-engineer-engineering-design-team?utm_source=github&utm_medium=intl-list) | Natick, MA | $85,000–$150,000/yr | Nov 30 |
 | **Lockheed Martin** | [Aeronautical Engineer IV](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-iv?utm_source=github&utm_medium=intl-list) | Severn, MD | $118,000–$219,100/yr | Nov 25 |
-| **Relativity Space** | [New Grad 2027 - Aerodynamics Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=intl-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Intuitive Machines** | [Mechanisms Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mechanisms-engineering-intern?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD |  | Nov 20 |
-| **Relativity Space** | [Senior Launch Mechanical Engineer - Launch Structures](https://spacejobs.now/jobs/relativity-space/senior-launch-mechanical-engineer-launch-structures?utm_source=github&utm_medium=intl-list) | Cape Canaveral, Florida | $124,000–$186,000/yr | Nov 19 |
-| **Relativity Space** | [Senior Robotics Hardware Engineer, Grinding](https://spacejobs.now/jobs/relativity-space/senior-robotics-hardware-engineer-grinding?utm_source=github&utm_medium=intl-list) | Long Beach, California | $146,000–$218,000/yr | Nov 19 |
 | **Red Canyon Engineering & Software** | [Structural Engineer IV](https://spacejobs.now/jobs/red-canyon-software/structural-engineer-iv?utm_source=github&utm_medium=intl-list) | Louisville, CO | $75–$100/hr | Nov 19 |
 | **ThinKom Solutions** | [Principal Mechanical Engineer](https://spacejobs.now/jobs/thinkom/principal-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Oklahoma City, OK and 1 more | $120,000–$200,000/yr | Nov 18 |
 | **ThinKom Solutions** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/thinkom/senior-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Oklahoma City, OK and 1 more | $100,000–$160,000/yr | Nov 18 |
@@ -78,22 +73,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Senior Mechanical Systems Designer](https://spacejobs.now/jobs/e-space/senior-mechanical-systems-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Oct 14 |
 | **Intuitive Machines** | [Mid Level Stress Analyst - Nebula](https://spacejobs.now/jobs/intuitive-machines/mid-level-stress-analyst-nebula?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 8 |
 | **CACI** | [NASA Space Suit Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-suit-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Oct 2 |
-| **Relativity Space** | [Senior Materials & Processes Engineer, Adhesives and Sealants](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-adhesives-and-sealants?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Oct 1 |
-| **Relativity Space** | [Senior Materials & Processes Engineer, Thermal Protection Systems & Soft Goods](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-thermal-protection-systems-soft-goods?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Oct 1 |
-| **Relativity Space** | [Staff Materials & Processes Engineer, Avionics](https://spacejobs.now/jobs/relativity-space/staff-materials-processes-engineer-avionics?utm_source=github&utm_medium=intl-list) | Long Beach, California | $150,000–$226,000/yr | Oct 1 |
 | **Virginia Space** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/virginia-space/mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Lockheed Martin** | [Mechanical Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $85,300–$158,300/yr | Sep 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Structural Systems Engineer II](https://spacejobs.now/jobs/jpl/structural-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $114,608–$139,880/yr | Sep 25 |
-| **Relativity Space** | [Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=intl-list) | Long Beach, California | $90,000–$136,000/yr | Sep 22 |
 | **Intuitive Machines** | [Sr. Structural Dynamics Test Engineer](https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Kymeta** | [Senior Sustaining Engineer](https://spacejobs.now/jobs/kymeta/senior-sustaining-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, Washington | $150,000–$180,000/yr | Sep 22 |
 | **Intuitive Machines** | [Sr. Mechanisms Engineer - Surface Mobility](https://spacejobs.now/jobs/intuitive-machines/sr-mechanisms-engineer-surface-mobility?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD | $85,000–$205,000/yr | Sep 21 |
 | **Inflection Space Systems** | [Spacecraft Analyst](https://spacejobs.now/jobs/inflection-space-systems/spacecraft-analyst?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 20 |
-| **Relativity Space** | [Senior Materials & Processes Engineer, Welding](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-welding?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Sep 19 |
-| **Relativity Space** | [Vehicle Mechanisms Engineer I - 2026 Graduate](https://spacejobs.now/jobs/relativity-space/vehicle-mechanisms-engineer-i-2026-graduate?utm_source=github&utm_medium=intl-list) | Long Beach, California | $90,000–$136,000/yr | Sep 11 |
 | **ASRC Federal** | [ORION Stress Analyst Engineer](https://spacejobs.now/jobs/asrc-federal/orion-stress-analyst-engineer?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Sep 1 |
 | **Lockheed Martin** | [Senior Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-stress-analyst?utm_source=github&utm_medium=intl-list) | Englewood, CO | $95,900–$219,100/yr | Aug 27 |
-| **Relativity Space** | [Senior Manager, Vehicle Fluids Analysis](https://spacejobs.now/jobs/relativity-space/senior-manager-vehicle-fluids-analysis?utm_source=github&utm_medium=intl-list) | Long Beach, California | $184,000–$276,000/yr | Aug 24 |
 | **Venus Aerospace** | [Propulsion Drawing Checker/CAD Modeler](https://spacejobs.now/jobs/venus-aerospace/propulsion-drawing-checker-cad-modeler?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Aug 10 |
 | **Intuitive Machines** | [Propulsion Engineer - Plumbing Design and Fabrication](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-plumbing-design-and-fabrication?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 24 |
 | **Amazon Leo** | [Sr Tools Applications Engineer](https://spacejobs.now/jobs/amazon-leo/sr-tools-applications-engineer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $151,200–$204,600/yr | Jul 20 |
@@ -102,17 +90,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **MMA Design** | [R+D Engineer](https://spacejobs.now/jobs/mma-design/r-d-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $86,000–$116,000/yr | Jun 24 |
 | **MMA Design** | [Senior Mechanical Engineer (III)](https://spacejobs.now/jobs/mma-design/senior-mechanical-engineer-iii?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $85,000–$158,000/yr | Jun 24 |
 | **AST SpaceMobile** | [MGSE Engineer](https://spacejobs.now/jobs/ast-spacemobile/mgse-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Mar 23 |
-| **Relativity Space** | [Senior Mechanical Design & Analysis Engineer, Tooling](https://spacejobs.now/jobs/relativity-space/senior-mechanical-design-analysis-engineer-tooling?utm_source=github&utm_medium=intl-list) | Long Beach, California | $122,000–$182,000/yr | Mar 19 |
 | **Intuitive Machines** | [Senior Stress Analyst](https://spacejobs.now/jobs/intuitive-machines/senior-stress-analyst?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Mar 19 |
-| **Relativity Space** | [Lead, Structural Analysis Engineering (Stress, Fatigue & Damage Tolerance)](https://spacejobs.now/jobs/relativity-space/lead-structural-analysis-engineering-stress-fatigue-damage-tolerance?utm_source=github&utm_medium=intl-list) | Long Beach, California | $136,000–$204,000/yr | Mar 18 |
-| **Relativity Space** | [Mechanical Engineer II](https://spacejobs.now/jobs/relativity-space/mechanical-engineer-ii?utm_source=github&utm_medium=intl-list) | Mississippi | $104,000–$156,000/yr | Feb 5 |
-| **Relativity Space** | [Senior Mechanical Engineer, Tooling](https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-tooling?utm_source=github&utm_medium=intl-list) | Long Beach, California | $122,000–$182,000/yr | Jan 12 |
 | **AST SpaceMobile** | [Satellite Mechanical/Structural Engineer](https://spacejobs.now/jobs/ast-spacemobile/satellite-mechanical-structural-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Dec 20 |
 | **AST SpaceMobile** | [Senior Satellite Mechanical Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-satellite-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 26 |
-| **Relativity Space** | [Senior Materials & Processes Engineer, Powder Bed Fusion](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-powder-bed-fusion?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Sep 26 |
-| **Relativity Space** | [Senior Materials & Processes Engineer, Turbomachinery](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-turbomachinery?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Sep 26 |
 | **E-Space** | [Materials & Process Engineer](https://spacejobs.now/jobs/e-space/materials-process-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$190,000/yr | Aug 23 |
 | **Reflect Orbital** | [Mechanical Engineer](https://spacejobs.now/jobs/reflect-orbital/mechanical-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Feb 7 |
-| **Relativity Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $132,000–$198,000/yr | Feb 12 |
 | **E-Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/e-space/senior-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$210,000/yr | Nov 7 |
 | **E-Space** | [Mechanical Engineer, Structures](https://spacejobs.now/jobs/e-space/mechanical-engineer-structures?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $90,000–$150,000/yr | Jan 27 |

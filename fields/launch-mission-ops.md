@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "35 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Relativity Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "32 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**35 open at 16 companies, most at AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Relativity Space. Updated 16 Dec 2026.**
+**32 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -15,13 +15,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 |---|---|---|---|---|
 | **NASA** | [Chief, Aircraft Operations Division](https://spacejobs.now/jobs/nasa/chief-aircraft-operations-division?utm_source=github&utm_medium=intl-list) | Houston, TX | $197,201–$210,811/yr | Dec 8 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level 2](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-2?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
 | **US Space Force** | [Narrowband SATCOM Planner](https://spacejobs.now/jobs/us-space-force/narrowband-satcom-planner?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $91,870–$119,434/yr | Nov 21 |
 | **Intuitive Machines** | [Mission Operations Support Engineering Intern](https://spacejobs.now/jobs/intuitive-machines/mission-operations-support-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Intuitive Machines** | [Lunar Lander Mission Operations Intern](https://spacejobs.now/jobs/intuitive-machines/lunar-lander-mission-operations-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 13 |
 | **Intuitive Machines** | [Satellite Mission Operations Intern – Altus](https://spacejobs.now/jobs/intuitive-machines/satellite-mission-operations-intern-altus?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 13 |
-| **Relativity Space** | [Staff Launch Mechanical Engineer - Launch Structures](https://spacejobs.now/jobs/relativity-space/staff-launch-mechanical-engineer-launch-structures?utm_source=github&utm_medium=intl-list) | Cape Canaveral, Florida | $150,000–$226,000/yr | Nov 9 |
 | **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **Astrolab** | [Mission Operations Engineer](https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $145,000–$160,000/yr | Oct 30 |
 | **Virgin Galactic** | [Pilot](https://spacejobs.now/jobs/virgin-galactic/pilot?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $260,000–$278,750/yr | Oct 30 |
@@ -45,6 +43,5 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lunar Outpost** | [Lead Mission Director](https://spacejobs.now/jobs/lunar-outpost/lead-mission-director?utm_source=github&utm_medium=intl-list) | Golden, Colorado |  | Jun 2 |
 | **Intuitive Machines** | [Bus Manager Console Operator](https://spacejobs.now/jobs/intuitive-machines/bus-manager-console-operator?utm_source=github&utm_medium=intl-list) | Houston, TX |  | May 14 |
 | **Intuitive Machines** | [Mission Operations Engineer - Lunar Data Network](https://spacejobs.now/jobs/intuitive-machines/mission-operations-engineer-lunar-data-network?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Apr 20 |
-| **Relativity Space** | [Senior Launch Pad Technician](https://spacejobs.now/jobs/relativity-space/senior-launch-pad-technician?utm_source=github&utm_medium=intl-list) | Cape Canaveral, Florida | $34.40–$51.60/hr | Apr 14 |
 | **ASRC Federal** | [Training Coordinator](https://spacejobs.now/jobs/asrc-federal/training-coordinator?utm_source=github&utm_medium=intl-list) | Suitland-Silver Hill, MD |  | Mar 20 |
 | **AST SpaceMobile** | [Launch Operations Mechanical Engineer Lead](https://spacejobs.now/jobs/ast-spacemobile/launch-operations-mechanical-engineer-lead?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Feb 12 |

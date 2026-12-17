@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "76 open quality and mission assurance roles at US space companies (AST SpaceMobile, Relativity Space, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "67 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**76 open at 25 companies, most at AST SpaceMobile, Relativity Space, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Virgin Galactic. Updated 16 Dec 2026.**
+**67 open at 25 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Transportation Assistant (Personal Property/Inspector)](https://spacejobs.now/jobs/us-space-force/transportation-assistant-personal-property-inspector?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $51,792–$67,331/yr | Dec 16 |
 | **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
 | **Astrolab** | [Quality Inspector](https://spacejobs.now/jobs/astrolab/quality-inspector?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $35–$50/hr | Dec 11 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
@@ -48,40 +49,30 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virgin Galactic** | [Safety Specialist](https://spacejobs.now/jobs/virgin-galactic/safety-specialist?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $69,550–$100,925/yr | Oct 30 |
 | **Virgin Galactic** | [Sr. Inspector, Quality (A&P)](https://spacejobs.now/jobs/virgin-galactic/sr-inspector-quality-a-p?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
 | **Viasat** | [Senior Supplier Quality Engineer](https://spacejobs.now/jobs/viasat/senior-supplier-quality-engineer?utm_source=github&utm_medium=intl-list) | Duluth, GA | $117,500–$185,500/yr | Oct 30 |
-| **Relativity Space** | [Senior NDE Inspector, Radiography, First Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-first-shift?utm_source=github&utm_medium=intl-list) | Mississippi | $35.20–$52.80/hr | Oct 29 |
 | **Busek** | [Supplier Quality Engineer](https://spacejobs.now/jobs/busek/supplier-quality-engineer?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Oct 29 |
 | **ALL.SPACE** | [Supplier Quality Manager](https://spacejobs.now/jobs/all-space/supplier-quality-manager?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 29 |
-| **Relativity Space** | [Build Reliability Engineer II](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-ii?utm_source=github&utm_medium=intl-list) | Long Beach, California | $104,000–$156,000/yr | Oct 28 |
 | **Lockheed Martin** | [Inspector Asc](https://spacejobs.now/jobs/lockheed-martin/inspector-asc?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $21.32–$42.33/hr | Oct 28 |
 | **X-Bow Systems** | [HazOps Engineer](https://spacejobs.now/jobs/x-bow-systems/hazops-engineer?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 28 |
-| **Relativity Space** | [Build Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-i?utm_source=github&utm_medium=intl-list) | Long Beach, California | $90,000–$136,000/yr | Oct 27 |
 | **AST SpaceMobile** | [Quality Inspector II, 4th Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-4th-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electrical Safety Engineer III](https://spacejobs.now/jobs/jpl/electrical-safety-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $137,072–$164,528/yr | Oct 22 |
 | **Lockheed Martin** | [Insp Electronics Mfg Processes](https://spacejobs.now/jobs/lockheed-martin/insp-electronics-mfg-processes?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $27.69–$47.73/hr | Oct 20 |
 | **Northrop Grumman** | [(Skillbridge) Flight Inspector 2/3](https://spacejobs.now/jobs/northrop-grumman/skillbridge-flight-inspector-2-3?utm_source=github&utm_medium=intl-list) | FL | $52,700–$87,900/yr | Oct 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Parts Engineer II](https://spacejobs.now/jobs/jpl/parts-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $109,512–$130,416/yr | Oct 19 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer-e2?utm_source=github&utm_medium=intl-list) | FL | $59,900–$111,300/yr | Oct 12 |
-| **Relativity Space** | [Senior Build Reliability Engineer, Weekend Shift](https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-weekend-shift?utm_source=github&utm_medium=intl-list) | Long Beach, California | $122,000–$182,000/yr | Oct 9 |
-| **Relativity Space** | [Senior NDE Inspector, Radiography, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-second-shift?utm_source=github&utm_medium=intl-list) | Long Beach, California | $35.20–$52.80/hr | Oct 8 |
-| **Relativity Space** | [Senior NDE Inspector, Ultrasonic, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-ultrasonic-second-shift?utm_source=github&utm_medium=intl-list) | Long Beach, California | $35.20–$52.80/hr | Oct 8 |
 | **Busek** | [Electrical Quality Engineer (PCB experience)](https://spacejobs.now/jobs/busek/electrical-quality-engineer-pcb-experience?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Oct 7 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Hardware Quality Assurance Engineer II](https://spacejobs.now/jobs/jpl/hardware-quality-assurance-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $98,384–$116,688/yr | Oct 6 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=intl-list) | Orlando, FL | $90,800–$199,700/yr | Oct 6 |
 | **Virginia Space** | [Safety and Quality Intern](https://spacejobs.now/jobs/virginia-space/safety-and-quality-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Sep 30 |
-| **Relativity Space** | [Senior Build Reliability Engineer, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-second-shift?utm_source=github&utm_medium=intl-list) | Long Beach, California | $122,000–$182,000/yr | Sep 28 |
 | **Intuitive Machines** | [Radiation Safety Officer](https://spacejobs.now/jobs/intuitive-machines/radiation-safety-officer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
 | **Intuitive Machines** | [Quality Engineer](https://spacejobs.now/jobs/intuitive-machines/quality-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Weld Inspector, Aerospace Level II](https://spacejobs.now/jobs/intuitive-machines/weld-inspector-aerospace-level-ii?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Software Quality & Test Lead Engineer](https://spacejobs.now/jobs/intuitive-machines/software-quality-test-lead-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 1 |
 | **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |
-| **Relativity Space** | [Senior Build Reliability Engineer, Fluids](https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-fluids?utm_source=github&utm_medium=intl-list) | Long Beach, California | $122,000–$182,000/yr | Jul 30 |
 | **AST SpaceMobile** | [Quality Inspector II, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 9 |
 | **Solestial** | [Quality Manager](https://spacejobs.now/jobs/solestial/quality-manager?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Jul 1 |
-| **Amazon Leo** | [Senior HW Development Engineer](https://spacejobs.now/jobs/amazon-leo/senior-hw-development-engineer?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $137,300–$185,700/yr | Jun 5 |
 | **Viasat** | [Product Quality Engineer](https://spacejobs.now/jobs/viasat/product-quality-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $64,500–$101,500/yr | May 28 |
 | **AST SpaceMobile** | [Mechanisms Flight Assurance Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-flight-assurance-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | May 7 |
 | **AST SpaceMobile** | [Metrology Technician (El Paso, TX → Midland, TX)](https://spacejobs.now/jobs/ast-spacemobile/metrology-technician-el-paso-tx-midland-tx?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Apr 26 |
-| **Relativity Space** | [Senior NDE Engineer](https://spacejobs.now/jobs/relativity-space/senior-nde-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $124,000–$186,000/yr | Feb 27 |
 | **AST SpaceMobile** | [Associate Flight Assurance Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-flight-assurance-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 24 |
 | **AST SpaceMobile** | [Quality Engineer - CIC](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-cic?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |
 | **AST SpaceMobile** | [Quality Engineer – Thruster and Electric Propulsion Production Line](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-thruster-and-electric-propulsion-production-line?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |

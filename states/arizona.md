@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Arizona open to international students"
-description: "41 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "41 open space roles in Arizona (Viasat, Solestial, Iridium, Virgin Galactic, Comtech), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Arizona open to international students
 
-**41 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 16 Dec 2026.**
+**41 open at 7 companies, most at Viasat, Solestial, Iridium, Virgin Galactic, Comtech. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Dec 16 |
 | **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Dec 15 |
 | **Comtech** | [Staff Hardware Engineer - SATCOM Modems](https://spacejobs.now/jobs/comtech/staff-hardware-engineer-satcom-modems?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
 | **Comtech** | [Staff FPGA Engineer](https://spacejobs.now/jobs/comtech/staff-fpga-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
@@ -45,7 +46,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Viasat** | [Senior Design Verification Engineer (Space)](https://spacejobs.now/jobs/viasat/senior-design-verification-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 23 |
-| **Solestial** | [Senior Thin Film Deposition Engineer](https://spacejobs.now/jobs/solestial/senior-thin-film-deposition-engineer?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Sep 21 |
 | **Viasat** | [Hardware/FPGA Engineer](https://spacejobs.now/jobs/viasat/hardware-fpga-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 17 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Aug 21 |
 | **Viasat** | [Hardware Design Engineer](https://spacejobs.now/jobs/viasat/hardware-design-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Aug 14 |

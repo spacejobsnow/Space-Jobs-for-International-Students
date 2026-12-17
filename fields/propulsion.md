@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "24 open propulsion roles at US space companies (Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "21 open propulsion roles at US space companies (Intuitive Machines, Lockheed Martin, Virgin Galactic, Blue Canyon Technologies, Agile Space Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**24 open at 9 companies, most at Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic. Updated 16 Dec 2026.**
+**21 open at 7 companies, most at Intuitive Machines, Lockheed Martin, Virgin Galactic, Blue Canyon Technologies, Agile Space Industries. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -27,12 +27,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Elveo Mobile** | [Propulsion Design Engineer](https://spacejobs.now/jobs/elveo-mobile/propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 23 |
 | **Lockheed Martin** | [Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/propulsion-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $79,300–$147,300/yr | Sep 24 |
 | **Lockheed Martin** | [Propulsion Engineer Sr Stf](https://spacejobs.now/jobs/lockheed-martin/propulsion-engineer-sr-stf?utm_source=github&utm_medium=intl-list) | Littleton, CO | $145,100–$269,500/yr | Sep 24 |
-| **Solestial** | [Senior Thin Film Deposition Engineer](https://spacejobs.now/jobs/solestial/senior-thin-film-deposition-engineer?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Sep 21 |
 | **Blue Canyon Technologies** | [Propulsion Subsystem Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/propulsion-subsystem-engineer-ii?utm_source=github&utm_medium=intl-list) | Lafayette, Colorado |  | Sep 21 |
-| **Relativity Space** | [Manager, Vehicle Fluids Analysis](https://spacejobs.now/jobs/relativity-space/manager-vehicle-fluids-analysis?utm_source=github&utm_medium=intl-list) | Long Beach, California | $160,000–$240,000/yr | Aug 24 |
 | **Lockheed Martin** | [Mechanical Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Englewood, CO | $79,300–$147,300/yr | Aug 21 |
 | **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Aug 20 |
-| **Relativity Space** | [Lead, Engine Assembly Design Engineer](https://spacejobs.now/jobs/relativity-space/lead-engine-assembly-design-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $136,000–$204,000/yr | Jul 8 |
 | **Intuitive Machines** | [Propulsion Engineer - Liquid Rocket Engines](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-liquid-rocket-engines?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 17 |
 | **Intuitive Machines** | [Propulsion Engineer – Lunar Lander Programs (Nova-C & Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-lunar-lander-programs-nova-c-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Systems Lead – IM-5 (Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-systems-lead-im-5-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |

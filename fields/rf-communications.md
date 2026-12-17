@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "41 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Viasat, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "40 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**41 open at 15 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Viasat, Amazon Leo. Updated 16 Dec 2026.**
+**40 open at 14 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo, Intuitive Machines. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Senior Software Development Manager, RAN Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer V (Lead Payload Systems Engineer)](https://spacejobs.now/jobs/jpl/systems-engineer-v-lead-payload-systems-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $213,824–$266,552/yr | Dec 14 |
 | **Amazon Leo** | [Software Development Manager, Leo Payload Core Team](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-payload-core-team?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 14 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $17–$22/hr | Dec 4 |
@@ -30,9 +31,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Astrolab** | [Sr. RF Electrical Engineer](https://spacejobs.now/jobs/astrolab/sr-rf-electrical-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $169,000–$187,000/yr | Oct 30 |
 | **SES** | [Senior Engineer, Spacecraft Subsystems, Payload](https://spacejobs.now/jobs/ses/senior-engineer-spacecraft-subsystems-payload?utm_source=github&utm_medium=intl-list) | McLean, VA | $110,000–$167,000/yr | Oct 30 |
 | **Viasat** | [RF Engineer, Frequency Synthesis](https://spacejobs.now/jobs/viasat/rf-engineer-frequency-synthesis?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $141,500–$224,000/yr | Oct 30 |
-| **Viasat** | [Senior Communications Systems Engineer](https://spacejobs.now/jobs/viasat/senior-communications-systems-engineer?utm_source=github&utm_medium=intl-list) | Germantown, MD | $120,500–$190,000/yr | Oct 30 |
 | **AST SpaceMobile** | [Principal RF Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-rf-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
-| **Relativity Space** | [Staff Radar Instrument Engineer](https://spacejobs.now/jobs/relativity-space/staff-radar-instrument-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $175,000–$263,000/yr | Oct 27 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [RF Microwave Engineer III](https://spacejobs.now/jobs/jpl/rf-microwave-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $146,744–$173,472/yr | Oct 25 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Microwave Remote Sensing and Radar Instrumentation for Atmospheric Observations](https://spacejobs.now/jobs/jpl/postdoc-microwave-remote-sensing-and-radar-instrumentation-for-atmospheric-observations?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 22 |
 | **Elveo Mobile** | [Wireless Engineer - Cellular](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-cellular?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |

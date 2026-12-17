@@ -1,8 +1,261 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
+  {
+   "company": "SES",
+   "title": "Senior Analyst, Benefits",
+   "location": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$94,000\u2013$135,000/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/ses/senior-analyst-benefits?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Avionics Development Technician",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$35\u2013$43/hr",
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/astrolab/avionics-development-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Business Development Specialist (Direct Hire)",
+   "location": "Greenbelt, MD and 2 more",
+   "states": [
+    "MD",
+    "TX",
+    "VA"
+   ],
+   "pay": "$90,838\u2013$159,575/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/business-development-specialist-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Accountant (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$61,722\u2013$138,370/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-accountant-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Administrative/Management (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$61,722\u2013$163,514/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-administrative-management-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Budget Analyst (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$61,722\u2013$116,362/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-budget-analyst-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Contract Specialist (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$50,460\u2013$116,362/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-contract-specialist-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Human Resources Specialist (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$64,279\u2013$163,514/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-human-resources-specialist-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Public Notice - Information Technology Specialist (Direct Hire)",
+   "location": "Bay St. Louis, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$74,678\u2013$138,370/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/nasa/public-notice-information-technology-specialist-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Executive Assistant, Amazon Leo, Amazon Leo Direct to Device",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$80,200\u2013$97,400/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/amazon-leo/executive-assistant-amazon-leo-amazon-leo-direct-to-device?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "LeoLabs",
+   "title": "Legal and HR Operations Co-Op (High School Summer Opportunity)",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "internships"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "LeoLabs",
+   "title": "Legal Operations Specialist - Intern",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "internships"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "BAE Systems Space & Mission Systems",
+   "title": "Technician IV",
+   "location": "Westminster, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$66,017\u2013$105,628/yr",
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/technician-iv?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Solestial",
+   "title": "Fabrication Technician \u2013 Wet Process Equipment",
+   "location": "United States and 1 more",
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Management Analyst, 61 FSS",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$104,349\u2013$161,313/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/us-space-force/management-analyst-61-fss?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Registrar and Academic Records Manager, DELTA 13",
+   "location": "Andrews AFB, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$70,623\u2013$111,087/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/us-space-force/registrar-and-academic-records-manager-delta-13?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Transportation Assistant (Personal Property/Inspector)",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$51,792\u2013$67,331/yr",
+   "field": "quality-safety",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/us-space-force/transportation-assistant-personal-property-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Special Needs Inclusion Coordinator",
+   "location": "Schriever AFB, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$34,799\u2013$82,938/yr",
+   "field": "other",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/us-space-force/special-needs-inclusion-coordinator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA",
+   "title": "Export Control Specialist (Direct Hire)",
+   "location": "Washington, DC",
+   "states": [
+    "DC"
+   ],
+   "pay": "$143,913\u2013$197,200/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/nasa/export-control-specialist-direct-hire?utm_source=github&utm_medium=intl-list"
+  },
   {
    "company": "Sierra Lobo",
    "title": "Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field",
@@ -43,6 +296,19 @@
    "url": "https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "Subcontract Manager ll",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$88,088\u2013$103,376/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/jpl/subcontract-manager-ll?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA",
    "title": "Government Information Specialist (FOIA)",
    "location": "Huntsville, AL and 2 more",
@@ -55,6 +321,97 @@
    "tags": [],
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/nasa/government-information-specialist-foia?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "CACI",
+   "title": "NASA Moon Base Space Vehicle Modeling and Simulation Engineer",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$63,800\u2013$127,500/yr",
+   "field": "systems-test",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/caci/nasa-moon-base-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Aerospace Manufacturing Engineer, Amazon Leo OISL",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$117,300\u2013$160,000/yr",
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Senior Manager, Ground Software Development, Amazon Leo Direct to Device Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-manager-ground-software-development-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Senior Software Development Manager, Network Operations and OSS, Amazon Leo Direct to Device Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-network-operations-and-oss-amazon-leo-direct-to?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Senior Software Development Manager, Regulatory, Compliance, and Security, Amazon Leo Direct to Device Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-regulatory-compliance-and-security-amazon-leo-direct?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Senior Software Development Manager, Signalling, Interconnect, and MNO Integration, Amazon Leo Direct to Device Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-signalling-interconnect-and-mno-integration-amazon?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Maintenance Planner/Parts Coordinator",
+   "location": "Kirkland, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$96,000\u2013$166,300/yr",
+   "field": "supply-chain-facilities",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/maintenance-planner-parts-coordinator?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -96,6 +453,19 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-platform-software-satellite-software-amazon-leo-d2d?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Amazon Leo",
+   "title": "Senior Software Development Manager, RAN Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "rf-communications",
+   "tags": [],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "E-Space",
    "title": "OISL Technician",
    "location": "Arlington, TX",
@@ -133,19 +503,6 @@
    "tags": [],
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Manufacturing Test Engineer I, Vehicle Integration",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$93,000\u2013$139,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-12-15",
-   "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-test-engineer-i-vehicle-integration?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -276,6 +633,19 @@
    "tags": [],
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "Scientific Applications Software Engineer I",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$94,328\u2013$115,648/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA",
@@ -453,19 +823,6 @@
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Loads and Dynamics Engineer IV",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$170,144\u2013$215,800/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-12-14",
-   "url": "https://spacejobs.now/jobs/jpl/loads-and-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "System Engineer III (Power Systems Engineering)",
    "location": "Pasadena, CA",
    "states": [
@@ -476,6 +833,19 @@
    "tags": [],
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "Loads and Dynamics Engineer IV",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$170,144\u2013$215,800/yr",
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-12-14",
+   "url": "https://spacejobs.now/jobs/jpl/loads-and-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -651,15 +1021,17 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/mfg-engineering-manager?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Viasat",
-   "title": "Technical Support Representative - Temporary",
-   "location": "Remote (United States)",
-   "states": [],
-   "pay": "$15.14\u2013$24.04/hr",
-   "field": "other",
+   "company": "Vast",
+   "title": "Avionics Test Software Engineer",
+   "location": "Long Beach, California",
+   "states": [
+    "CA"
+   ],
+   "pay": "$135,300\u2013$226,980/yr",
+   "field": "ground-software",
    "tags": [],
    "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/viasat/technical-support-representative-temporary?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/vast/avionics-test-software-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -699,19 +1071,6 @@
    "url": "https://spacejobs.now/jobs/us-space-force/deputy-program-manager-saio?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Agile Space Industries",
-   "title": "Senior Software Engineer I/II",
-   "location": "Durango, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$114,000\u2013$160,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/agile-space-industries/senior-software-engineer-i-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "US Space Force",
    "title": "Education Technician (Child Development)",
    "location": "Aurora, CO",
@@ -749,17 +1108,6 @@
    "tags": [],
    "posted": "2026-12-11",
    "url": "https://spacejobs.now/jobs/rocket-lab/lead-assembly-integration-test-technician-mechanisms?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Market Intelligence AI Research Fellow",
-   "location": "Remote (United States)",
-   "states": [],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/viasat/market-intelligence-ai-research-fellow?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "US Space Force",
@@ -988,19 +1336,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Production Manager - Vacuum & Climatics",
-   "location": "Boulder, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$101,398\u2013$172,377/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/production-manager-vacuum-climatics?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Aerodyne Industries",
    "title": "Ground Systems Support - Scheduler COMET 1126003 (A)",
    "location": "FL",
@@ -1132,32 +1467,6 @@
    "tags": [],
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Human Resources Data Scientist",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$91,870\u2013$142,022/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/us-space-force/human-resources-data-scientist?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Social Worker (Family Advocacy)",
-   "location": "Patrick AFB, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$90,173\u2013$117,227/yr",
-   "field": "other",
-   "tags": [],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/us-space-force/social-worker-family-advocacy?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -1306,45 +1615,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-lab-manager?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "US Space Force",
-   "title": "Financial Analyst, SSC Det 5/FM",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$91,870\u2013$142,022/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/financial-analyst-ssc-det-5-fm?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Human Resources Officer (NAF), 61 FSS",
-   "location": "Los Angeles, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$47,490\u2013$113,185/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/human-resources-officer-naf-61-fss?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Community Child Care Coordinator",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$34,799\u2013$82,938/yr",
-   "field": "other",
-   "tags": [],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/community-child-care-coordinator?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Cyber Software Eng Stf - E4",
    "location": "Louisville, CO",
@@ -1382,32 +1652,6 @@
    "tags": [],
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/aerodyne-industries/thermography-engineering-technician-r0163220-j?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Software Engineer",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$129,096\u2013$197,200/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/software-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Unit Deployment Manager",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$63,351\u2013$82,362/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/unit-deployment-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Aerodyne Industries",
@@ -1490,16 +1734,16 @@
   },
   {
    "company": "US Space Force",
-   "title": "Director of Mission Support, SBD2",
+   "title": "Community Child Care Coordinator",
    "location": "Colorado Springs, CO",
    "states": [
     "CO"
    ],
-   "pay": "$129,096\u2013$197,200/yr",
-   "field": "business-programs",
+   "pay": "$34,799\u2013$82,938/yr",
+   "field": "other",
    "tags": [],
    "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/us-space-force/director-of-mission-support-sbd2?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/us-space-force/community-child-care-coordinator?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Northrop Grumman",
@@ -1672,19 +1916,6 @@
    "url": "https://spacejobs.now/jobs/planet/employment-counsel?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Infrastructure Engineer I",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Systems Engineer (System Safety) - Intern",
    "location": "King of Prussia, PA",
@@ -1833,32 +2064,6 @@
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "User Interface Designer II",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$127,109\u2013$138,112/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/jpl/user-interface-designer-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Mechanical Engineer IV",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$159,952\u2013$190,632/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "JPL Postdoctoral Fellow - Quantum Communications and Sensing",
    "location": "Pasadena, CA",
    "states": [
@@ -1947,19 +2152,6 @@
    "tags": [],
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Launch Integration Technician I, Second Shift",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$22.80\u2013$34.20/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i-second-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -2209,19 +2401,6 @@
    "tags": [],
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/sierra-lobo/hr-generalist?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "National Radio Astronomy Observatory",
-   "title": "Helpdesk Technician I",
-   "location": "Green Bank, WV",
-   "states": [
-    "WV"
-   ],
-   "pay": "$22.76\u2013$26.55/hr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/helpdesk-technician-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "National Radio Astronomy Observatory",
@@ -2527,19 +2706,6 @@
    "url": "https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-sec?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "US Space Force",
-   "title": "Heating Ventilation Air Conditioning Equipment Mechani",
-   "location": "Schriever AFB, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$66,179\u2013$77,199/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechani?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Structural Dynamics Engineer IV",
    "location": "Pasadena, CA",
@@ -2564,32 +2730,6 @@
    "tags": [],
    "posted": "2026-12-03",
    "url": "https://spacejobs.now/jobs/jpl/group-supervisor-i-ii-optical-telecom-systems-group?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Operations Systems Engineer, Level 2",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$118,872\u2013$143,000/yr",
-   "field": "launch-mission-ops",
-   "tags": [],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-2?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA",
-   "title": "Space Scientist, AST, Planetary Studies (Direct Hire)",
-   "location": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$122,749\u2013$159,575/yr",
-   "field": "science-imaging",
-   "tags": [],
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/nasa/space-scientist-ast-planetary-studies-direct-hire?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Blue Canyon Technologies",
@@ -2629,19 +2769,6 @@
    "tags": [],
    "posted": "2026-12-03",
    "url": "https://spacejobs.now/jobs/amazon-leo/technical-writer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Launch Integration Technician I",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$22.80\u2013$34.20/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -2830,19 +2957,6 @@
    "url": "https://spacejobs.now/jobs/x-bow-systems/business-development-manager?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "US Space Force",
-   "title": "Maintenance Mechanic (Motor Vehicle Operator) Leader",
-   "location": "Patrick AFB, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$71,167\u2013$83,083/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/us-space-force/maintenance-mechanic-motor-vehicle-operator-leader?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Mechanical Systems Engineer IV",
    "location": "Pasadena, CA",
@@ -3023,19 +3137,6 @@
    "tags": [],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/sierra-lobo/maintenance-reliability-techncian?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Design Director",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$168,000\u2013$252,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/design-director?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Planet",
@@ -3314,19 +3415,6 @@
   },
   {
    "company": "Busek",
-   "title": "Senior Staff Accountant",
-   "location": "Natick, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$120,000\u2013$140,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/busek/senior-staff-accountant?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Busek",
    "title": "Testing Technician (Contract-to-Perm)-PMA",
    "location": "United States",
    "states": [],
@@ -3387,6 +3475,19 @@
    "tags": [],
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/busek/inventory-specialist-contract-to-perm?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Busek",
+   "title": "Senior Staff Accountant",
+   "location": "Natick, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$120,000\u2013$140,000/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-11-30",
+   "url": "https://spacejobs.now/jobs/busek/senior-staff-accountant?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -3669,19 +3770,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/programmatic-risk-manager-iii?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Staff Data Scientist & Robotics Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$175,000\u2013$263,000/yr",
-   "field": "science-imaging",
-   "tags": [],
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-data-scientist-robotics-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Senior Director - Engineering Platform & Services",
    "location": "Carlsbad, CA",
@@ -3695,19 +3783,6 @@
    "url": "https://spacejobs.now/jobs/viasat/senior-director-engineering-platform-services?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Staff Fault Management & System Autonomy Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$181,000\u2013$271,000/yr",
-   "field": "gnc-flight-software",
-   "tags": [],
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-fault-management-system-autonomy-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Software Engineer Sr - Level 3",
    "location": "Fairfax, VA",
@@ -3719,19 +3794,6 @@
    "tags": [],
    "posted": "2026-11-24",
    "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "New Grad 2027 - Aerodynamics Engineer I",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -3886,19 +3948,6 @@
    "tags": [],
    "posted": "2026-11-24",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/process-engineer-service-assurance?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Medium Duty Driver II",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$60,216\u2013$81,744/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/jpl/medium-duty-driver-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Busek",
@@ -4349,32 +4398,6 @@
    "url": "https://spacejobs.now/jobs/agile-space-industries/senior-propulsion-design-engineer-i?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Integration Technician II, Thrust Structure, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/integration-technician-ii-thrust-structure-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Integration Technician, Thrust Structure, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-integration-technician-thrust-structure-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Traffic Administration Sr - E3",
    "location": "Littleton, CO",
@@ -4399,19 +4422,6 @@
    "tags": [],
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/e-space/oss-telemetry-engineering-lead?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Launch Mechanical Engineer - Launch Structures",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-launch-mechanical-engineer-launch-structures?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -4451,19 +4461,6 @@
    "tags": [],
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/intuitive-machines/software-project-manager-nova-c?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Robotics Hardware Engineer, Grinding",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$146,000\u2013$218,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-robotics-hardware-engineer-grinding?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Red Canyon Engineering & Software",
@@ -4806,19 +4803,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-media-manager-b2b-global-media?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Software Engineer I (Factory Platform)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$115,000\u2013$173,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/relativity-space/software-engineer-i-factory-platform?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "BAE Systems Space & Mission Systems",
    "title": "Entry Level SPY Radar Technician",
    "location": "Wallops Island, VA",
@@ -5059,6 +5043,20 @@
    "tags": [],
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-amazon-leo-for-government?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Technician Sr",
+   "location": "MS and 1 more",
+   "states": [
+    "MS",
+    "CO"
+   ],
+   "pay": "$41,900\u2013$87,500/yr",
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/technician-sr?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Loft Orbital",
@@ -5635,32 +5633,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/facilities-projects-rep-stf-e4?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Integration Technician, Thrust Structure, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-integration-technician-thrust-structure-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Integration Technician II, Thrust Structure, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$27.20\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/relativity-space/integration-technician-ii-thrust-structure-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Service Delivery Tier 2 Rep, Temporary",
    "location": "Carlsbad, CA and 1 more",
@@ -5800,19 +5772,6 @@
    "url": "https://spacejobs.now/jobs/jpl/hr-support-iv?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Head of Communications & Brand",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$220,000\u2013$330,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-11-11",
-   "url": "https://spacejobs.now/jobs/relativity-space/head-of-communications-brand?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Sierra Lobo",
    "title": "Journeyman Research Laboratory Mechanic (RLM) Technician - Engine Research Building (ERB)",
    "location": "Cleveland, OH",
@@ -5837,6 +5796,19 @@
    "tags": [],
    "posted": "2026-11-11",
    "url": "https://spacejobs.now/jobs/sierra-lobo/mechanical-designer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Product Line Leader, Direct-to-Vehicle (D2V Automotive Connectivity)",
+   "location": "Carlsbad, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$225,500\u2013$356,500/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/viasat/product-line-leader-direct-to-vehicle-d2v-automotive-connectivity?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -6074,19 +6046,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/director-safety-and-reliability?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Agile Space Industries",
-   "title": "Director of Program Management",
-   "location": "Durango, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$200,000\u2013$250,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-11-10",
-   "url": "https://spacejobs.now/jobs/agile-space-industries/director-of-program-management?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Contracts Management Asc - E1",
    "location": "Littleton, CO",
@@ -6180,19 +6139,6 @@
    "url": "https://spacejobs.now/jobs/e-space/director-payload-electronics-space-communications-systems?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "X-Bow Systems",
-   "title": "Manufacturing Engineering Manager",
-   "location": "Luling, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-10",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/manufacturing-engineering-manager?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Amazon Leo",
    "title": "IT Application Engineer I, Amazon Leo, ALM365",
    "location": "Bellevue, Washington",
@@ -6220,19 +6166,6 @@
    "tags": [],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Staff Launch Mechanical Engineer - Launch Structures",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$150,000\u2013$226,000/yr",
-   "field": "launch-mission-ops",
-   "tags": [],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-launch-mechanical-engineer-launch-structures?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Loft Orbital",
@@ -6574,19 +6507,6 @@
   },
   {
    "company": "Aerodyne Industries",
-   "title": "Fracture Control Engineer (R0174099) (A)",
-   "location": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$64,600\u2013$70,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Aerodyne Industries",
    "title": "Avionics Radiation Hardness Assurance Engineer (R0173089) (A)",
    "location": "Houston, TX",
    "states": [
@@ -6600,6 +6520,19 @@
   },
   {
    "company": "Aerodyne Industries",
+   "title": "Fracture Control Engineer (R0174099) (A)",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$64,600\u2013$70,000/yr",
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Aerodyne Industries",
    "title": "Flight Safety System Engineer (R0174912) (A)",
    "location": "Houston, TX",
    "states": [
@@ -6610,6 +6543,19 @@
    "tags": [],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Aerodyne Industries",
+   "title": "Program Finance Specialist - COSMOS COS-00320-024",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$64,950\u2013$95,484/yr",
+   "field": "business-programs",
+   "tags": [],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/aerodyne-industries/program-finance-specialist-cosmos-cos-00320-024?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "ASRC Federal",
@@ -6715,19 +6661,6 @@
    "tags": [],
    "posted": "2026-11-07",
    "url": "https://spacejobs.now/jobs/planet/customer-success-manager-ii-commercial-markets?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Bluestaq",
-   "title": "Senior Database Engineer",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$115,000\u2013$140,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -7047,19 +6980,6 @@
    "url": "https://spacejobs.now/jobs/caci/spatial-metrology-engineer-cmm?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Staff Technical Product Manager, Configuration Management",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$175,000\u2013$263,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-technical-product-manager-configuration-management?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Incident Management",
    "location": "Dallas, Texas",
@@ -7139,19 +7059,6 @@
    "tags": [],
    "posted": "2026-11-03",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Lead Avionics Survivability Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$151,000\u2013$227,000/yr",
-   "field": "avionics-electrical",
-   "tags": [],
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/relativity-space/lead-avionics-survivability-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -7258,32 +7165,6 @@
    "tags": [],
    "posted": "2026-11-03",
    "url": "https://spacejobs.now/jobs/loft-orbital/embedded-software-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Additive Post Processing Technician I, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$23.38\u2013$35.06/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/relativity-space/additive-post-processing-technician-i-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Additive Post Processing Technician I, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$23.38\u2013$35.06/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/relativity-space/additive-post-processing-technician-i-first-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -7449,19 +7330,6 @@
    "tags": [],
    "posted": "2026-11-03",
    "url": "https://spacejobs.now/jobs/kymeta/engineering-project-leader?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
-   "title": "Senior Director, Business System Office",
-   "location": "Carlsbad, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$187,000\u2013$295,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-11-02",
-   "url": "https://spacejobs.now/jobs/viasat/senior-director-business-system-office?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -7650,19 +7518,6 @@
   },
   {
    "company": "Amazon Leo",
-   "title": "Senior Technical Writer",
-   "location": "Bellevue, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$125,800\u2013$170,200/yr",
-   "field": "other",
-   "tags": [],
-   "posted": "2026-11-02",
-   "url": "https://spacejobs.now/jobs/amazon-leo/senior-technical-writer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
    "title": "ASIC NPI Planning Manager",
    "location": "Sunnyvale, California",
    "states": [
@@ -7714,19 +7569,6 @@
    "url": "https://spacejobs.now/jobs/virgin-galactic/manager-manufacturing-operations?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Manufacturing Engineer II, Mechanisms",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$104,000\u2013$156,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-ii-mechanisms?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Blue Canyon Technologies",
    "title": "Sr. Subcontract Administrator",
    "location": "Lafayette, CO",
@@ -7764,19 +7606,6 @@
    "tags": [],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Sr Linux Administrator",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$103,000\u2013$155,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/relativity-space/sr-linux-administrator?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Virgin Galactic",
@@ -7989,45 +7818,6 @@
   },
   {
    "company": "Astrolab",
-   "title": "Electromechanical Engineer (All-Levels)",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$100,000\u2013$230,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/electromechanical-engineer-all-levels?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
-   "title": "Mechanical Engineer (Vehicle Engineering), Entry to Mid-Level",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$100,000\u2013$157,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/mechanical-engineer-vehicle-engineering-entry-to-mid-level?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
-   "title": "Mechanical Engineer (Vehicle Engineering), Senior or Staff-Level",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$130,000\u2013$219,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/mechanical-engineer-vehicle-engineering-senior-or-staff-level?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
    "title": "Avionics Engineer (All Levels)",
    "location": "Hawthorne, CA",
    "states": [
@@ -8090,6 +7880,45 @@
    "tags": [],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/astrolab/sr-emc-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Electromechanical Engineer (All-Levels)",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$100,000\u2013$230,000/yr",
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/astrolab/electromechanical-engineer-all-levels?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Mechanical Engineer (Vehicle Engineering), Entry to Mid-Level",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$100,000\u2013$157,000/yr",
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/astrolab/mechanical-engineer-vehicle-engineering-entry-to-mid-level?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Mechanical Engineer (Vehicle Engineering), Senior or Staff-Level",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$130,000\u2013$219,000/yr",
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/astrolab/mechanical-engineer-vehicle-engineering-senior-or-staff-level?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -8259,19 +8088,6 @@
    "tags": [],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
-   "title": "Sr. People Operations Business Partner",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$125,000\u2013$145,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/sr-people-operations-business-partner?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -8509,6 +8325,19 @@
   },
   {
    "company": "Virgin Galactic",
+   "title": "Sr. Avionics Instrumentation Engineer",
+   "location": "Truth or Consequences, New Mexico",
+   "states": [
+    "NM"
+   ],
+   "pay": "$143,031\u2013$218,132/yr",
+   "field": "avionics-electrical",
+   "tags": [],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Virgin Galactic",
    "title": "Engineer II, Stress",
    "location": "Phoenix-Mesa, Arizona",
    "states": [
@@ -8624,19 +8453,6 @@
    "tags": [],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/virgin-galactic/supervisor-gse-maintenance?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Virgin Galactic",
-   "title": "Sr. Avionics Instrumentation Engineer",
-   "location": "Truth or Consequences, New Mexico",
-   "states": [
-    "NM"
-   ],
-   "pay": "$143,031\u2013$218,132/yr",
-   "field": "avionics-electrical",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Virgin Galactic",
@@ -8952,19 +8768,6 @@
   },
   {
    "company": "Viasat",
-   "title": "Senior Communications Systems Engineer",
-   "location": "Germantown, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$120,500\u2013$190,000/yr",
-   "field": "rf-communications",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/viasat/senior-communications-systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
    "title": "Senior Project Engineer",
    "location": "Carlsbad, CA",
    "states": [
@@ -9016,19 +8819,6 @@
    "url": "https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Viasat",
-   "title": "Software Engineer - Access Edge Terminal Software",
-   "location": "Duluth, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$117,000\u2013$185,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Blue Canyon Technologies",
    "title": "Director of Test Engineering",
    "location": "Boulder, CO",
@@ -9069,32 +8859,6 @@
    "url": "https://spacejobs.now/jobs/asrc-federal/engineering-technician-iii?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Machinist III",
-   "location": "Broomfield, Colorado",
-   "states": [
-    "CO"
-   ],
-   "pay": "$57,319\u2013$91,710/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/machinist-iii?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior NDE Inspector, Radiography, First Shift",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$35.20\u2013$52.80/hr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Assoc Electrical Software Test Engr Part Time",
    "location": "Lanham, Maryland",
@@ -9119,19 +8883,6 @@
    "tags": [],
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Launch Pad Technician II",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$28.36\u2013$42.54/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/relativity-space/launch-pad-technician-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -9214,19 +8965,6 @@
    "url": "https://spacejobs.now/jobs/all-space/supplier-quality-manager?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Skylo",
-   "title": "Applied AI Engineer, Agentic Systems & Identity",
-   "location": "Mountain View, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$170,000\u2013$185,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/skylo/applied-ai-engineer-agentic-systems-identity?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "RF Test Engineer",
    "location": "Midland, Texas",
@@ -9238,19 +8976,6 @@
    "tags": [],
    "posted": "2026-10-28",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Build Reliability Engineer II",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$104,000\u2013$156,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -9384,19 +9109,6 @@
    "url": "https://spacejobs.now/jobs/busek/accounts-payable-associate?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Staff Radar Instrument Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$175,000\u2013$263,000/yr",
-   "field": "rf-communications",
-   "tags": [],
-   "posted": "2026-10-27",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-radar-instrument-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Embedded Software Engineer - Space",
    "location": "Tempe, AZ",
@@ -9408,33 +9120,6 @@
    "tags": [],
    "posted": "2026-10-27",
    "url": "https://spacejobs.now/jobs/viasat/embedded-software-engineer-space?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Facilities Engineer Sr - E3",
-   "location": "FL and 1 more",
-   "states": [
-    "FL",
-    "VA"
-   ],
-   "pay": "$85,300\u2013$178,100/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-10-27",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Build Reliability Engineer I",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-27",
-   "url": "https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Quindar",
@@ -9823,19 +9508,6 @@
    "tags": [],
    "posted": "2026-10-23",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/program-manager?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "AST SpaceMobile",
-   "title": "Director, Delivery Excellence",
-   "location": "Dallas, Texas",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-10-23",
-   "url": "https://spacejobs.now/jobs/ast-spacemobile/director-delivery-excellence?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Planet",
@@ -10229,19 +9901,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Electro-Optical Lead Systems Engineer Senior Staff",
-   "location": "Louisville, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$166,900\u2013$309,900/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electro-optical-lead-systems-engineer-senior-staff?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Electro-Optical Systems Engineer Senior",
    "location": "Louisville, CO",
    "states": [
@@ -10291,19 +9950,6 @@
    "tags": [],
    "posted": "2026-10-20",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/mid-level-systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "National Radio Astronomy Observatory",
-   "title": "Telescope Mechanic II-III",
-   "location": "NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$22.75\u2013$32.31/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/telescope-mechanic-ii-iii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -10398,19 +10044,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "Manager, Engineering",
-   "location": "Cedar Park, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "Instrumentation & Controls Engineer III-Ground Systems",
    "location": "Briggs, TX",
    "states": [
@@ -10424,6 +10057,19 @@
   },
   {
    "company": "Firefly Aerospace",
+   "title": "Manager, Engineering",
+   "location": "Cedar Park, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-10-20",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Firefly Aerospace",
    "title": "Technical Project Manager II-GSE",
    "location": "Briggs, TX",
    "states": [
@@ -10434,19 +10080,6 @@
    "tags": [],
    "posted": "2026-10-20",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/technical-project-manager-ii-gse?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Software Development Engineer in Test I",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$102,000\u2013$154,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-10-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/software-development-engineer-in-test-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Agile Space Industries",
@@ -10607,32 +10240,6 @@
    "url": "https://spacejobs.now/jobs/all-space/product-manager-hydra-core-terminal?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Mechanisms Technician II, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-17",
-   "url": "https://spacejobs.now/jobs/relativity-space/mechanisms-technician-ii-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Mechanisms Technician, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-17",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mechanisms-technician-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "System Engineer - Pre-Production & Deployment",
    "location": "Littleton, CO and 1 more",
@@ -10727,19 +10334,6 @@
    "url": "https://spacejobs.now/jobs/viasat/senior-fpga-engineer-space?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "HawkEye 360",
-   "title": "Space Test Engineer",
-   "location": "Herndon, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$70,000\u2013$115,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-10-16",
-   "url": "https://spacejobs.now/jobs/hawkeye-360/space-test-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Solar Array Mechanic",
    "location": "Sunnyvale, CA",
@@ -10751,32 +10345,6 @@
    "tags": [],
    "posted": "2026-10-15",
    "url": "https://spacejobs.now/jobs/lockheed-martin/solar-array-mechanic?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "FSW Technician I, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$25.58\u2013$38.37/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-15",
-   "url": "https://spacejobs.now/jobs/relativity-space/fsw-technician-i-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Friction Stir Welding Technician I, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$22.80\u2013$31.35/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-15",
-   "url": "https://spacejobs.now/jobs/relativity-space/friction-stir-welding-technician-i-first-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Solestial",
@@ -11077,6 +10645,19 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineering-sr-mgr-l6?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Application Software Engineer - TS/SCI with Poly Required",
+   "location": "Herndon, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$91,200\u2013$169,400/yr",
+   "field": "ground-software",
+   "tags": [],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/application-software-engineer-ts-sci-with-poly-required?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "AST SpaceMobile",
    "title": "Test Technician, Electrical and Electronics, 4th shift, Site 4",
    "location": "Midland, Texas",
@@ -11287,32 +10868,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-technical-program-manager-leo-infrastructure-engineering-and-operations?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Build Reliability Engineer, Weekend Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-09",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-weekend-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Sr Technical Product Manager, Manufacturing & Supply Chain",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$148,000\u2013$222,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-10-09",
-   "url": "https://spacejobs.now/jobs/relativity-space/sr-technical-product-manager-manufacturing-supply-chain?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Loft Orbital",
    "title": "Information Systems Data Engineer",
    "location": "Golden, CO",
@@ -11339,32 +10894,6 @@
    "url": "https://spacejobs.now/jobs/intuitive-machines/additive-manufacturing-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior NDE Inspector, Radiography, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$35.20\u2013$52.80/hr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior NDE Inspector, Ultrasonic, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$35.20\u2013$52.80/hr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-ultrasonic-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Systems Engineer-IT Stf - E4",
    "location": "King of Prussia, PA and 1 more",
@@ -11377,19 +10906,6 @@
    "tags": [],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Lead, Dynamic Environments Engineering",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$136,000\u2013$204,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/lead-dynamic-environments-engineering?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Reflect Orbital",
@@ -11442,32 +10958,6 @@
    "tags": [],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/intuitive-machines/mid-level-stress-analyst-nebula?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Mechanisms Technician II, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/mechanisms-technician-ii-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Mechanisms Technician, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mechanisms-technician-first-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "CACI",
@@ -11570,19 +11060,6 @@
    "tags": [],
    "posted": "2026-10-07",
    "url": "https://spacejobs.now/jobs/busek/electrical-quality-engineer-pcb-experience?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Launch Integration Technician II",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$27.20\u2013$40.80/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-10-06",
-   "url": "https://spacejobs.now/jobs/relativity-space/launch-integration-technician-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Red Canyon Engineering & Software",
@@ -11693,10 +11170,9 @@
   {
    "company": "CesiumAstro",
    "title": "Senior Recruiting Coordinator",
-   "location": "Milton Keynes, United Kingdom and 2 more",
+   "location": "Milton Keynes, United Kingdom and 1 more",
    "states": [
-    "CA",
-    "CO"
+    "CA"
    ],
    "pay": null,
    "field": "business-programs",
@@ -11796,58 +11272,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/janitor-maintenance-sr-n2?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Accountant",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$96,000\u2013$144,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-accountant?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Materials & Processes Engineer, Adhesives and Sealants",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-adhesives-and-sealants?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Materials & Processes Engineer, Thermal Protection Systems & Soft Goods",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-thermal-protection-systems-soft-goods?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Staff Materials & Processes Engineer, Avionics",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$150,000\u2013$226,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-materials-processes-engineer-avionics?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Northrop Grumman",
    "title": "Mission Operations Development Engineer - Level 2/3 - Gilbert",
    "location": "Gilbert, AZ",
@@ -11898,19 +11322,6 @@
    "tags": [],
    "posted": "2026-10-01",
    "url": "https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Propulsion Test Responsible Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$132,000\u2013$198,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-09-30",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-propulsion-test-responsible-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -12167,19 +11578,6 @@
    "url": "https://spacejobs.now/jobs/e-space/senior-communications-systems-engineer-satellite-ntn?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Viasat",
-   "title": "Senior Ground Station Systems Engineer",
-   "location": "Duluth, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$180,500\u2013$285,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-09-29",
-   "url": "https://spacejobs.now/jobs/viasat/senior-ground-station-systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "Constellation Architecture Design & Simulation Engineer",
    "location": "Santa Clara, CA",
@@ -12256,19 +11654,6 @@
    "tags": [],
    "posted": "2026-09-28",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/controls-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Build Reliability Engineer, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-09-28",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-second-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -12390,19 +11775,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/manufacturing-production-scheduler-1st-shift-site-3?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Controls Engineer, Optical Beam Pointing",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$148,000\u2013$222,000/yr",
-   "field": "gnc-flight-software",
-   "tags": [],
-   "posted": "2026-09-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-controls-engineer-optical-beam-pointing?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Propulsion Engineer",
    "location": "Littleton, CO",
@@ -12443,7 +11815,7 @@
   },
   {
    "company": "E-Space",
-   "title": "Senior DSP SW Engineer",
+   "title": "Senior DSP Software Engineer",
    "location": "Santa Clara, CA",
    "states": [
     "CA"
@@ -12452,7 +11824,7 @@
    "field": "gnc-flight-software",
    "tags": [],
    "posted": "2026-09-24",
-   "url": "https://spacejobs.now/jobs/e-space/senior-dsp-sw-engineer?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/e-space/senior-dsp-software-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -12496,19 +11868,6 @@
    "url": "https://spacejobs.now/jobs/intuitive-machines/software-project-manager-nebula?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Staff Technical Program Manager (Hardware)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$152,000\u2013$228,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-09-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-technical-program-manager-hardware?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Intuitive Machines",
    "title": "Nebula Flight Software Engineer",
    "location": "Houston, TX",
@@ -12546,19 +11905,6 @@
    "tags": [],
    "posted": "2026-09-23",
    "url": "https://spacejobs.now/jobs/lockheed-martin/sr-systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Apprentice Propulsion Test Technician",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$23.27\u2013$34.90/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-09-23",
-   "url": "https://spacejobs.now/jobs/relativity-space/apprentice-propulsion-test-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -12666,32 +12012,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/subcontract-management-sr-level-3?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Software Engineer II (Factory Platform)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$130,000\u2013$196,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-09-22",
-   "url": "https://spacejobs.now/jobs/relativity-space/software-engineer-ii-factory-platform?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Materials & Processes Engineer I",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-09-22",
-   "url": "https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Loft Orbital",
    "title": "Onboard Software Engineer - Hyperdrive",
    "location": "Toulouse, Occitanie, France and 2 more",
@@ -12721,19 +12041,6 @@
   },
   {
    "company": "Intuitive Machines",
-   "title": "Sr. Structural Dynamics Test Engineer",
-   "location": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-09-22",
-   "url": "https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-test-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Intuitive Machines",
    "title": "Avionics Engineer - Systems Integrator",
    "location": "Houston, TX",
    "states": [
@@ -12744,6 +12051,19 @@
    "tags": [],
    "posted": "2026-09-22",
    "url": "https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-systems-integrator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Intuitive Machines",
+   "title": "Sr. Structural Dynamics Test Engineer",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "field": "mechanical-structures",
+   "tags": [],
+   "posted": "2026-09-22",
+   "url": "https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-test-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Skylo",
@@ -12809,19 +12129,6 @@
    "tags": [],
    "posted": "2026-09-21",
    "url": "https://spacejobs.now/jobs/loft-orbital/director-of-embedded-software-fpga-engineering?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Solestial",
-   "title": "Senior Thin Film Deposition Engineer",
-   "location": "United States and 1 more",
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "field": "propulsion",
-   "tags": [],
-   "posted": "2026-09-21",
-   "url": "https://spacejobs.now/jobs/solestial/senior-thin-film-deposition-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Red Canyon Engineering & Software",
@@ -12903,19 +12210,6 @@
   },
   {
    "company": "Intuitive Machines",
-   "title": "Sheetmetal Mechanical Technician",
-   "location": "Glen Burnie, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-09-21",
-   "url": "https://spacejobs.now/jobs/intuitive-machines/sheetmetal-mechanical-technician?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Intuitive Machines",
    "title": "Sr. Mechanisms Engineer - Surface Mobility",
    "location": "Glen Burnie, MD",
    "states": [
@@ -12926,6 +12220,19 @@
    "tags": [],
    "posted": "2026-09-21",
    "url": "https://spacejobs.now/jobs/intuitive-machines/sr-mechanisms-engineer-surface-mobility?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Intuitive Machines",
+   "title": "Sheetmetal Mechanical Technician",
+   "location": "Glen Burnie, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-09-21",
+   "url": "https://spacejobs.now/jobs/intuitive-machines/sheetmetal-mechanical-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lunar Outpost",
@@ -12995,32 +12302,6 @@
    "tags": [],
    "posted": "2026-09-20",
    "url": "https://spacejobs.now/jobs/inflection-space-systems/electrical-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Materials & Processes Engineer, Welding",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-09-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-welding?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Configuration Analyst - E2",
-   "location": "Marietta, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$59,900\u2013$111,300/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-09-18",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/configuration-analyst-e2?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -13167,32 +12448,6 @@
    "url": "https://spacejobs.now/jobs/agile-space-industries/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Asset Maintenance Technician II, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$27.20\u2013$40.80/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-09-15",
-   "url": "https://spacejobs.now/jobs/relativity-space/asset-maintenance-technician-ii-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Mission Design and Navigation Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$148,000\u2013$222,000/yr",
-   "field": "gnc-flight-software",
-   "tags": [],
-   "posted": "2026-09-15",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mission-design-and-navigation-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Talent Development Technical Specialist II",
    "location": "Pasadena, CA",
@@ -13279,19 +12534,6 @@
    "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-guidance-navigation-and-controls-gnc-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Viasat",
-   "title": "Director, Enterprise Performance & Reporting",
-   "location": "Carlsbad, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$174,000\u2013$275,000/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-09-11",
-   "url": "https://spacejobs.now/jobs/viasat/director-enterprise-performance-reporting?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "E-Space 2027 Summer Internship, Arlington TX",
    "location": "Arlington, TX",
@@ -13307,19 +12549,6 @@
    "url": "https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Vehicle Mechanisms Engineer I - 2026 Graduate",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-09-11",
-   "url": "https://spacejobs.now/jobs/relativity-space/vehicle-mechanisms-engineer-i-2026-graduate?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Electronic Engineering Ops Support Tech Sr",
    "location": "Cape Canaveral, FL",
@@ -13331,19 +12560,6 @@
    "tags": [],
    "posted": "2026-09-10",
    "url": "https://spacejobs.now/jobs/lockheed-martin/electronic-engineering-ops-support-tech-sr?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Manufacturing Test Engineer II, Vehicle Integration",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$109,000\u2013$163,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-test-engineer-ii-vehicle-integration?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -13410,19 +12626,6 @@
    "tags": [],
    "posted": "2026-09-05",
    "url": "https://spacejobs.now/jobs/e-space/senior-rf-front-end-engineer-phased-array-antenna-rf-front-end-electronics?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "PBF Technical Specialist I",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$39.62\u2013$59.42/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-09-04",
-   "url": "https://spacejobs.now/jobs/relativity-space/pbf-technical-specialist-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Hydrosat",
@@ -13518,19 +12721,6 @@
    "tags": [],
    "posted": "2026-09-02",
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-technical-program-manager?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Bluestaq",
-   "title": "Principal Software Engineer",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "pay": "$180,000\u2013$310,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-09-01",
-   "url": "https://spacejobs.now/jobs/bluestaq/principal-software-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -13663,32 +12853,6 @@
    "url": "https://spacejobs.now/jobs/mma-design/electrical-hardware-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Amazon Leo",
-   "title": "Executive Assistant, Amazon Leo for Government",
-   "location": "Bellevue, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$82,700\u2013$129,800/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-08-29",
-   "url": "https://spacejobs.now/jobs/amazon-leo/executive-assistant-amazon-leo-for-government?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Staff Software Engineer (Factory Platform)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$181,000\u2013$271,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-08-28",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-software-engineer-factory-platform?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Senior Stress Analyst",
    "location": "Englewood, CO",
@@ -13765,45 +12929,6 @@
    "tags": [],
    "posted": "2026-08-24",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/principal-fsw-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Integration Technician II, Subassemblies, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/integration-technician-ii-subassemblies-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Manager, Vehicle Fluids Analysis",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$184,000\u2013$276,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-manager-vehicle-fluids-analysis?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Manager, Vehicle Fluids Analysis",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$160,000\u2013$240,000/yr",
-   "field": "propulsion",
-   "tags": [],
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/manager-vehicle-fluids-analysis?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Loft Orbital",
@@ -14080,19 +13205,6 @@
    "url": "https://spacejobs.now/jobs/e-space/senior-gnc-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Propulsion Integration & Test Engineer II, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$109,000\u2013$163,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-08-13",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-integration-test-engineer-ii-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Device Platform Product Manager",
    "location": "Carlsbad, CA",
@@ -14343,7 +13455,7 @@
   },
   {
    "company": "Loft Orbital",
-   "title": "Technical Program Manager, Customer Delivery",
+   "title": "Customer Delivery Manager",
    "location": "San Francisco, CA",
    "states": [
     "CA"
@@ -14352,20 +13464,7 @@
    "field": "business-programs",
    "tags": [],
    "posted": "2026-08-06",
-   "url": "https://spacejobs.now/jobs/loft-orbital/technical-program-manager-customer-delivery?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Integration Technician, Stage Integration, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-08-05",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-integration-technician-stage-integration-first-shift?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/loft-orbital/customer-delivery-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lunar Outpost",
@@ -14394,19 +13493,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/sr-atlassian-admin-engineer-amazon-leo-productivity-engineering-application-services?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Build Reliability Engineer, Fluids",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-07-30",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-fluids?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "TRL11",
    "title": "Chief of Staff",
    "location": "Irvine, California",
@@ -14418,19 +13504,6 @@
    "tags": [],
    "posted": "2026-07-30",
    "url": "https://spacejobs.now/jobs/trl11/chief-of-staff?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Airbus U.S. Space & Defense",
-   "title": "Assembly I&T Technician III (Second Shift)",
-   "location": "Merritt Island, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-07-30",
-   "url": "https://spacejobs.now/jobs/airbus-us-space-and-defense/assembly-i-t-technician-iii-second-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Planet",
@@ -14602,19 +13675,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/sr-tools-applications-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Robotics Engineer II",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-07-17",
-   "url": "https://spacejobs.now/jobs/relativity-space/robotics-engineer-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Senior NetSuite Manufacturing Solutions Lead",
    "location": "Midland, Texas",
@@ -14626,19 +13686,6 @@
    "tags": [],
    "posted": "2026-07-17",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/senior-netsuite-manufacturing-solutions-lead?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Software Engineer (Factory Platform)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$154,000\u2013$230,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-07-16",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-software-engineer-factory-platform?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -14797,19 +13844,6 @@
    "url": "https://spacejobs.now/jobs/loft-orbital/senior-electrical-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Propulsion Test Technician II",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$29.81\u2013$44.71/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-07-10",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-test-technician-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Tooling Engineer",
    "location": "Midland, Texas",
@@ -14836,19 +13870,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-2nd-shift-site-2?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Lead, Engine Assembly Design Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$136,000\u2013$204,000/yr",
-   "field": "propulsion",
-   "tags": [],
-   "posted": "2026-07-08",
-   "url": "https://spacejobs.now/jobs/relativity-space/lead-engine-assembly-design-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "Manufacturing Technician",
    "location": "Arlington, TX",
@@ -14873,19 +13894,6 @@
    "tags": [],
    "posted": "2026-07-02",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/ground-software-engineer-senior?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Supervisor, Integration Technicians, Weekend Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$118,000\u2013$178,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-07-02",
-   "url": "https://spacejobs.now/jobs/relativity-space/supervisor-integration-technicians-weekend-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -14964,19 +13972,6 @@
    "url": "https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Infrastructure Engineer II",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$104,000\u2013$156,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-06-26",
-   "url": "https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "5G Core System Engineering Lead",
    "location": "Santa Clara, CA",
@@ -14988,19 +13983,6 @@
    "tags": [],
    "posted": "2026-06-25",
    "url": "https://spacejobs.now/jobs/e-space/5g-core-system-engineering-lead?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Construction Project Manager, Superintendent",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$96,000\u2013$127,000/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-06-25",
-   "url": "https://spacejobs.now/jobs/relativity-space/construction-project-manager-superintendent?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "MMA Design",
@@ -15224,32 +14206,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/sr-regulatory-affairs-specialist-medical-devices-operational-compliance-center-md-occ?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Integration Technician, Stage Integration, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$34.42\u2013$51.63/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-06-11",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-integration-technician-stage-integration-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Integration Technician II, Stage Integration, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-06-11",
-   "url": "https://spacejobs.now/jobs/relativity-space/integration-technician-ii-stage-integration-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "Senior Embedded Software Engineer - Flight Software",
    "location": "Santa Clara, CA",
@@ -15274,19 +14230,6 @@
    "tags": [],
    "posted": "2026-06-11",
    "url": "https://spacejobs.now/jobs/amazon-leo/electrical-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Staff Software Engineer, Storage Platform",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$181,000\u2013$271,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-06-10",
-   "url": "https://spacejobs.now/jobs/relativity-space/staff-software-engineer-storage-platform?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Loft Orbital",
@@ -15315,19 +14258,6 @@
    "tags": [],
    "posted": "2026-06-05",
    "url": "https://spacejobs.now/jobs/loft-orbital/senior-product-systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "Senior HW Development Engineer",
-   "location": "Kirkland, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$137,300\u2013$185,700/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-06-05",
-   "url": "https://spacejobs.now/jobs/amazon-leo/senior-hw-development-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -15549,19 +14479,6 @@
    "tags": [],
    "posted": "2026-05-12",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/environmental-test-engineer-weekend-day-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Bluestaq",
-   "title": "Delivery Engineer - Cloud & Automation",
-   "location": "Colorado Springs, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$110,000\u2013$200,000/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-05-08",
-   "url": "https://spacejobs.now/jobs/bluestaq/delivery-engineer-cloud-automation?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -15863,32 +14780,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/maintenance-technician-3rd-shift-site-3?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Amazon Leo",
-   "title": "Sr. Database Engineer",
-   "location": "Bellevue, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$145,900\u2013$197,400/yr",
-   "field": "ground-software",
-   "tags": [],
-   "posted": "2026-04-24",
-   "url": "https://spacejobs.now/jobs/amazon-leo/sr-database-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Propulsion Test Engineer I",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-04-23",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-i?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Intuitive Machines",
    "title": "Mission Operations Engineer - Lunar Data Network",
    "location": "Houston, TX",
@@ -15954,19 +14845,6 @@
    "url": "https://spacejobs.now/jobs/anduril/staff-electrical-engineer-space?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Propulsion Test Technician I",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-04-14",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-test-technician-i?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Product Manager \u2013 Spacecraft Systems (LEO Satellites)",
    "location": "Midland, Texas",
@@ -15978,19 +14856,6 @@
    "tags": [],
    "posted": "2026-04-14",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/product-manager-spacecraft-systems-leo-satellites?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Launch Pad Technician",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$34.40\u2013$51.60/hr",
-   "field": "launch-mission-ops",
-   "tags": [],
-   "posted": "2026-04-14",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-launch-pad-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",
@@ -16084,19 +14949,6 @@
    "url": "https://spacejobs.now/jobs/e-space/electrical-engineering-lab-technician?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Infrastructure Engineer",
-   "location": "Cape Canaveral, Florida",
-   "states": [
-    "FL"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "supply-chain-facilities",
-   "tags": [],
-   "posted": "2026-04-01",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-infrastructure-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Scientist IV",
    "location": "Pasadena, CA",
@@ -16121,19 +14973,6 @@
    "tags": [],
    "posted": "2026-03-30",
    "url": "https://spacejobs.now/jobs/skylo/director-system-test?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "HW Development Engineer",
-   "location": "Kirkland, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$117,300\u2013$160,000/yr",
-   "field": "avionics-electrical",
-   "tags": [],
-   "posted": "2026-03-30",
-   "url": "https://spacejobs.now/jobs/amazon-leo/hw-development-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -16173,45 +15012,6 @@
    "tags": [],
    "posted": "2026-03-26",
    "url": "https://spacejobs.now/jobs/amazon-leo/lab-operations-program-manager-leo-workplace-operations-lwo?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Structures Technician, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$33.20\u2013$49.80/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-03-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-structures-technician-first-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Structures Technician, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$33.20\u2013$49.80/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-03-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-structures-technician-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Structures Technician II, First Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$28.27\u2013$42.40/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-03-24",
-   "url": "https://spacejobs.now/jobs/relativity-space/structures-technician-ii-first-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -16266,19 +15066,6 @@
    "url": "https://spacejobs.now/jobs/asrc-federal/training-coordinator?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Mechanical Design & Analysis Engineer, Tooling",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-03-19",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mechanical-design-analysis-engineer-tooling?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Intuitive Machines",
    "title": "Senior Stress Analyst",
    "location": "Houston, TX",
@@ -16316,19 +15103,6 @@
    "tags": [],
    "posted": "2026-03-18",
    "url": "https://spacejobs.now/jobs/telesat/customer-solutions-engineer-latam?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Lead, Structural Analysis Engineering (Stress, Fatigue & Damage Tolerance)",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$136,000\u2013$204,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-03-18",
-   "url": "https://spacejobs.now/jobs/relativity-space/lead-structural-analysis-engineering-stress-fatigue-damage-tolerance?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -16435,19 +15209,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/electronics-soldering-technician-pcba-rework-specialist?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Structures Technician II, Second Shift",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$27.20\u2013$40.80/hr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2026-03-06",
-   "url": "https://spacejobs.now/jobs/relativity-space/structures-technician-ii-second-shift?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "AST SpaceMobile",
    "title": "Shift Structures Mechanic Lead",
    "location": "Midland, Texas",
@@ -16537,19 +15298,6 @@
    "tags": [],
    "posted": "2026-02-27",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/rf-system-integration-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior NDE Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "quality-safety",
-   "tags": [],
-   "posted": "2026-02-27",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-nde-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Telesat",
@@ -16645,32 +15393,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/launch-operations-mechanical-engineer-lead?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Propulsion Test Engineer II",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$104,000\u2013$156,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-02-05",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Mechanical Engineer II",
-   "location": "Mississippi",
-   "states": [
-    "MS"
-   ],
-   "pay": "$104,000\u2013$156,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-02-05",
-   "url": "https://spacejobs.now/jobs/relativity-space/mechanical-engineer-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Comtech",
    "title": "Senior SATCOM DSP Engineering Manager (Technical Lead)",
    "location": "Chandler, AZ",
@@ -16747,19 +15469,6 @@
    "tags": [],
    "posted": "2026-01-14",
    "url": "https://spacejobs.now/jobs/us-space-force/human-resources-specialist?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Mechanical Engineer, Tooling",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2026-01-12",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-tooling?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -16944,19 +15653,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/thermal-blanket-fabrication-technician?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Integration & Test Engineer II, Stage Two Manufacturing",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$109,000\u2013$163,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2025-10-10",
-   "url": "https://spacejobs.now/jobs/relativity-space/integration-test-engineer-ii-stage-two-manufacturing?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "Staff Satellite Electrical Engineer \u2013 Mixed Signal Circuits",
    "location": "Santa Clara, CA",
@@ -16968,32 +15664,6 @@
    "tags": [],
    "posted": "2025-10-09",
    "url": "https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Materials & Processes Engineer, Powder Bed Fusion",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2025-09-26",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-powder-bed-fusion?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Materials & Processes Engineer, Turbomachinery",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$124,000\u2013$186,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2025-09-26",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-turbomachinery?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Anduril",
@@ -17256,19 +15926,6 @@
    "url": "https://spacejobs.now/jobs/e-space/avionics-engineering-lead?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Senior Mechanical Engineer, Factory Automation",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,000\u2013$182,000/yr",
-   "field": "manufacturing",
-   "tags": [],
-   "posted": "2025-06-11",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-factory-automation?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "TRL11",
    "title": "Jr Algorithms/Video Engineer",
    "location": "Irvine, California",
@@ -17379,7 +16036,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$190,000\u2013$230,000/yr",
    "field": "systems-test",
    "tags": [],
    "posted": "2024-07-23",
@@ -17397,19 +16054,6 @@
    "tags": [],
    "posted": "2024-05-13",
    "url": "https://spacejobs.now/jobs/e-space/flight-dynamics-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Senior Thermal Engineer",
-   "location": "Long Beach, California",
-   "states": [
-    "CA"
-   ],
-   "pay": "$132,000\u2013$198,000/yr",
-   "field": "mechanical-structures",
-   "tags": [],
-   "posted": "2024-02-12",
-   "url": "https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "80 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, Amazon Leo, National Radio Astronomy Observatory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "82 open space roles in Virginia (Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**80 open at 17 companies, most at Iridium, Virginia Space, Lockheed Martin, Amazon Leo, National Radio Astronomy Observatory. Updated 16 Dec 2026.**
+**82 open at 18 companies, most at Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA** | [Business Development Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/business-development-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Greenbelt, MD and 2 more | $90,838–$159,575/yr | Dec 17 |
+| **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
+| **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
 | **US Space Force** | [Director of Security Operations, HQ/S2](https://spacejobs.now/jobs/us-space-force/director-of-security-operations-hq-s2?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $143,913–$197,200/yr | Dec 14 |
@@ -69,12 +72,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [Sales Manager, LATAM](https://spacejobs.now/jobs/iridium/sales-manager-latam?utm_source=github&utm_medium=intl-list) | McLean, VA |  | Oct 30 |
 | **Iridium** | [Sales Operations and Pricing Manager](https://spacejobs.now/jobs/iridium/sales-operations-and-pricing-manager?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,000–$140,000/yr | Oct 30 |
 | **Iridium** | [Senior Sales Engineer](https://spacejobs.now/jobs/iridium/senior-sales-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Oct 30 |
-| **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | FL and 1 more | $85,300–$178,100/yr | Oct 27 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **Elveo Mobile** | [Propulsion Design Engineer](https://spacejobs.now/jobs/elveo-mobile/propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 23 |
-| **HawkEye 360** | [Space Test Engineer](https://spacejobs.now/jobs/hawkeye-360/space-test-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $70,000–$115,000/yr | Oct 16 |
 | **Elveo Mobile** | [Wireless Engineer - Cellular](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-cellular?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
 | **Elveo Mobile** | [Wireless Engineer - Satellite](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-satellite?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
+| **Lockheed Martin** | [Application Software Engineer - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/application-software-engineer-ts-sci-with-poly-required?utm_source=github&utm_medium=intl-list) | Herndon, VA | $91,200–$169,400/yr | Oct 13 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer Stf - Level 4 (10K Sign-On)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-level-4-10k-sign-on?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $118,000–$219,100/yr | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5 (10K Sign-On)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5-10k-sign-on?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Oct 8 |

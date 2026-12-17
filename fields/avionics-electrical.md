@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "89 open avionics and electrical roles at US space companies (E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "87 open avionics and electrical roles at US space companies (E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**89 open at 28 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 16 Dec 2026.**
+**87 open at 26 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,7 +39,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer II](https://spacejobs.now/jobs/jpl/power-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electrical & Computer Engineering Academic Part Time Intern](https://spacejobs.now/jobs/jpl/electrical-computer-engineering-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Nov 4 |
-| **Relativity Space** | [Lead Avionics Survivability Engineer](https://spacejobs.now/jobs/relativity-space/lead-avionics-survivability-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $151,000–$227,000/yr | Nov 3 |
 | **Lockheed Martin** | [Circuit Design Engineer III - CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $91,200–$204,900/yr | Oct 30 |
 | **Astrolab** | [Avionics Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
 | **Astrolab** | [Avionics Systems Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-systems-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
@@ -92,7 +91,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Anduril** | [Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $132,000–$175,000/yr | Apr 15 |
 | **Anduril** | [Staff Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/staff-electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $183,000–$243,000/yr | Apr 15 |
 | **CACI** | [NASA Spacecraft Electrical Power Systems (EPS) Engineer](https://spacejobs.now/jobs/caci/nasa-spacecraft-electrical-power-systems-eps-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Apr 7 |
-| **Amazon Leo** | [HW Development Engineer](https://spacejobs.now/jobs/amazon-leo/hw-development-engineer?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $117,300–$160,000/yr | Mar 30 |
 | **E-Space** | [Staff Harness & Interconnect Engineer](https://spacejobs.now/jobs/e-space/staff-harness-interconnect-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Mar 18 |
 | **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Jan 20 |
 | **E-Space** | [Staff Satellite Electrical Engineer – Mixed Signal Circuits](https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$200,000/yr | Oct 9 |

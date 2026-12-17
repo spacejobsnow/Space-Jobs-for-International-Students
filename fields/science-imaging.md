@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "41 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, TRL11, US Space Force, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "39 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, AST SpaceMobile, TRL11, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**41 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, TRL11, US Space Force, AST SpaceMobile. Updated 16 Dec 2026.**
+**39 open at 9 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, AST SpaceMobile, TRL11, US Space Force. Updated 17 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -19,10 +19,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optomechancial Engineer II](https://spacejobs.now/jobs/jpl/optomechancial-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $125,736–$151,944/yr | Dec 7 |
 | **US Space Force** | [Space Mission Area Program Expert](https://spacejobs.now/jobs/us-space-force/space-mission-area-program-expert?utm_source=github&utm_medium=intl-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 4 |
-| **NASA** | [Space Scientist, AST, Planetary Studies (Direct Hire)](https://spacejobs.now/jobs/nasa/space-scientist-ast-planetary-studies-direct-hire?utm_source=github&utm_medium=intl-list) | Houston, TX | $122,749–$159,575/yr | Dec 3 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optical Engineer IV](https://spacejobs.now/jobs/jpl/optical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $185,952–$231,712/yr | Nov 30 |
-| **Relativity Space** | [Staff Data Scientist & Robotics Engineer](https://spacejobs.now/jobs/relativity-space/staff-data-scientist-robotics-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $175,000–$263,000/yr | Nov 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Science Apps & Data Interaction Engineer III](https://spacejobs.now/jobs/jpl/science-apps-data-interaction-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,000–$182,416/yr | Nov 23 |
 | **Lockheed Martin** | [Electro-Optical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-senior?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $110,300–$204,900/yr | Nov 20 |
 | **Lockheed Martin** | [Electro-Optical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $101,400–$188,200/yr | Nov 20 |
