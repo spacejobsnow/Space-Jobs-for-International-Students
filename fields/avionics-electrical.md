@@ -5,7 +5,7 @@ description: "87 open avionics and electrical roles at US space companies (E-Spa
 
 # Avionics and electrical space jobs open to international students (US)
 
-**87 open at 26 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 17 Dec 2026.**
+**87 open at 26 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 18 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

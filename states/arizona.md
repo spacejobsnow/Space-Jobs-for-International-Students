@@ -5,7 +5,7 @@ description: "41 open space roles in Arizona (Viasat, Solestial, Iridium, Virgin
 
 # Space jobs in Arizona open to international students
 
-**41 open at 7 companies, most at Viasat, Solestial, Iridium, Virgin Galactic, Comtech. Updated 17 Dec 2026.**
+**41 open at 7 companies, most at Viasat, Solestial, Iridium, Virgin Galactic, Comtech. Updated 18 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
