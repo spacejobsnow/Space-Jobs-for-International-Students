@@ -4,7 +4,7 @@ Most US space jobs are closed to anyone who is not a US citizen or permanent res
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens?utm_source=github&utm_medium=intl-list), a free job board for the space industry. Always read the full posting before applying: a company can still ask for work authorization, and each role's page says what its posting states.
 
-**1,223 open in the United States at 64 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo. Updated 18 Dec 2026.**
+**1,223 open in the United States at 64 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo. Updated 19 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 

@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "67 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Virgin Galactic, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "67 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**67 open at 25 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Virgin Galactic, Intuitive Machines. Updated 18 Dec 2026.**
+**67 open at 25 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

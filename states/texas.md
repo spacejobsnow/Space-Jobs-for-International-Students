@@ -5,7 +5,7 @@ description: "280 open space roles in Texas (AST SpaceMobile, Intuitive Machines
 
 # Space jobs in Texas open to international students
 
-**280 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems. Updated 18 Dec 2026.**
+**280 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

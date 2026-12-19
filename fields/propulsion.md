@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "21 open propulsion roles at US space companies (Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "21 open propulsion roles at US space companies (Intuitive Machines, X-Bow Systems, Agile Space Industries, Lockheed Martin, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**21 open at 7 companies, most at Intuitive Machines, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic. Updated 18 Dec 2026.**
+**21 open at 7 companies, most at Intuitive Machines, X-Bow Systems, Agile Space Industries, Lockheed Martin, Virgin Galactic. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

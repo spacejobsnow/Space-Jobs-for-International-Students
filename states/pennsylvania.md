@@ -5,7 +5,7 @@ description: "15 open space roles in Pennsylvania (Lockheed Martin), whose posti
 
 # Space jobs in Pennsylvania open to international students
 
-**15 open at 1 companies, most at Lockheed Martin. Updated 18 Dec 2026.**
+**15 open at 1 companies, most at Lockheed Martin. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/pennsylvania?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

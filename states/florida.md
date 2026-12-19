@@ -5,7 +5,7 @@ description: "51 open space roles in Florida (AST SpaceMobile, Lockheed Martin, 
 
 # Space jobs in Florida open to international students
 
-**51 open at 14 companies, most at AST SpaceMobile, Lockheed Martin, CACI, Airbus U.S. Space & Defense, ASRC Federal. Updated 18 Dec 2026.**
+**51 open at 14 companies, most at AST SpaceMobile, Lockheed Martin, CACI, Airbus U.S. Space & Defense, ASRC Federal. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

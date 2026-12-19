@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "40 open rf, communications and payloads roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "40 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**40 open at 14 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo, Intuitive Machines. Updated 18 Dec 2026.**
+**40 open at 14 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Intuitive Machines. Updated 19 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
