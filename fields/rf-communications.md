@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "40 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "41 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**40 open at 14 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Intuitive Machines. Updated 19 Dec 2026.**
+**41 open at 14 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Telecommunications Engineer I](https://spacejobs.now/jobs/jpl/telecommunications-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $94,848–$109,408/yr | Dec 17 |
 | **Amazon Leo** | [Senior Software Development Manager, RAN Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer V (Lead Payload Systems Engineer)](https://spacejobs.now/jobs/jpl/systems-engineer-v-lead-payload-systems-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $213,824–$266,552/yr | Dec 14 |
 | **Amazon Leo** | [Software Development Manager, Leo Payload Core Team](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-payload-core-team?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 14 |

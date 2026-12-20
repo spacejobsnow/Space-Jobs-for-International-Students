@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington, DC open to international students"
-description: "6 open space roles in Washington, DC (Reflect Orbital, X-Bow Systems, ASRC Federal, Astrolab, Quindar), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "7 open space roles in Washington, DC (Quindar, ASRC Federal, NASA, Reflect Orbital, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington, DC open to international students
 
-**6 open at 6 companies, most at Reflect Orbital, X-Bow Systems, ASRC Federal, Astrolab, Quindar. Updated 19 Dec 2026.**
+**7 open at 7 companies, most at Quindar, ASRC Federal, NASA, Reflect Orbital, Astrolab. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/district-of-columbia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,6 +14,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **NASA** | [Export Control Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/export-control-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Washington, DC | $143,913–$197,200/yr | Dec 16 |
+| **Lockheed Martin** | [Contract Negotiation Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/contract-negotiation-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Washington, DC | $100,200–$186,200/yr | Dec 11 |
 | **ASRC Federal** | [Senior Project Support Specialist - BPS ABP, NASA HQ](https://spacejobs.now/jobs/asrc-federal/senior-project-support-specialist-bps-abp-nasa-hq?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 2 |
 | **X-Bow Systems** | [Business Development Manager](https://spacejobs.now/jobs/x-bow-systems/business-development-manager?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 2 |
 | **Astrolab** | [Head of Government Affairs](https://spacejobs.now/jobs/astrolab/head-of-government-affairs?utm_source=github&utm_medium=intl-list) | Washington, DC | $160,000–$200,000/yr | Nov 26 |

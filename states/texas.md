@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "280 open space roles in Texas (AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "272 open space roles in Texas (AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, CACI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**280 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, X-Bow Systems. Updated 19 Dec 2026.**
+**272 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, E-Space, Aerodyne Industries, CACI. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,12 +13,16 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **NASA** | [Business Development Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/business-development-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Greenbelt, MD and 2 more | $90,838–$159,575/yr | Dec 17 |
+| **Aerodyne Industries** | [Spacesuit Project Engineer (R0178719) (A)](https://spacejobs.now/jobs/aerodyne-industries/spacesuit-project-engineer-r0178719-a?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,600–$80,000/yr | Dec 18 |
+| **CACI** | [NASA Space Vehicle Guidance, Navigation, and Control (GNC) Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-vehicle-guidance-navigation-and-control-gnc-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Dec 17 |
+| **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
+| **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **CACI** | [NASA Moon Base Space Vehicle Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-moon-base-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $63,800–$127,500/yr | Dec 16 |
 | **E-Space** | [OISL Technician](https://spacejobs.now/jobs/e-space/oisl-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [OISL Manufacturing Engineer](https://spacejobs.now/jobs/e-space/oisl-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [GNC Manufacturing Engineer](https://spacejobs.now/jobs/e-space/gnc-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
+| **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **Aerodyne Industries** | [Remote PCB Designer - NASA Avionics Systems (R0173086) (A)](https://spacejobs.now/jobs/aerodyne-industries/remote-pcb-designer-nasa-avionics-systems-r0173086-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 10 |
 | **NASA** | [Manager, Exploration Extravehicular Activity Systems](https://spacejobs.now/jobs/nasa/manager-exploration-extravehicular-activity-systems?utm_source=github&utm_medium=intl-list) | Houston, TX | $217,333–$223,379/yr | Dec 10 |
@@ -87,14 +91,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **AST SpaceMobile** | [RF Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-systems-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
-| **AST SpaceMobile** | [Strategic Operations Manager (Expansion Strategy)](https://spacejobs.now/jobs/ast-spacemobile/strategic-operations-manager-expansion-strategy?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
-| **AST SpaceMobile** | [Program Cost Manager](https://spacejobs.now/jobs/ast-spacemobile/program-cost-manager?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
 | **AST SpaceMobile** | [Director, Safety and Reliability](https://spacejobs.now/jobs/ast-spacemobile/director-safety-and-reliability?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 10 |
 | **Intuitive Machines** | [Logistics & Operations Project Engineer MACS](https://spacejobs.now/jobs/intuitive-machines/logistics-operations-project-engineer-macs?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 10 |
 | **AST SpaceMobile** | [Technician I, 3rd shift, 20703 MLI](https://spacejobs.now/jobs/ast-spacemobile/technician-i-3rd-shift-20703-mli?utm_source=github&utm_medium=intl-list) | Midland, Texas | $20.00/hr | Nov 10 |
 | **Aerodyne Industries** | [Project Engineer - Cold Stowage (R0174910) (A)](https://spacejobs.now/jobs/aerodyne-industries/project-engineer-cold-stowage-r0174910-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 10 |
-| **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 5 more |  | Nov 9 |
-| **Aerodyne Industries** | [Avionics Radiation Hardness Assurance Engineer (R0173089) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-radiation-hardness-assurance-engineer-r0173089-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 9 |
+| **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 4 more |  | Nov 9 |
 | **Aerodyne Industries** | [Fracture Control Engineer (R0174099) (A)](https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,600–$70,000/yr | Nov 9 |
 | **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 9 |
 | **Aerodyne Industries** | [Program Finance Specialist - COSMOS COS-00320-024](https://spacejobs.now/jobs/aerodyne-industries/program-finance-specialist-cosmos-cos-00320-024?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$95,484/yr | Nov 9 |
@@ -121,7 +122,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **X-Bow Systems** | [HazOps Engineer](https://spacejobs.now/jobs/x-bow-systems/hazops-engineer?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 28 |
 | **X-Bow Systems** | [Buyer](https://spacejobs.now/jobs/x-bow-systems/buyer?utm_source=github&utm_medium=intl-list) | TX and 1 more |  | Oct 28 |
 | **X-Bow Systems** | [Lead Systems Engineer - Energetic Manufacturing](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-energetic-manufacturing?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 28 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **X-Bow Systems** | [Sr. Chemist - Energetics](https://spacejobs.now/jobs/x-bow-systems/sr-chemist-energetics?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 27 |
 | **X-Bow Systems** | [Mechanical/Manufacturing Engineer](https://spacejobs.now/jobs/x-bow-systems/mechanical-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Luling, TX |  | Oct 27 |
 | **AST SpaceMobile** | [Driver, 2nd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/driver-2nd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $20.00/hr | Oct 26 |
@@ -135,7 +135,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [CNC Machinist - 3 Axis 1st shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-3-axis-1st-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 25 |
 | **AST SpaceMobile** | [Program Manager](https://spacejobs.now/jobs/ast-spacemobile/program-manager?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
 | **AST SpaceMobile** | [Senior Director, Device Validation](https://spacejobs.now/jobs/ast-spacemobile/senior-director-device-validation?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
-| **E-Space** | [Senior Patent Agent](https://spacejobs.now/jobs/e-space/senior-patent-agent?utm_source=github&utm_medium=intl-list) | Arlington, TX | $145,000–$175,000/yr | Oct 22 |
 | **E-Space** | [Senior Structural Dynamics Analyst, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/senior-structural-dynamics-analyst-deployable-antenna-structures?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
 | **E-Space** | [Mechanical Test Engineer, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/mechanical-test-engineer-deployable-antenna-structures?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
 | **E-Space** | [Electrical Test Engineer, EGSE & Instrumentation](https://spacejobs.now/jobs/e-space/electrical-test-engineer-egse-instrumentation?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
@@ -186,15 +185,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Intuitive Machines** | [Nebula Flight Software Engineer](https://spacejobs.now/jobs/intuitive-machines/nebula-flight-software-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 24 |
 | **Intuitive Machines** | [Nebula Simulation Software Engineer](https://spacejobs.now/jobs/intuitive-machines/nebula-simulation-software-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 24 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
-| **Intuitive Machines** | [Assembly & Integration Engineer](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 23 |
 | **Intuitive Machines** | [Avionics Engineer – Test Engineer](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 23 |
-| **Intuitive Machines** | [Avionics Engineer - Systems Integrator](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-systems-integrator?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Intuitive Machines** | [Sr. Structural Dynamics Test Engineer](https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Intuitive Machines** | [Aerospace Welding Engineer](https://spacejobs.now/jobs/intuitive-machines/aerospace-welding-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
 | **Intuitive Machines** | [Radiation Safety Officer](https://spacejobs.now/jobs/intuitive-machines/radiation-safety-officer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
-| **Intuitive Machines** | [Quality Engineer](https://spacejobs.now/jobs/intuitive-machines/quality-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Orbital Welder](https://spacejobs.now/jobs/intuitive-machines/orbital-welder?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Weld Inspector, Aerospace Level II](https://spacejobs.now/jobs/intuitive-machines/weld-inspector-aerospace-level-ii?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **AST SpaceMobile** | [Associate Test Engineer (Electrical)](https://spacejobs.now/jobs/ast-spacemobile/associate-test-engineer-electrical?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 16 |
@@ -214,7 +209,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Venus Aerospace** | [Propulsion Drawing Checker/CAD Modeler](https://spacejobs.now/jobs/venus-aerospace/propulsion-drawing-checker-cad-modeler?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Aug 10 |
 | **AST SpaceMobile** | [Procurement Buyer](https://spacejobs.now/jobs/ast-spacemobile/procurement-buyer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Aug 7 |
 | **Intuitive Machines** | [Propulsion Engineer - Plumbing Design and Fabrication](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-plumbing-design-and-fabrication?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 24 |
-| **Intuitive Machines** | [Propulsion Test Engineer](https://spacejobs.now/jobs/intuitive-machines/propulsion-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 24 |
 | **Intuitive Machines** | [Radiation Test Engineer](https://spacejobs.now/jobs/intuitive-machines/radiation-test-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jul 23 |
 | **AST SpaceMobile** | [Senior NetSuite Manufacturing Solutions Lead](https://spacejobs.now/jobs/ast-spacemobile/senior-netsuite-manufacturing-solutions-lead?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 17 |
 | **ASRC Federal** | [Senior Project Support / Federal Travel Specialist - NASA Johnson Space Center](https://spacejobs.now/jobs/asrc-federal/senior-project-support-federal-travel-specialist-nasa-johnson-space-center?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Jul 15 |
@@ -225,8 +219,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Inventory Analyst](https://spacejobs.now/jobs/ast-spacemobile/inventory-analyst?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jun 25 |
 | **AST SpaceMobile** | [Production Control Inventory Supervisor](https://spacejobs.now/jobs/ast-spacemobile/production-control-inventory-supervisor?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jun 24 |
 | **AST SpaceMobile** | [Inventory Control Supervisor](https://spacejobs.now/jobs/ast-spacemobile/inventory-control-supervisor?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jun 24 |
-| **Intuitive Machines** | [Propulsion Engineer - Liquid Rocket Engines](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-liquid-rocket-engines?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 17 |
-| **Intuitive Machines** | [Propulsion Engineer – Lunar Lander Programs (Nova-C & Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-lunar-lander-programs-nova-c-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Systems Lead – IM-5 (Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-systems-lead-im-5-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Technician – Build & Test](https://spacejobs.now/jobs/intuitive-machines/propulsion-technician-build-test?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Space Communications Engineer](https://spacejobs.now/jobs/intuitive-machines/space-communications-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 15 |

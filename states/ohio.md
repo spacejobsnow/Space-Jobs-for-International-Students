@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Ohio open to international students"
-description: "30 open space roles in Ohio (Sierra Lobo, Intuitive Machines, NASA, Universities Space Research Association), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "28 open space roles in Ohio (Sierra Lobo, Universities Space Research Association, NASA, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Ohio open to international students
 
-**30 open at 4 companies, most at Sierra Lobo, Intuitive Machines, NASA, Universities Space Research Association. Updated 19 Dec 2026.**
+**28 open at 4 companies, most at Sierra Lobo, Universities Space Research Association, NASA, Intuitive Machines. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ohio?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,7 +39,5 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Research Facility Electrician (NEAT/D-Site)](https://spacejobs.now/jobs/sierra-lobo/research-facility-electrician-neat-d-site?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
 | **Sierra Lobo** | [Research Laboratory Mechanic (ISP & SEC)](https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-isp-sec?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
 | **Sierra Lobo** | [Research Laboratory Mechanic (NEAT)](https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-neat?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Universities Space Research Association** | [Scientist, Computer Sciences](https://spacejobs.now/jobs/usra/scientist-computer-sciences?utm_source=github&utm_medium=intl-list) | Cleveland, OH | $79,065–$90,000/yr | Mar 19 |

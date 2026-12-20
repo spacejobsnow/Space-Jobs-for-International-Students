@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "51 open space roles in Florida (AST SpaceMobile, Lockheed Martin, CACI, Airbus U.S. Space & Defense, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "56 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, US Space Force, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**51 open at 14 companies, most at AST SpaceMobile, Lockheed Martin, CACI, Airbus U.S. Space & Defense, ASRC Federal. Updated 19 Dec 2026.**
+**56 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, CACI, US Space Force, ASRC Federal. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,27 +13,32 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Community Planner](https://spacejobs.now/jobs/us-space-force/community-planner?utm_source=github&utm_medium=intl-list) | Cape Canaveral AFS, FL | $90,173–$139,398/yr | Dec 18 |
+| **US Space Force** | [Supervisory Force Development Specialist](https://spacejobs.now/jobs/us-space-force/supervisory-force-development-specialist?utm_source=github&utm_medium=intl-list) | Patrick AFB, FL | $90,173–$139,398/yr | Dec 18 |
+| **Lockheed Martin** | [Project Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/project-engineering-sr-mgr-l6?utm_source=github&utm_medium=intl-list) | Titusville, FL and 1 more | $158,700–$368,400/yr | Dec 17 |
+| **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
+| **Lockheed Martin** | [Project Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/project-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 17 |
+| **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
+| **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
+| **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |
+| **Lockheed Martin** | [Missile Mechanic Sr](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-sr?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $27.90–$51.61/hr | Dec 15 |
+| **Lockheed Martin** | [Material Destruction Worker](https://spacejobs.now/jobs/lockheed-martin/material-destruction-worker?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $21.40–$34.87/hr | Dec 15 |
 | **NASA** | [Director, Space Transportation/Infrastructure Advance Technology Office](https://spacejobs.now/jobs/nasa/director-space-transportation-infrastructure-advance-technology-office?utm_source=github&utm_medium=intl-list) | Wallops Island, VA and 2 more | $210,812–$217,332/yr | Dec 14 |
+| **Lockheed Martin** | [Shop Clerk A](https://spacejobs.now/jobs/lockheed-martin/shop-clerk-a?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $20.49–$33.97/hr | Dec 11 |
+| **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |
+| **Lockheed Martin** | [Systems Architect Staff](https://spacejobs.now/jobs/lockheed-martin/systems-architect-staff?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $120,600–$224,000/yr | Dec 11 |
 | **ASRC Federal** | [Truck Driver, Light & Transit Control Specialist](https://spacejobs.now/jobs/asrc-federal/truck-driver-light-transit-control-specialist?utm_source=github&utm_medium=intl-list) | Cape Canaveral Space Force Station, FL |  | Dec 11 |
 | **Aerodyne Industries** | [Ground Systems Support - Scheduler COMET 1126003 (A)](https://spacejobs.now/jobs/aerodyne-industries/ground-systems-support-scheduler-comet-1126003-a?utm_source=github&utm_medium=intl-list) | FL |  | Dec 10 |
-| **US Space Force** | [Spaceport Business Operations Chief](https://spacejobs.now/jobs/us-space-force/spaceport-business-operations-chief?utm_source=github&utm_medium=intl-list) | Cape Canaveral AFS, FL | $126,711–$193,760/yr | Dec 10 |
-| **Lockheed Martin** | [Senior Thermal Engineer, Orion Program](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-engineer-orion-program?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 9 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 7 |
 | **Lockheed Martin** | [Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/program-management-mgr-l5?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Dec 7 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
 | **Lockheed Martin** | [Systems Integration/Test Engineering Dir - L7](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-dir-l7?utm_source=github&utm_medium=intl-list) | FL | $180,000–$325,000/yr | Nov 24 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Test Conductor](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list) | FL | $104,900–$194,700/yr | Nov 12 |
-| **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 5 more |  | Nov 9 |
-| **Sidus Space** | [Systems Engineering Manager](https://spacejobs.now/jobs/sidus-space/systems-engineering-manager?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL |  | Nov 2 |
-| **Lockheed Martin** | [Financial Management Asc - E1](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-e1?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL and 1 more | $49,500–$103,400/yr | Nov 2 |
 | **CACI** | [CrossBeam Product Line Product Director (Executive Director)](https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list) | Orlando, FL | $168,200–$370,000/yr | Oct 30 |
 | **CACI** | [Program Manager Optical Communication Terminal Production](https://spacejobs.now/jobs/caci/program-manager-optical-communication-terminal-production?utm_source=github&utm_medium=intl-list) | Orlando, FL | $78,000–$163,800/yr | Oct 30 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **CACI** | [System Test Technician](https://spacejobs.now/jobs/caci/system-test-technician?utm_source=github&utm_medium=intl-list) | Orlando, FL | $49,200–$100,900/yr | Oct 27 |
 | **Lockheed Martin** | [Precision Cleaning Engineer](https://spacejobs.now/jobs/lockheed-martin/precision-cleaning-engineer?utm_source=github&utm_medium=intl-list) | FL | $70,500–$130,900/yr | Oct 22 |
-| **Northrop Grumman** | [(Skillbridge) Flight Inspector 2/3](https://spacejobs.now/jobs/northrop-grumman/skillbridge-flight-inspector-2-3?utm_source=github&utm_medium=intl-list) | FL | $52,700–$87,900/yr | Oct 20 |
 | **Lockheed Martin** | [System Engineer - Pre-Production & Deployment](https://spacejobs.now/jobs/lockheed-martin/system-engineer-pre-production-deployment?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | Oct 16 |
-| **Lockheed Martin** | [Document Center Clerk SCF](https://spacejobs.now/jobs/lockheed-martin/document-center-clerk-scf?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $19.35–$32.19/hr | Oct 16 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer-e2?utm_source=github&utm_medium=intl-list) | FL | $59,900–$111,300/yr | Oct 12 |
 | **CACI** | [Systems Integration Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/systems-integration-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Oct 8 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=intl-list) | Orlando, FL | $90,800–$199,700/yr | Oct 6 |

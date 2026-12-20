@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC space jobs open to international students (US)"
-description: "58 open flight software and gnc roles at US space companies (E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Reflect Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "58 open flight software and gnc roles at US space companies (E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Flight software and GNC space jobs open to international students (US)
 
-**58 open at 17 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Reflect Orbital. Updated 19 Dec 2026.**
+**58 open at 18 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Viasat. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Navigation Engineer II](https://spacejobs.now/jobs/jpl/navigation-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,248–$144,144/yr | Dec 17 |
+| **CACI** | [NASA Space Vehicle Guidance, Navigation, and Control (GNC) Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-vehicle-guidance-navigation-and-control-gnc-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Dec 17 |
 | **Amazon Leo** | [Senior SDM, Software Architecture & Specifications Amazon Leo, D2D Software, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-sdm-software-architecture-specifications-amazon-leo-d2d-software-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Payload Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-payload-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Platform Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-platform-software-satellite-software-amazon-leo-d2d?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -22,12 +24,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Embedded Software Engineer, Amazon Leo Government, ALG Software](https://spacejobs.now/jobs/amazon-leo/embedded-software-engineer-amazon-leo-government-alg-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 4 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Navigation Engineer III](https://spacejobs.now/jobs/jpl/navigation-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $145,808–$182,728/yr | Nov 30 |
 | **Amazon Leo** | [Sr. Embedded Software Dev Engineer, Amazon Leo for Government - Flight Software Team](https://spacejobs.now/jobs/amazon-leo/sr-embedded-software-dev-engineer-amazon-leo-for-government-flight-software-team?utm_source=github&utm_medium=intl-list) | Los Angeles, California | $168,100–$227,400/yr | Nov 20 |
-| **Amazon Leo** | [Device Software Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/device-software-engineer-amazon-leo-government?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $143,700–$194,400/yr | Nov 19 |
 | **Intuitive Machines** | [Flight Software Intern](https://spacejobs.now/jobs/intuitive-machines/flight-software-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Intuitive Machines** | [Guidance, Navigation & Controls (GNC) Intern](https://spacejobs.now/jobs/intuitive-machines/guidance-navigation-controls-gnc-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 13 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-stf-e5?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 1 more | $185,400–$344,400/yr | Nov 12 |
 | **Astrolab** | [GNC Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/gnc-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $130,000–$235,000/yr | Nov 11 |
-| **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 5 more |  | Nov 9 |
+| **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 4 more |  | Nov 9 |
 | **Viasat** | [Staff Embedded Software Engineer - 5G Devices & NTN Connectivity](https://spacejobs.now/jobs/viasat/staff-embedded-software-engineer-5g-devices-ntn-connectivity?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $165,000–$260,500/yr | Nov 6 |
 | **Viasat** | [Staff Engineer - Terminal Software](https://spacejobs.now/jobs/viasat/staff-engineer-terminal-software?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $165,000–$260,500/yr | Nov 6 |
 | **Loft Orbital** | [Flight Dynamics Software Engineer](https://spacejobs.now/jobs/loft-orbital/flight-dynamics-software-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 2 more |  | Nov 4 |
@@ -46,7 +47,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Senior DSP Software Engineer](https://spacejobs.now/jobs/e-space/senior-dsp-software-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$200,000/yr | Sep 24 |
 | **Intuitive Machines** | [Nebula Flight Software Engineer](https://spacejobs.now/jobs/intuitive-machines/nebula-flight-software-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 24 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Loft Orbital** | [Onboard Software Engineer - Hyperdrive](https://spacejobs.now/jobs/loft-orbital/onboard-software-engineer-hyperdrive?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 2 more |  | Sep 22 |
 | **Loft Orbital** | [Onboard Software Engineer - Core Services](https://spacejobs.now/jobs/loft-orbital/onboard-software-engineer-core-services?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $140,000–$205,000/yr | Sep 22 |
 | **Loft Orbital** | [Director of Embedded Software & FPGA Engineering](https://spacejobs.now/jobs/loft-orbital/director-of-embedded-software-fpga-engineering?utm_source=github&utm_medium=intl-list) | Golden, CO | $195,000–$275,000/yr | Sep 21 |

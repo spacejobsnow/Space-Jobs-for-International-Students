@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "67 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "70 open quality and mission assurance roles at US space companies (AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Busek, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**67 open at 25 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Busek, Virgin Galactic. Updated 19 Dec 2026.**
+**70 open at 24 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Busek, Astrolab. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,8 +13,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Astrolab** | [Flight Reliability Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/flight-reliability-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $116,000–$218,000/yr | Dec 19 |
+| **Astrolab** | [Software Quality Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/software-quality-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $130,000–$218,000/yr | Dec 19 |
+| **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |
+| **Lockheed Martin** | [Program Quality Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Dec 16 |
 | **US Space Force** | [Transportation Assistant (Personal Property/Inspector)](https://spacejobs.now/jobs/us-space-force/transportation-assistant-personal-property-inspector?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $51,792–$67,331/yr | Dec 16 |
 | **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
+| **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **Astrolab** | [Quality Inspector](https://spacejobs.now/jobs/astrolab/quality-inspector?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $35–$50/hr | Dec 11 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
 | **Blue Canyon Technologies** | [Quality Inspector II](https://spacejobs.now/jobs/blue-canyon-technologies/quality-inspector-ii?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $25.00–$38.00/hr | Dec 10 |
@@ -56,7 +61,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Quality Inspector II, 4th Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-4th-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electrical Safety Engineer III](https://spacejobs.now/jobs/jpl/electrical-safety-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $137,072–$164,528/yr | Oct 22 |
 | **Lockheed Martin** | [Insp Electronics Mfg Processes](https://spacejobs.now/jobs/lockheed-martin/insp-electronics-mfg-processes?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $27.69–$47.73/hr | Oct 20 |
-| **Northrop Grumman** | [(Skillbridge) Flight Inspector 2/3](https://spacejobs.now/jobs/northrop-grumman/skillbridge-flight-inspector-2-3?utm_source=github&utm_medium=intl-list) | FL | $52,700–$87,900/yr | Oct 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Parts Engineer II](https://spacejobs.now/jobs/jpl/parts-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $109,512–$130,416/yr | Oct 19 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer-e2?utm_source=github&utm_medium=intl-list) | FL | $59,900–$111,300/yr | Oct 12 |
 | **Busek** | [Electrical Quality Engineer (PCB experience)](https://spacejobs.now/jobs/busek/electrical-quality-engineer-pcb-experience?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Oct 7 |
@@ -64,7 +68,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=intl-list) | Orlando, FL | $90,800–$199,700/yr | Oct 6 |
 | **Virginia Space** | [Safety and Quality Intern](https://spacejobs.now/jobs/virginia-space/safety-and-quality-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Sep 30 |
 | **Intuitive Machines** | [Radiation Safety Officer](https://spacejobs.now/jobs/intuitive-machines/radiation-safety-officer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 21 |
-| **Intuitive Machines** | [Quality Engineer](https://spacejobs.now/jobs/intuitive-machines/quality-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Weld Inspector, Aerospace Level II](https://spacejobs.now/jobs/intuitive-machines/weld-inspector-aerospace-level-ii?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 16 |
 | **Intuitive Machines** | [Software Quality & Test Lead Engineer](https://spacejobs.now/jobs/intuitive-machines/software-quality-test-lead-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 1 |
 | **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |

@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "84 open mechanical, structures and thermal roles at US space companies (Intuitive Machines, Virgin Galactic, E-Space, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "83 open mechanical, structures and thermal roles at US space companies (Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**84 open at 28 companies, most at Intuitive Machines, Virgin Galactic, E-Space, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin. Updated 19 Dec 2026.**
+**83 open at 28 companies, most at Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -19,7 +19,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **CACI** | [Mechanical Designer](https://spacejobs.now/jobs/caci/mechanical-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $78,700–$165,200/yr | Dec 14 |
 | **Reflect Orbital** | [Structural Dynamics Engineer](https://spacejobs.now/jobs/reflect-orbital/structural-dynamics-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Dec 11 |
 | **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $39.68–$109.58/hr | Dec 11 |
-| **Lockheed Martin** | [Senior Thermal Engineer, Orion Program](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-engineer-orion-program?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 9 |
 | **Intuitive Machines** | [Thermal Protection System Engineer](https://spacejobs.now/jobs/intuitive-machines/thermal-protection-system-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
 | **TRL11** | [Lead Mechanical Engineer](https://spacejobs.now/jobs/trl11/lead-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Irvine, California |  | Dec 4 |
 | **MMA Design** | [Principal Mechanical Engineer (IV)](https://spacejobs.now/jobs/mma-design/principal-mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $105,000–$207,000/yr | Dec 3 |

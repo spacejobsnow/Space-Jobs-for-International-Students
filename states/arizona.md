@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Arizona open to international students"
-description: "41 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "39 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Arizona open to international students
 
-**41 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 19 Dec 2026.**
+**39 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -35,7 +35,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [FPGA Engineer (Space)](https://spacejobs.now/jobs/viasat/fpga-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $117,000–$185,000/yr | Oct 30 |
 | **Viasat** | [Director, Strategy and Integration, Space Infrastructure](https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 30 |
 | **Viasat** | [Embedded Software Engineer - Space](https://spacejobs.now/jobs/viasat/embedded-software-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $140,500–$221,500/yr | Oct 27 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **Viasat** | [Senior Director, LEO Programs](https://spacejobs.now/jobs/viasat/senior-director-leo-programs?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $225,500–$356,500/yr | Oct 26 |
 | **Viasat** | [Senior Staff Satellite Assembly, Integration, and Test (AI&T) Lead](https://spacejobs.now/jobs/viasat/senior-staff-satellite-assembly-integration-and-test-ai-t-lead?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 22 |
 | **Solestial** | [PECVD/ PVD Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/pecvd-pvd-process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Oct 22 |
@@ -44,7 +43,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Solestial** | [Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Oct 14 |
 | **Northrop Grumman** | [Mission Operations Development Engineer - Level 2/3 - Gilbert](https://spacejobs.now/jobs/northrop-grumman/mission-operations-development-engineer-level-2-3-gilbert?utm_source=github&utm_medium=intl-list) | Gilbert, AZ | $79,300–$118,900/yr | Oct 1 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Viasat** | [Senior Design Verification Engineer (Space)](https://spacejobs.now/jobs/viasat/senior-design-verification-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 23 |
 | **Viasat** | [Hardware/FPGA Engineer](https://spacejobs.now/jobs/viasat/hardware-fpga-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 17 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Aug 21 |

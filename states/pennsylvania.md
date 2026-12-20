@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Pennsylvania open to international students"
-description: "15 open space roles in Pennsylvania (Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "21 open space roles in Pennsylvania (Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Pennsylvania open to international students
 
-**15 open at 1 companies, most at Lockheed Martin. Updated 19 Dec 2026.**
+**21 open at 1 companies, most at Lockheed Martin. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/pennsylvania?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,12 +13,18 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
+| **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
+| **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
+| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
+| **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 15 |
+| **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
+| **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |
+| **Lockheed Martin** | [Database Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/database-engineer-asc-early-career?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $65,500–$121,700/yr | Dec 10 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-level-3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $85,300–$178,100/yr | Dec 10 |
 | **Lockheed Martin** | [Systems Engineer (System Safety) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-system-safety-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 8 |
 | **Lockheed Martin** | [Contracts Management Stf (Top Secret Clearnce Required)](https://spacejobs.now/jobs/lockheed-martin/contracts-management-stf-top-secret-clearnce-required?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $100,200–$186,200/yr | Dec 2 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
-| **Lockheed Martin** | [Administrative Support Sr Spec - N4](https://spacejobs.now/jobs/lockheed-martin/administrative-support-sr-spec-n4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $67,900–$126,100/yr | Nov 30 |
-| **Lockheed Martin** | [Program Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/program-management-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $135,700–$280,000/yr | Nov 23 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Staff](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-staff?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $135,700–$251,900/yr | Nov 18 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | Nov 10 |
 | **Lockheed Martin** | [Software Engineer - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-level-2-top-secret?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 3 |

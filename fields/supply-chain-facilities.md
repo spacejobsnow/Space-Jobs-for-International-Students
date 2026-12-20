@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "80 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "82 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), US Space Force, Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**80 open at 18 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Sierra Lobo. Updated 19 Dec 2026.**
+**82 open at 18 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), US Space Force, Sierra Lobo. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,13 +13,18 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **US Space Force** | [Community Planner](https://spacejobs.now/jobs/us-space-force/community-planner?utm_source=github&utm_medium=intl-list) | Cape Canaveral AFS, FL | $90,173–$139,398/yr | Dec 18 |
+| **NASA** | [Public Notice-Engineering (Direct Hire)](https://spacejobs.now/jobs/nasa/public-notice-engineering-direct-hire?utm_source=github&utm_medium=intl-list) | Moffett Field, CA | $157,236–$197,200/yr | Dec 18 |
+| **Blue Canyon Technologies** | [Material Program Manager I](https://spacejobs.now/jobs/blue-canyon-technologies/material-program-manager-i?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $60,000–$90,000/yr | Dec 17 |
+| **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Amazon Leo** | [Maintenance Planner/Parts Coordinator](https://spacejobs.now/jobs/amazon-leo/maintenance-planner-parts-coordinator?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $96,000–$166,300/yr | Dec 16 |
+| **Lockheed Martin** | [Material Destruction Worker](https://spacejobs.now/jobs/lockheed-martin/material-destruction-worker?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $21.40–$34.87/hr | Dec 15 |
 | **US Space Force** | [Logistics Management Specialist](https://spacejobs.now/jobs/us-space-force/logistics-management-specialist?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $104,349–$161,313/yr | Dec 15 |
 | **US Space Force** | [Director of Security Operations, HQ/S2](https://spacejobs.now/jobs/us-space-force/director-of-security-operations-hq-s2?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $143,913–$197,200/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Dec 14 |
+| **Lockheed Martin** | [Shop Clerk A](https://spacejobs.now/jobs/lockheed-martin/shop-clerk-a?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $20.49–$33.97/hr | Dec 11 |
 | **US Space Force** | [Security and Facility Director, SWAC](https://spacejobs.now/jobs/us-space-force/security-and-facility-director-swac?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $140,239–$197,200/yr | Dec 11 |
 | **ASRC Federal** | [Truck Driver, Light & Transit Control Specialist](https://spacejobs.now/jobs/asrc-federal/truck-driver-light-transit-control-specialist?utm_source=github&utm_medium=intl-list) | Cape Canaveral Space Force Station, FL |  | Dec 11 |
-| **BAE Systems Space & Mission Systems** | [Logistics Representative I](https://spacejobs.now/jobs/bae-systems-space/logistics-representative-i?utm_source=github&utm_medium=intl-list) | Boulder, CO | $40,003–$64,006/yr | Dec 10 |
 | **Lockheed Martin** | [Facility Operations Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facility-operations-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $81,500–$151,300/yr | Dec 10 |
 | **Sierra Lobo** | [Custodian (PTC)](https://spacejobs.now/jobs/sierra-lobo/custodian-ptc?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 10 |
 | **Sierra Lobo** | [Civil Engineer](https://spacejobs.now/jobs/sierra-lobo/civil-engineer?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
@@ -27,7 +32,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **US Space Force** | [Equipment Manager, MD31](https://spacejobs.now/jobs/us-space-force/equipment-manager-md31?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $91,870–$142,022/yr | Dec 7 |
 | **Agile Space Industries** | [Work-in-progress (WIP) Coordinator I](https://spacejobs.now/jobs/agile-space-industries/work-in-progress-wip-coordinator-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $19–$24/hr | Dec 4 |
-| **US Space Force** | [Utility Systems Repairer-Operator](https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=intl-list) | Aurora, CO | $70,979–$82,854/yr | Dec 4 |
 | **AST SpaceMobile** | [Production Control Associate, 3rd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-3rd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **AST SpaceMobile** | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-2nd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **Amazon Leo** | [ASIC Supply Chain Manager, New Product Ramp](https://spacejobs.now/jobs/amazon-leo/asic-supply-chain-manager-new-product-ramp?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 2 |
@@ -47,14 +51,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Transportation Inbound / Outbound Scheduling Supervisor](https://spacejobs.now/jobs/ast-spacemobile/transportation-inbound-outbound-scheduling-supervisor?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 16 |
 | **Lockheed Martin** | [Facilities Projects Rep Stf - E4](https://spacejobs.now/jobs/lockheed-martin/facilities-projects-rep-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Purchase Card Coordinator](https://spacejobs.now/jobs/jpl/purchase-card-coordinator?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Nov 11 |
-| **AST SpaceMobile** | [Strategic Operations Manager (Expansion Strategy)](https://spacejobs.now/jobs/ast-spacemobile/strategic-operations-manager-expansion-strategy?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
 | **Intuitive Machines** | [Logistics & Operations Project Engineer MACS](https://spacejobs.now/jobs/intuitive-machines/logistics-operations-project-engineer-macs?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 10 |
 | **Sierra Lobo** | [Buyer II](https://spacejobs.now/jobs/sierra-lobo/buyer-ii?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Laborer (PTC/ISP)](https://spacejobs.now/jobs/sierra-lobo/laborer-ptc-isp?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
 | **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 9 |
 | **Peraton** | [Senior Logistics Support](https://spacejobs.now/jobs/peraton/senior-logistics-support?utm_source=github&utm_medium=intl-list) | Schriever AFB, CO | $66,000–$106,000/yr | Nov 8 |
 | **Lockheed Martin** | [Stock Assistant](https://spacejobs.now/jobs/lockheed-martin/stock-assistant?utm_source=github&utm_medium=intl-list) | Littleton, CO | $40,000–$74,400/yr | Nov 6 |
-| **ASRC Federal** | [Security Guard](https://spacejobs.now/jobs/asrc-federal/security-guard?utm_source=github&utm_medium=intl-list) | Fairbanks, AK |  | Nov 4 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 3 |
 | **AST SpaceMobile** | [Material Handler, 1st shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-1st-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 3 |
 | **AST SpaceMobile** | [Production Control Associate, 3rd Shift, Site 2 (BSAT, CSAT, PLM, Bldgs 8/9/10/12)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-3rd-shift-site-2-bsat-csat-plm-bldgs-8-9-10-12?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Nov 2 |

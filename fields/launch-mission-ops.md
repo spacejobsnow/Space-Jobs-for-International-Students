@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "32 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lunar Outpost), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "35 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**32 open at 15 companies, most at AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lunar Outpost. Updated 19 Dec 2026.**
+**35 open at 17 companies, most at AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **National Radio Astronomy Observatory** | [VLBA Specialist II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/vlba-specialist-ii-iii?utm_source=github&utm_medium=intl-list) | North Liberty, IA | $36.00–$47.00/hr | Dec 18 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 17 |
+| **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
+| **Lockheed Martin** | [Satellite Mission Engr Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-early-career?utm_source=github&utm_medium=intl-list) | White Sands, NM | $58,200–$108,200/yr | Dec 10 |
 | **NASA** | [Chief, Aircraft Operations Division](https://spacejobs.now/jobs/nasa/chief-aircraft-operations-division?utm_source=github&utm_medium=intl-list) | Houston, TX | $197,201–$210,811/yr | Dec 8 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
@@ -23,8 +27,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **Astrolab** | [Mission Operations Engineer](https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $145,000–$160,000/yr | Oct 30 |
 | **Virgin Galactic** | [Pilot](https://spacejobs.now/jobs/virgin-galactic/pilot?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $260,000–$278,750/yr | Oct 30 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
-| **Kymeta** | [Senior Solutions Engineer](https://spacejobs.now/jobs/kymeta/senior-solutions-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, Washington and 1 more | $130,000–$180,000/yr | Oct 23 |
+| **Kymeta** | [Solutions Engineer II](https://spacejobs.now/jobs/kymeta/solutions-engineer-ii?utm_source=github&utm_medium=intl-list) | Woodinville, Washington and 1 more | $130,000–$180,000/yr | Oct 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Maintenance and Operations Engineer II](https://spacejobs.now/jobs/jpl/maintenance-and-operations-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,424–$121,784/yr | Oct 5 |
 | **Northrop Grumman** | [Mission Operations Development Engineer - Level 2/3 - Gilbert](https://spacejobs.now/jobs/northrop-grumman/mission-operations-development-engineer-level-2-3-gilbert?utm_source=github&utm_medium=intl-list) | Gilbert, AZ | $79,300–$118,900/yr | Oct 1 |
 | **Virginia Space** | [Technical Operations Engineer Intern](https://spacejobs.now/jobs/virginia-space/technical-operations-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |

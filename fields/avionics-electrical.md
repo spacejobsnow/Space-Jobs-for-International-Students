@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "87 open avionics and electrical roles at US space companies (E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "85 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**87 open at 26 companies, most at E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 19 Dec 2026.**
+**85 open at 26 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Dec 17 |
+| **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
+| **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Engineer III (Power Systems Engineering)](https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
 | **Aerodyne Industries** | [Remote PCB Designer - NASA Avionics Systems (R0173086) (A)](https://spacejobs.now/jobs/aerodyne-industries/remote-pcb-designer-nasa-avionics-systems-r0173086-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 10 |
 | **Comtech** | [Staff Hardware Engineer - SATCOM Modems](https://spacejobs.now/jobs/comtech/staff-hardware-engineer-satcom-modems?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 10 |
@@ -25,20 +28,17 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 7 |
 | **Anduril** | [Senior Signal Integrity Engineer, Space](https://spacejobs.now/jobs/anduril/senior-signal-integrity-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $167,000–$222,000/yr | Dec 3 |
 | **AST SpaceMobile** | [Lead Harness Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-harness-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 3 |
-| **Lockheed Martin** | [Hardware Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=intl-list) | MD | $65,500–$121,700/yr | Dec 2 |
-| **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Microdevices Engineer III](https://spacejobs.now/jobs/jpl/microdevices-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $137,592–$180,856/yr | Dec 1 |
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 20 |
 | **Lockheed Martin** | [Circuit Design Engineer V, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v-avionics?utm_source=github&utm_medium=intl-list) | Littleton, CO | $166,900–$309,900/yr | Nov 18 |
 | **Lockheed Martin** | [Circuit Design Engineering Senior Manager](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-senior-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $205,300–$381,300/yr | Nov 16 |
 | **Intuitive Machines** | [Avionics Engineer – EE Design Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-ee-design-engineer-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Lockheed Martin** | [Hardware Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $79,300–$163,700/yr | Nov 16 |
-| **Aerodyne Industries** | [Avionics Radiation Hardness Assurance Engineer (R0173089) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-radiation-hardness-assurance-engineer-r0173089-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 9 |
+| **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-ii-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer II](https://spacejobs.now/jobs/jpl/power-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Nov 5 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Electrical & Computer Engineering Academic Part Time Intern](https://spacejobs.now/jobs/jpl/electrical-computer-engineering-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Nov 4 |
 | **Lockheed Martin** | [Circuit Design Engineer III - CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $91,200–$204,900/yr | Oct 30 |
 | **Astrolab** | [Avionics Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
 | **Astrolab** | [Avionics Systems Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-systems-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
@@ -64,7 +64,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Electronics Engineer III, Digital Circuit Design](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-digital-circuit-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,300–$204,900/yr | Sep 30 |
 | **AST SpaceMobile** | [Controls Engineer](https://spacejobs.now/jobs/ast-spacemobile/controls-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 28 |
 | **Viasat** | [Senior Design Verification Engineer (Space)](https://spacejobs.now/jobs/viasat/senior-design-verification-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 23 |
-| **Intuitive Machines** | [Avionics Engineer - Systems Integrator](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-systems-integrator?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 22 |
 | **Lockheed Martin** | [Electro-Optical Engineer Staff IV](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-staff-iv?utm_source=github&utm_medium=intl-list) | Louisville, CO | $135,700–$251,900/yr | Sep 21 |
 | **Inflection Space Systems** | [Electrical Engineer](https://spacejobs.now/jobs/inflection-space-systems/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 20 |
 | **Viasat** | [Hardware/FPGA Engineer](https://spacejobs.now/jobs/viasat/hardware-fpga-engineer?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $132,500–$209,500/yr | Sep 17 |
@@ -86,7 +85,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [SoC Power Architecture Engineer - Processor Subsystem](https://spacejobs.now/jobs/e-space/soc-power-architecture-engineer-processor-subsystem?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 8 |
 | **E-Space** | [Senior Static Timing Analysis (STA) Methodology Engineer](https://spacejobs.now/jobs/e-space/senior-static-timing-analysis-sta-methodology-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
 | **E-Space** | [Senior EM/IR Engineer](https://spacejobs.now/jobs/e-space/senior-em-ir-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
-| **E-Space** | [FPGA / VLSI Engineer](https://spacejobs.now/jobs/e-space/fpga-vlsi-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | May 6 |
+| **E-Space** | [FPGA / VLSI Engineer](https://spacejobs.now/jobs/e-space/fpga-vlsi-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $170,000–$220,000/yr | May 6 |
 | **E-Space** | [Silicon Platform Engineer](https://spacejobs.now/jobs/e-space/silicon-platform-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 1 |
 | **Anduril** | [Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $132,000–$175,000/yr | Apr 15 |
 | **Anduril** | [Staff Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/staff-electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $183,000–$243,000/yr | Apr 15 |
@@ -96,7 +95,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Staff Satellite Electrical Engineer – Mixed Signal Circuits](https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$200,000/yr | Oct 9 |
 | **Anduril** | [Senior Electrical Engineer, Space](https://spacejobs.now/jobs/anduril/senior-electrical-engineer-space?utm_source=github&utm_medium=intl-list) | Costa Mesa, California | $147,000–$196,000/yr | Sep 12 |
 | **E-Space** | [Staff Battery Electrical Engineer](https://spacejobs.now/jobs/e-space/staff-battery-electrical-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | Sep 5 |
-| **E-Space** | [Staff Satellite FPGA Engineer (Digital Logic)](https://spacejobs.now/jobs/e-space/staff-satellite-fpga-engineer-digital-logic?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$250,000/yr | Aug 29 |
 | **E-Space** | [Avionics Engineering Lead](https://spacejobs.now/jobs/e-space/avionics-engineering-lead?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Jul 24 |
 | **E-Space** | [System Electrical Engineer](https://spacejobs.now/jobs/e-space/system-electrical-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $110,000–$200,000/yr | Mar 4 |
 | **Reflect Orbital** | [Avionics Engineer](https://spacejobs.now/jobs/reflect-orbital/avionics-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA |  | Feb 7 |

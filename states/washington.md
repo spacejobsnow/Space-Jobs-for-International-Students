@@ -5,7 +5,7 @@ description: "84 open space roles in Washington (Amazon Leo, Agile Space Industr
 
 # Space jobs in Washington open to international students
 
-**84 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 19 Dec 2026.**
+**84 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Amazon Leo** | [Executive Assistant, Amazon Leo, Amazon Leo Direct to Device](https://spacejobs.now/jobs/amazon-leo/executive-assistant-amazon-leo-amazon-leo-direct-to-device?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $80,200–$97,400/yr | Dec 17 |
+| **Amazon Leo** | [Executive Assistant, Amazon Leo, Amazon Leo Direct to Device](https://spacejobs.now/jobs/amazon-leo/executive-assistant-amazon-leo-amazon-leo-direct-to-device?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $80,200–$129,800/yr | Dec 17 |
 | **Amazon Leo** | [Aerospace Manufacturing Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Dec 16 |
 | **Amazon Leo** | [Senior Manager, Ground Software Development, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ground-software-development-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Network Operations and OSS, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-network-operations-and-oss-amazon-leo-direct-to?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -26,6 +26,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Software Development Manager, RAN Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Agile Space Industries** | [Program Manager - Biprops](https://spacejobs.now/jobs/agile-space-industries/program-manager-biprops?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $160,000–$220,000/yr | Dec 14 |
 | **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
+| **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **Kymeta** | [Senior Marketing Manager](https://spacejobs.now/jobs/kymeta/senior-marketing-manager?utm_source=github&utm_medium=intl-list) | Woodinville, WA |  | Dec 14 |
 | **Amazon Leo** | [ERP Test Automation Engineer, Amazon Leo SAP Enterprise Technology and Infrastructure](https://spacejobs.now/jobs/amazon-leo/erp-test-automation-engineer-amazon-leo-sap-enterprise-technology-and-infrastructure?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $115,800–$160,000/yr | Dec 14 |
 | **Amazon Leo** | [Senior Software Development Engineer, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $168,100–$227,400/yr | Dec 14 |
@@ -47,15 +48,14 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Enterprise Technology Leader](https://spacejobs.now/jobs/agile-space-industries/enterprise-technology-leader?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$215,000/yr | Dec 4 |
 | **Amazon Leo** | [System Development Engineer II, Sustaining Engineering](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-ii-sustaining-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $129,200–$174,800/yr | Dec 4 |
 | **Amazon Leo** | [Embedded Software Engineer, Amazon Leo Government, ALG Software](https://spacejobs.now/jobs/amazon-leo/embedded-software-engineer-amazon-leo-government-alg-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 4 |
-| **Amazon Leo** | [Sr Mgr, Technology Business Development, Amazon Leo DTD](https://spacejobs.now/jobs/amazon-leo/sr-mgr-technology-business-development-amazon-leo-dtd?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $193,700–$262,000/yr | Dec 3 |
 | **Amazon Leo** | [Technical Writer](https://spacejobs.now/jobs/amazon-leo/technical-writer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $86,300–$151,000/yr | Dec 3 |
-| **Amazon Leo** | [Technical Program Manager, Amazon Leo Ground Infrastructure Services](https://spacejobs.now/jobs/amazon-leo/technical-program-manager-amazon-leo-ground-infrastructure-services?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $139,900–$189,200/yr | Dec 1 |
+| **Amazon Leo** | [Sr Mgr, Technology Business Development, Amazon Leo DTD](https://spacejobs.now/jobs/amazon-leo/sr-mgr-technology-business-development-amazon-leo-dtd?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $193,700–$262,000/yr | Dec 3 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-for-government?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 1 |
+| **Amazon Leo** | [Technical Program Manager, Amazon Leo Ground Infrastructure Services](https://spacejobs.now/jobs/amazon-leo/technical-program-manager-amazon-leo-ground-infrastructure-services?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $139,900–$189,200/yr | Dec 1 |
 | **Lockheed Martin** | [Service Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=intl-list) | Silverdale, WA and 1 more | $27.03–$47.68/hr | Nov 30 |
 | **Amazon Leo** | [Senior Industrial Engineer](https://spacejobs.now/jobs/amazon-leo/senior-industrial-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Nov 27 |
 | **Quindar** | [Staff Software Engineer, Rapid Development](https://spacejobs.now/jobs/quindar/staff-software-engineer-rapid-development?utm_source=github&utm_medium=intl-list) | Seattle, WA |  | Nov 25 |
 | **Amazon Leo** | [PCBA Commodity Manager](https://spacejobs.now/jobs/amazon-leo/pcba-commodity-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $82,700–$139,100/yr | Nov 25 |
-| **Amazon Leo** | [Software Dev Engineer](https://spacejobs.now/jobs/amazon-leo/software-dev-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Nov 23 |
 | **Amazon Leo** | [Production Manager, Leo Solar Value Stream](https://spacejobs.now/jobs/amazon-leo/production-manager-leo-solar-value-stream?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $137,300–$185,700/yr | Nov 21 |
 | **Amazon Leo** | [Senior Maintenance Technician](https://spacejobs.now/jobs/amazon-leo/senior-maintenance-technician?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $37.64–$65.91/hr | Nov 21 |
 | **Amazon Leo** | [Sr Interactive Art Director](https://spacejobs.now/jobs/amazon-leo/sr-interactive-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 20 |
@@ -75,7 +75,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Video Editor & Media Manager, Amazon Leo Marketing](https://spacejobs.now/jobs/amazon-leo/video-editor-media-manager-amazon-leo-marketing?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **Amazon Leo** | [Systems Engineer, Leo Core Infrastructure Development](https://spacejobs.now/jobs/amazon-leo/systems-engineer-leo-core-infrastructure-development?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $104,500–$160,000/yr | Oct 29 |
 | **Quindar** | [Sr. Software Engineer, Command & Control](https://spacejobs.now/jobs/quindar/sr-software-engineer-command-control?utm_source=github&utm_medium=intl-list) | Denver, CO and 4 more |  | Oct 27 |
-| **Kymeta** | [Senior Solutions Engineer](https://spacejobs.now/jobs/kymeta/senior-solutions-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, Washington and 1 more | $130,000–$180,000/yr | Oct 23 |
+| **Kymeta** | [Solutions Engineer II](https://spacejobs.now/jobs/kymeta/solutions-engineer-ii?utm_source=github&utm_medium=intl-list) | Woodinville, Washington and 1 more | $130,000–$180,000/yr | Oct 23 |
 | **Amazon Leo** | [Senior Technical Program Mgr, Leo Customer Terminals](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-mgr-leo-customer-terminals?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $148,700–$201,200/yr | Oct 21 |
 | **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | Oct 16 |
 | **Amazon Leo** | [Marketing Operations Manager](https://spacejobs.now/jobs/amazon-leo/marketing-operations-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $109,100–$160,000/yr | Oct 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "82 open space roles in Virginia (Iridium, Virginia Space, Amazon Leo, National Radio Astronomy Observatory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "78 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**82 open at 18 companies, most at Iridium, Virginia Space, Amazon Leo, National Radio Astronomy Observatory, Lockheed Martin. Updated 19 Dec 2026.**
+**78 open at 18 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,13 +13,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **NASA** | [Business Development Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/business-development-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Greenbelt, MD and 2 more | $90,838–$159,575/yr | Dec 17 |
+| **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
+| **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
 | **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
 | **US Space Force** | [Director of Security Operations, HQ/S2](https://spacejobs.now/jobs/us-space-force/director-of-security-operations-hq-s2?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $143,913–$197,200/yr | Dec 14 |
 | **NASA** | [Director, Space Transportation/Infrastructure Advance Technology Office](https://spacejobs.now/jobs/nasa/director-space-transportation-infrastructure-advance-technology-office?utm_source=github&utm_medium=intl-list) | Wallops Island, VA and 2 more | $210,812–$217,332/yr | Dec 14 |
+| **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [COR - Fiscal - Senior Accountant](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cor-fiscal-senior-accountant?utm_source=github&utm_medium=intl-list) | Dunn Loring, VA and 1 more | $90,000–$110,000/yr | Dec 11 |
@@ -31,15 +33,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **ASRC Federal** | [Schedule - NASA Langley](https://spacejobs.now/jobs/asrc-federal/schedule-nasa-langley?utm_source=github&utm_medium=intl-list) | Hampton, VA |  | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=intl-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
-| **NASA** | [Aerospace Engineer, AST Aerospace Vehicle Design and Mission Analysis (Direct Hire)](https://spacejobs.now/jobs/nasa/aerospace-engineer-ast-aerospace-vehicle-design-and-mission-analysis-direct-hire?utm_source=github&utm_medium=intl-list) | Hampton, VA | $90,838–$140,426/yr | Dec 9 |
 | **Planet** | [Employment Counsel](https://spacejobs.now/jobs/planet/employment-counsel?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $205,800–$257,200/yr | Dec 8 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $17–$22/hr | Dec 4 |
 | **Iridium** | [IT Services Specialist II](https://spacejobs.now/jobs/iridium/it-services-specialist-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $70,000–$95,000/yr | Dec 2 |
 | **Amazon Leo** | [Senior Program Manager, Emergency Services, Leo Global Customer Operations, Leo Global Customer Operations](https://spacejobs.now/jobs/amazon-leo/senior-program-manager-emergency-services-leo-global-customer-operations-leo-global?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $115,600–$160,000/yr | Dec 2 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
-| **Amazon Leo** | [Account Exec, US FedCiv, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/account-exec-us-fedciv-amazon-leo-for-government?utm_source=github&utm_medium=intl-list) | Arlington, Virginia and 1 more | $92,400–$160,000/yr | Nov 30 |
-| **Amazon Leo** | [Sr Account Exec, US FedCiv, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/sr-account-exec-us-fedciv-amazon-leo-for-government?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $147,900–$200,100/yr | Nov 30 |
 | **Iridium** | [Software Engineer II](https://spacejobs.now/jobs/iridium/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ and 1 more | $83,000–$105,000/yr | Nov 25 |
 | **Amazon Leo** | [Programmatic Risk Manager III](https://spacejobs.now/jobs/amazon-leo/programmatic-risk-manager-iii?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $121,200–$163,900/yr | Nov 25 |
 | **Lockheed Martin** | [Software Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $110,300–$204,900/yr | Nov 24 |
@@ -47,7 +46,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Sr. Regulatory Technical program Manager, Direct-to-Device (D2D), Amazon Leo, Regulatory, Authorization Readiness & Compliance (ARC)](https://spacejobs.now/jobs/amazon-leo/sr-regulatory-technical-program-manager-direct-to-device-d2d-amazon-leo-regulatory?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $148,700–$201,200/yr | Nov 23 |
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 20 |
 | **National Radio Astronomy Observatory** | [Administrative Assistant II](https://spacejobs.now/jobs/national-radio-astronomy-observatory/administrative-assistant-ii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 20 |
-| **Amazon Leo** | [Device Software Engineer, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/device-software-engineer-amazon-leo-government?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $143,700–$194,400/yr | Nov 19 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Staff](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-staff?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $135,700–$251,900/yr | Nov 18 |
 | **HawkEye 360** | [Senior Electronic Warfare (EW) Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-electronic-warfare-ew-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 18 |
 | **BAE Systems Space & Mission Systems** | [Entry Level SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 17 |
@@ -72,7 +70,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [Sales Manager, LATAM](https://spacejobs.now/jobs/iridium/sales-manager-latam?utm_source=github&utm_medium=intl-list) | McLean, VA |  | Oct 30 |
 | **Iridium** | [Sales Operations and Pricing Manager](https://spacejobs.now/jobs/iridium/sales-operations-and-pricing-manager?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,000–$140,000/yr | Oct 30 |
 | **Iridium** | [Senior Sales Engineer](https://spacejobs.now/jobs/iridium/senior-sales-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Oct 30 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer III, IV](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-iii-iv?utm_source=github&utm_medium=intl-list) | CA and 8 more |  | Oct 27 |
 | **Elveo Mobile** | [Propulsion Design Engineer](https://spacejobs.now/jobs/elveo-mobile/propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 23 |
 | **Elveo Mobile** | [Wireless Engineer - Cellular](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-cellular?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
 | **Elveo Mobile** | [Wireless Engineer - Satellite](https://spacejobs.now/jobs/elveo-mobile/wireless-engineer-satellite?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 14 |
@@ -93,5 +90,4 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Financial Analyst Intern](https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Amazon Leo** | [Network Dev Engineer, Amazon Leo Enterprise Network Infrastructure](https://spacejobs.now/jobs/amazon-leo/network-dev-engineer-amazon-leo-enterprise-network-infrastructure?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $136,000–$184,000/yr | Sep 29 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer II,III](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 10 more |  | Sep 23 |
 | **Amazon Leo** | [Sr Atlassian Admin Engineer, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/sr-atlassian-admin-engineer-amazon-leo-productivity-engineering-application-services?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $135,500–$183,300/yr | Aug 5 |

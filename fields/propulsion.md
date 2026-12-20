@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "21 open propulsion roles at US space companies (Intuitive Machines, X-Bow Systems, Agile Space Industries, Lockheed Martin, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "20 open propulsion roles at US space companies (Blue Canyon Technologies, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**21 open at 7 companies, most at Intuitive Machines, X-Bow Systems, Agile Space Industries, Lockheed Martin, Virgin Galactic. Updated 19 Dec 2026.**
+**20 open at 8 companies, most at Blue Canyon Technologies, Agile Space Industries, Lockheed Martin, X-Bow Systems, Virgin Galactic. Updated 20 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Voyager Technologies** | [Propulsion Engineering Manager (Hall Thrusters)](https://spacejobs.now/jobs/voyager/propulsion-engineering-manager-hall-thrusters?utm_source=github&utm_medium=intl-list) | Littleton, CO | $180,000–$195,000/yr | Dec 18 |
 | **Agile Space Industries** | [Senior Propulsion Design Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-propulsion-design-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $116,000–$145,000/yr | Nov 19 |
 | **Blue Canyon Technologies** | [Principal Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/principal-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $130,000–$230,000/yr | Nov 16 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
@@ -30,7 +31,5 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Blue Canyon Technologies** | [Propulsion Subsystem Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/propulsion-subsystem-engineer-ii?utm_source=github&utm_medium=intl-list) | Lafayette, Colorado |  | Sep 21 |
 | **Lockheed Martin** | [Mechanical Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Englewood, CO | $79,300–$147,300/yr | Aug 21 |
 | **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Aug 20 |
-| **Intuitive Machines** | [Propulsion Engineer - Liquid Rocket Engines](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-liquid-rocket-engines?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 17 |
-| **Intuitive Machines** | [Propulsion Engineer – Lunar Lander Programs (Nova-C & Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-lunar-lander-programs-nova-c-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Systems Lead – IM-5 (Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-systems-lead-im-5-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Engineer – Tank Test & Development](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-tank-test-development?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Apr 8 |
