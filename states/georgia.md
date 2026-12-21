@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Georgia open to international students"
-description: "6 open space roles in Georgia (Viasat, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "6 open space roles in Georgia (Lockheed Martin, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Georgia open to international students
 
-**6 open at 2 companies, most at Viasat, Lockheed Martin. Updated 21 Dec 2026.**
+**6 open at 2 companies, most at Lockheed Martin, Viasat. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/georgia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

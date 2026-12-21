@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "32 open space roles in Alabama (Lockheed Martin, US Space Force, Stellar Solutions, Beyond Gravity, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "32 open space roles in Alabama (Lockheed Martin, US Space Force, Stellar Solutions, Aerodyne Industries, ALL.SPACE), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**32 open at 9 companies, most at Lockheed Martin, US Space Force, Stellar Solutions, Beyond Gravity, Aerodyne Industries. Updated 21 Dec 2026.**
+**32 open at 9 companies, most at Lockheed Martin, US Space Force, Stellar Solutions, Aerodyne Industries, ALL.SPACE. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
