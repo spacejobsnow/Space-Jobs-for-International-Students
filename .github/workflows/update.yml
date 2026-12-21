@@ -3,6 +3,8 @@ name: Update the list
 on:
   schedule:
     - cron: "20 9 * * *"
+    # Second chance the same day: on 21 Dec 2026 GitHub never fired the morning run of any of the four lists.
+    - cron: "20 19 * * *"
   workflow_dispatch:
   push:
     branches: [main]
