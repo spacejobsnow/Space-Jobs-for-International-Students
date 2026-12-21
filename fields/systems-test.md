@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "115 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, Intuitive Machines, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "115 open systems, integration and test roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**115 open at 29 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Intuitive Machines, Astrolab. Updated 21 Dec 2026.**
+**115 open at 29 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Intuitive Machines, Astrolab. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
