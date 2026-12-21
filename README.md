@@ -4,7 +4,7 @@ Most US space jobs are closed to anyone who is not a US citizen or permanent res
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens?utm_source=github&utm_medium=intl-list), a free job board for the space industry. Always read the full posting before applying: a company can still ask for work authorization, and each role's page says what its posting states.
 
-**1,232 open in the United States at 63 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo. Updated 20 Dec 2026.**
+**1,229 open in the United States at 63 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), E-Space, Amazon Leo. Updated 21 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 
@@ -23,19 +23,19 @@ A role is added when the company posts it and taken off when the company takes i
 - [Avionics and electrical](fields/avionics-electrical.md) (85)
 - [RF, communications and payloads](fields/rf-communications.md) (41)
 - [Propulsion](fields/propulsion.md) (20)
-- [Systems, integration and test](fields/systems-test.md) (116)
+- [Systems, integration and test](fields/systems-test.md) (115)
 - [Launch and mission operations](fields/launch-mission-ops.md) (35)
 - [Manufacturing](fields/manufacturing.md) (211)
 - [Quality and mission assurance](fields/quality-safety.md) (70)
 - [Science, imaging and Earth data](fields/science-imaging.md) (46)
-- [Business and programs](fields/business-programs.md) (245)
+- [Business and programs](fields/business-programs.md) (243)
 - [Supply chain and facilities](fields/supply-chain-facilities.md) (82)
 
 ## By state
 
-[California](states/california.md) (386), [Texas](states/texas.md) (272), [Colorado](states/colorado.md) (194), [Washington](states/washington.md) (84), [Virginia](states/virginia.md) (78), [Florida](states/florida.md) (56), [Maryland](states/maryland.md) (43), [New Mexico](states/new-mexico.md) (40), [Arizona](states/arizona.md) (39), [Alabama](states/alabama.md) (32), [Ohio](states/ohio.md) (28), [Pennsylvania](states/pennsylvania.md) (21), [Massachusetts](states/massachusetts.md) (17), [Mississippi](states/mississippi.md) (12), [Washington, DC](states/district-of-columbia.md) (7), [Georgia](states/georgia.md) (6)
+[California](states/california.md) (384), [Texas](states/texas.md) (271), [Colorado](states/colorado.md) (194), [Washington](states/washington.md) (83), [Virginia](states/virginia.md) (78), [Florida](states/florida.md) (56), [Maryland](states/maryland.md) (43), [New Mexico](states/new-mexico.md) (40), [Arizona](states/arizona.md) (39), [Alabama](states/alabama.md) (32), [Ohio](states/ohio.md) (28), [Pennsylvania](states/pennsylvania.md) (21), [Massachusetts](states/massachusetts.md) (17), [Mississippi](states/mississippi.md) (12), [Washington, DC](states/district-of-columbia.md) (7), [Georgia](states/georgia.md) (6)
 
-## Internships and co-ops open to non-US citizens (62)
+## Internships and co-ops open to non-US citizens (61)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -76,7 +76,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=intl-list) | Phoenix, AZ |  | Nov 12 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **Intuitive Machines** | [Assembly Integration & Test Intern](https://spacejobs.now/jobs/intuitive-machines/assembly-integration-test-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/business-admin-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Nov 2 |
 | **Reflect Orbital** | [IT Support Specialist Intern](https://spacejobs.now/jobs/reflect-orbital/it-support-specialist-intern?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $27–$31/hr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Oct 13 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
@@ -102,7 +101,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Reflect Orbital** | [Flight Software Engineering Intern](https://spacejobs.now/jobs/reflect-orbital/flight-software-engineering-intern?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $27–$31/hr | Sep 2 |
 | **Johns Hopkins APL** | [2027 Co-op – Spacecraft Power Engineering](https://spacejobs.now/jobs/johns-hopkins-apl/2027-co-op-spacecraft-power-engineering?utm_source=github&utm_medium=intl-list) | Laurel, MD | $22.60/hr | Aug 13 |
 
-## Newest roles open to non-US citizens (latest 150 of 1170)
+## Newest roles open to non-US citizens (latest 150 of 1168)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -167,7 +166,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Sierra Lobo** | [Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field](https://spacejobs.now/jobs/sierra-lobo/procurement-reach-backs-idiq-subcontract-management-prism-project-specialist-lewis-field?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 16 |
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
+| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 6 more | $80,200–$186,200/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontract Manager ll](https://spacejobs.now/jobs/jpl/subcontract-manager-ll?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Dec 16 |
 | **NASA** | [Government Information Specialist (FOIA)](https://spacejobs.now/jobs/nasa/government-information-specialist-foia?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $89,508–$172,980/yr | Dec 16 |
 | **CACI** | [NASA Moon Base Space Vehicle Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-moon-base-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $63,800–$127,500/yr | Dec 16 |

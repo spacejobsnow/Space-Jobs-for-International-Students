@@ -5,7 +5,7 @@ description: "21 open space roles in Pennsylvania (Lockheed Martin), whose posti
 
 # Space jobs in Pennsylvania open to international students
 
-**21 open at 1 companies, most at Lockheed Martin. Updated 20 Dec 2026.**
+**21 open at 1 companies, most at Lockheed Martin. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/pennsylvania?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -16,7 +16,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
+| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 6 more | $80,200–$186,200/yr | Dec 16 |
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 15 |
 | **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |

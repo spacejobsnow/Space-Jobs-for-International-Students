@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in California open to international students"
-description: "386 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "384 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students
 
-**386 open at 30 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Viasat. Updated 20 Dec 2026.**
+**384 open at 30 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Viasat. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -36,7 +36,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Cable Fab Sr](https://spacejobs.now/jobs/lockheed-martin/cable-fab-sr?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $26.90–$46.13/hr | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **US Space Force** | [Management Analyst, 61 FSS](https://spacejobs.now/jobs/us-space-force/management-analyst-61-fss?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $104,349–$161,313/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontract Manager ll](https://spacejobs.now/jobs/jpl/subcontract-manager-ll?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Dec 16 |
 | **NASA** | [Government Information Specialist (FOIA)](https://spacejobs.now/jobs/nasa/government-information-specialist-foia?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $89,508–$172,980/yr | Dec 16 |
 | **US Space Force** | [Heavy Mobile Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=intl-list) | Vandenberg AFB, CA | $70,812–$82,500/yr | Dec 15 |
@@ -188,7 +187,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist III](https://spacejobs.now/jobs/jpl/communications-specialist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $108,888–$133,016/yr | Nov 3 |
 | **Skylo** | [Director, Technical Program Management (Network Integration)](https://spacejobs.now/jobs/skylo/director-technical-program-management-network-integration?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $215,000–$230,000/yr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Satellite-based urban CO2 and air pollutant emissions](https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Nov 2 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/business-admin-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Engineering Applications Software Engineer l](https://spacejobs.now/jobs/jpl/engineering-applications-software-engineer-l?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $93,080–$112,112/yr | Nov 2 |
 | **Amazon Leo** | [ASIC NPI Planning Manager](https://spacejobs.now/jobs/amazon-leo/asic-npi-planning-manager?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Nov 2 |
 | **Virgin Galactic** | [Senior Engineer, Propulsion Test](https://spacejobs.now/jobs/virgin-galactic/senior-engineer-propulsion-test?utm_source=github&utm_medium=intl-list) | Mojave, California | $143,031–$218,132/yr | Oct 30 |

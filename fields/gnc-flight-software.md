@@ -5,7 +5,7 @@ description: "58 open flight software and gnc roles at US space companies (E-Spa
 
 # Flight software and GNC space jobs open to international students (US)
 
-**58 open at 18 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Viasat. Updated 20 Dec 2026.**
+**58 open at 18 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Viasat. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

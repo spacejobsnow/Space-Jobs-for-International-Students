@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Ohio open to international students"
-description: "28 open space roles in Ohio (Sierra Lobo, Universities Space Research Association, NASA, Intuitive Machines), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "28 open space roles in Ohio (Sierra Lobo, Intuitive Machines, Universities Space Research Association, NASA), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Ohio open to international students
 
-**28 open at 4 companies, most at Sierra Lobo, Universities Space Research Association, NASA, Intuitive Machines. Updated 20 Dec 2026.**
+**28 open at 4 companies, most at Sierra Lobo, Intuitive Machines, Universities Space Research Association, NASA. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ohio?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

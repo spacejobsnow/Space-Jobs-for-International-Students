@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing space jobs open to international students (US)"
-description: "211 open manufacturing roles at US space companies (AST SpaceMobile, Lockheed Martin, Sierra Lobo, E-Space, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "211 open manufacturing roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Manufacturing space jobs open to international students (US)
 
-**211 open at 30 companies, most at AST SpaceMobile, Lockheed Martin, Sierra Lobo, E-Space, Astrolab. Updated 20 Dec 2026.**
+**211 open at 30 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, Astrolab. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/manufacturing?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "jobs": [
   {
    "company": "Astrolab",
@@ -879,11 +879,10 @@
   {
    "company": "Lockheed Martin",
    "title": "Financial Management Stf - E4",
-   "location": "Courtland, AL and 7 more",
+   "location": "Courtland, AL and 6 more",
    "states": [
     "AL",
     "CO",
-    "CA",
     "LA",
     "PA"
    ],
@@ -6572,19 +6571,6 @@
    "url": "https://spacejobs.now/jobs/virginia-space/summer-camp-administrator?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Aerodyne Industries",
-   "title": "Project Engineer - Cold Stowage (R0174910) (A)",
-   "location": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-11-10",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/project-engineer-cold-stowage-r0174910-a?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "A/AI Machine Learning Engineering - E2",
    "location": "King of Prussia, PA and 2 more",
@@ -7867,21 +7853,6 @@
    "tags": [],
    "posted": "2026-11-02",
    "url": "https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Business Admin (Academic Part Time Intern)",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$21/hr",
-   "field": "business-programs",
-   "tags": [
-    "internships"
-   ],
-   "posted": "2026-11-02",
-   "url": "https://spacejobs.now/jobs/jpl/business-admin-academic-part-time-intern?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -12890,19 +12861,6 @@
    "tags": [],
    "posted": "2026-09-02",
    "url": "https://spacejobs.now/jobs/reflect-orbital/principal-gnc-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "Senior Technical Program Manager",
-   "location": "Bellevue, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$148,700\u2013$201,200/yr",
-   "field": "business-programs",
-   "tags": [],
-   "posted": "2026-09-02",
-   "url": "https://spacejobs.now/jobs/amazon-leo/senior-technical-program-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Intuitive Machines",

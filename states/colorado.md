@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "194 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "194 open space roles in Colorado (Lockheed Martin, Loft Orbital, Agile Space Industries, Blue Canyon Technologies, US Space Force), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**194 open at 16 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, US Space Force. Updated 20 Dec 2026.**
+**194 open at 16 companies, most at Lockheed Martin, Loft Orbital, Agile Space Industries, Blue Canyon Technologies, US Space Force. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -32,7 +32,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **US Space Force** | [Transportation Assistant (Personal Property/Inspector)](https://spacejobs.now/jobs/us-space-force/transportation-assistant-personal-property-inspector?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $51,792–$67,331/yr | Dec 16 |
 | **US Space Force** | [Special Needs Inclusion Coordinator](https://spacejobs.now/jobs/us-space-force/special-needs-inclusion-coordinator?utm_source=github&utm_medium=intl-list) | Schriever AFB, CO | $34,799–$82,938/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
+| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 6 more | $80,200–$186,200/yr | Dec 16 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
 | **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |

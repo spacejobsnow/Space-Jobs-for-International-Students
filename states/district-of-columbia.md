@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington, DC open to international students"
-description: "7 open space roles in Washington, DC (Quindar, ASRC Federal, NASA, Reflect Orbital, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "7 open space roles in Washington, DC (Reflect Orbital, NASA, ASRC Federal, Astrolab, X-Bow Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington, DC open to international students
 
-**7 open at 7 companies, most at Quindar, ASRC Federal, NASA, Reflect Orbital, Astrolab. Updated 20 Dec 2026.**
+**7 open at 7 companies, most at Reflect Orbital, NASA, ASRC Federal, Astrolab, X-Bow Systems. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/district-of-columbia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "84 open space roles in Washington (Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "83 open space roles in Washington (Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**84 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 20 Dec 2026.**
+**83 open at 5 companies, most at Amazon Leo, Agile Space Industries, Kymeta, Lockheed Martin, Quindar. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -84,7 +84,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Kymeta** | [Senior Sustaining Engineer](https://spacejobs.now/jobs/kymeta/senior-sustaining-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, Washington | $150,000–$180,000/yr | Sep 22 |
 | **Amazon Leo** | [Sr Logistics Program Manager, AMZ Leo Global Logistics](https://spacejobs.now/jobs/amazon-leo/sr-logistics-program-manager-amz-leo-global-logistics?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $147,900–$200,100/yr | Sep 7 |
 | **Kymeta** | [Manager, Engineering Project Leader](https://spacejobs.now/jobs/kymeta/manager-engineering-project-leader?utm_source=github&utm_medium=intl-list) | Redmond, Washington and 1 more | $160,000–$205,000/yr | Sep 3 |
-| **Amazon Leo** | [Senior Technical Program Manager](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $148,700–$201,200/yr | Sep 2 |
 | **Amazon Leo** | [System Development Engineer, Amazon Leo Builder Product Services](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-amazon-leo-builder-product-services?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $129,200–$174,800/yr | Sep 1 |
 | **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Aug 20 |
 | **Amazon Leo** | [SDE- MES, Amazon Leo, Manufacturing Execution Systems](https://spacejobs.now/jobs/amazon-leo/sde-mes-amazon-leo-manufacturing-execution-systems?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $143,700–$194,400/yr | Aug 11 |

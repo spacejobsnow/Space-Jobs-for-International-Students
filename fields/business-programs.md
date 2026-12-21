@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "245 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "243 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**245 open at 45 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, AST SpaceMobile. Updated 20 Dec 2026.**
+**243 open at 45 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, AST SpaceMobile. Updated 21 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -43,7 +43,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field](https://spacejobs.now/jobs/sierra-lobo/procurement-reach-backs-idiq-subcontract-management-prism-project-specialist-lewis-field?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 16 |
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
-| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 7 more | $80,200–$186,200/yr | Dec 16 |
+| **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 6 more | $80,200–$186,200/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontract Manager ll](https://spacejobs.now/jobs/jpl/subcontract-manager-ll?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Dec 16 |
 | **NASA** | [Government Information Specialist (FOIA)](https://spacejobs.now/jobs/nasa/government-information-specialist-foia?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $89,508–$172,980/yr | Dec 16 |
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 15 |
@@ -166,7 +166,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Kymeta** | [Engineering Project Leader](https://spacejobs.now/jobs/kymeta/engineering-project-leader?utm_source=github&utm_medium=intl-list) | Redmond, WA |  | Nov 3 |
 | **Skylo** | [Director, Technical Program Management (Network Integration)](https://spacejobs.now/jobs/skylo/director-technical-program-management-network-integration?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $215,000–$230,000/yr | Nov 2 |
 | **Intuitive Machines** | [Proposal Editing Specialist](https://spacejobs.now/jobs/intuitive-machines/proposal-editing-specialist?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 2 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/business-admin-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Nov 2 |
 | **Amazon Leo** | [ASIC NPI Planning Manager](https://spacejobs.now/jobs/amazon-leo/asic-npi-planning-manager?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Nov 2 |
 | **Amazon Leo** | [Senior Art Director](https://spacejobs.now/jobs/amazon-leo/senior-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **Amazon Leo** | [Video Editor & Media Manager, Amazon Leo Marketing](https://spacejobs.now/jobs/amazon-leo/video-editor-media-manager-amazon-leo-marketing?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
@@ -229,7 +228,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Sr Logistics Program Manager, AMZ Leo Global Logistics](https://spacejobs.now/jobs/amazon-leo/sr-logistics-program-manager-amz-leo-global-logistics?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $147,900–$200,100/yr | Sep 7 |
 | **Hydrosat** | [Technical Program Manager](https://spacejobs.now/jobs/hydrosat/technical-program-manager?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $150,000–$160,000/yr | Sep 4 |
 | **Kymeta** | [Manager, Engineering Project Leader](https://spacejobs.now/jobs/kymeta/manager-engineering-project-leader?utm_source=github&utm_medium=intl-list) | Redmond, Washington and 1 more | $160,000–$205,000/yr | Sep 3 |
-| **Amazon Leo** | [Senior Technical Program Manager](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $148,700–$201,200/yr | Sep 2 |
 | **Loft Orbital** | [Technical Program Manager, Hardware](https://spacejobs.now/jobs/loft-orbital/technical-program-manager-hardware?utm_source=github&utm_medium=intl-list) | Golden, CO | $130,000–$180,000/yr | Aug 24 |
 | **Intuitive Machines** | [Talent Acquisition Manager](https://spacejobs.now/jobs/intuitive-machines/talent-acquisition-manager?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Aug 21 |
 | **Viasat** | [Device Platform Product Manager](https://spacejobs.now/jobs/viasat/device-platform-product-manager?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $212,500–$335,500/yr | Aug 13 |
