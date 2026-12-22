@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "243 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, NASA), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "243 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**243 open at 45 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, NASA. Updated 21 Dec 2026.**
+**243 open at 45 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, US Space Force, Viasat. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
