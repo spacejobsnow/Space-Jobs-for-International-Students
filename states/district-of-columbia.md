@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington, DC open to international students"
-description: "7 open space roles in Washington, DC (Reflect Orbital, Lockheed Martin, Quindar, Astrolab, NASA), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "7 open space roles in Washington, DC (ASRC Federal, Astrolab, X-Bow Systems, Quindar, Vast), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington, DC open to international students
 
-**7 open at 7 companies, most at Reflect Orbital, Lockheed Martin, Quindar, Astrolab, NASA. Updated 22 Dec 2026.**
+**7 open at 7 companies, most at ASRC Federal, Astrolab, X-Bow Systems, Quindar, Vast. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/district-of-columbia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **NASA** | [Export Control Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/export-control-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Washington, DC | $143,913–$197,200/yr | Dec 16 |
+| **Vast** | [Associate Director, Mission Commercialization](https://spacejobs.now/jobs/vast/associate-director-mission-commercialization?utm_source=github&utm_medium=intl-list) | Houston, Texas and 2 more | $143,000–$203,000/yr | Dec 21 |
 | **Lockheed Martin** | [Contract Negotiation Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/contract-negotiation-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Washington, DC | $100,200–$186,200/yr | Dec 11 |
 | **ASRC Federal** | [Senior Project Support Specialist - BPS ABP, NASA HQ](https://spacejobs.now/jobs/asrc-federal/senior-project-support-specialist-bps-abp-nasa-hq?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 2 |
 | **X-Bow Systems** | [Business Development Manager](https://spacejobs.now/jobs/x-bow-systems/business-development-manager?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 2 |

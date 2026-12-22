@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "35 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "37 open launch and mission operations roles at US space companies (AST SpaceMobile, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL), Reflect Orbital, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**35 open at 17 companies, most at AST SpaceMobile, Intuitive Machines, Reflect Orbital, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin. Updated 22 Dec 2026.**
+**37 open at 17 companies, most at AST SpaceMobile, Intuitive Machines, NASA Jet Propulsion Laboratory (JPL), Reflect Orbital, Lockheed Martin. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer I - Uplink Operations for Surface Missions Group](https://spacejobs.now/jobs/jpl/operations-systems-engineer-i-uplink-operations-for-surface-missions-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level I – M2020](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
 | **National Radio Astronomy Observatory** | [VLBA Specialist II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/vlba-specialist-ii-iii?utm_source=github&utm_medium=intl-list) | North Liberty, IA | $36.00–$47.00/hr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 17 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |

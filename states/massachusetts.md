@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Massachusetts open to international students"
-description: "17 open space roles in Massachusetts (Busek, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "19 open space roles in Massachusetts (Busek, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Massachusetts open to international students
 
-**17 open at 2 companies, most at Busek, Viasat. Updated 22 Dec 2026.**
+**19 open at 2 companies, most at Busek, Viasat. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/massachusetts?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,12 +13,14 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Busek** | [Electrical Test Engineer](https://spacejobs.now/jobs/busek/electrical-test-engineer?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Dec 22 |
+| **Busek** | [Electrical Test Technician](https://spacejobs.now/jobs/busek/electrical-test-technician?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Dec 21 |
 | **Busek** | [Contract Manufacturing Technician](https://spacejobs.now/jobs/busek/contract-manufacturing-technician?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Dec 1 |
 | **Busek** | [In Process Inspector (Contract)](https://spacejobs.now/jobs/busek/in-process-inspector-contract?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Dec 1 |
 | **Busek** | [Welder / Assembly Technician (contract to perm)](https://spacejobs.now/jobs/busek/welder-assembly-technician-contract-to-perm?utm_source=github&utm_medium=intl-list) | Natick, MA | $65,000–$80,000/yr | Nov 30 |
 | **Busek** | [Electro-Mechanical Engineer (Engineering / Design Team)](https://spacejobs.now/jobs/busek/electro-mechanical-engineer-engineering-design-team?utm_source=github&utm_medium=intl-list) | Natick, MA | $85,000–$150,000/yr | Nov 30 |
-| **Busek** | [Hardware Quality Engineer (HQE)](https://spacejobs.now/jobs/busek/hardware-quality-engineer-hqe?utm_source=github&utm_medium=intl-list) | Natick, MA | $100,000–$130,000/yr | Nov 30 |
 | **Busek** | [Inventory Specialist (Contract to Perm)](https://spacejobs.now/jobs/busek/inventory-specialist-contract-to-perm?utm_source=github&utm_medium=intl-list) | Natick, MA | $50,000–$70,000/yr | Nov 30 |
+| **Busek** | [Hardware Quality Engineer (HQE)](https://spacejobs.now/jobs/busek/hardware-quality-engineer-hqe?utm_source=github&utm_medium=intl-list) | Natick, MA | $100,000–$130,000/yr | Nov 30 |
 | **Busek** | [Senior Staff Accountant](https://spacejobs.now/jobs/busek/senior-staff-accountant?utm_source=github&utm_medium=intl-list) | Natick, MA | $120,000–$140,000/yr | Nov 30 |
 | **Busek** | [Northeastern University Coop - Engineering](https://spacejobs.now/jobs/busek/northeastern-university-coop-engineering?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Nov 25 |
 | **Busek** | [Cathode Technician](https://spacejobs.now/jobs/busek/cathode-technician?utm_source=github&utm_medium=intl-list) | Natick, MA |  | Nov 24 |

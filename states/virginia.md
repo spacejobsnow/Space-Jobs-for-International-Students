@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "78 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, SES), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "76 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**78 open at 18 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, SES. Updated 22 Dec 2026.**
+**76 open at 17 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,13 +13,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Trinzic** | [Engineering Technician II](https://spacejobs.now/jobs/trinzic/engineering-technician-ii?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 21 |
 | **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **LeoLabs** | [Legal and HR Operations Co-Op (High School Summer Opportunity)](https://spacejobs.now/jobs/leolabs/legal-and-hr-operations-co-op-high-school-summer-opportunity?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
 | **LeoLabs** | [Legal Operations Specialist - Intern](https://spacejobs.now/jobs/leolabs/legal-operations-specialist-intern?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 16 |
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
-| **US Space Force** | [Director of Security Operations, HQ/S2](https://spacejobs.now/jobs/us-space-force/director-of-security-operations-hq-s2?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $143,913–$197,200/yr | Dec 14 |
 | **NASA** | [Director, Space Transportation/Infrastructure Advance Technology Office](https://spacejobs.now/jobs/nasa/director-space-transportation-infrastructure-advance-technology-office?utm_source=github&utm_medium=intl-list) | Wallops Island, VA and 2 more | $210,812–$217,332/yr | Dec 14 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more |  | Dec 11 |
@@ -60,9 +60,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [Test Engineer III](https://spacejobs.now/jobs/iridium/test-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Nov 3 |
 | **SES** | [Senior Engineer, Spacecraft Subsystems, Payload](https://spacejobs.now/jobs/ses/senior-engineer-spacecraft-subsystems-payload?utm_source=github&utm_medium=intl-list) | McLean, VA | $110,000–$167,000/yr | Oct 30 |
-| **SES** | [Data Service Architect, Network Planning](https://spacejobs.now/jobs/ses/data-service-architect-network-planning?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Oct 30 |
 | **SES** | [Head of Business Continuity Management](https://spacejobs.now/jobs/ses/head-of-business-continuity-management?utm_source=github&utm_medium=intl-list) | McLean, VA | $135,000–$198,000/yr | Oct 30 |
-| **SES** | [Media Service Architect, Network Planning](https://spacejobs.now/jobs/ses/media-service-architect-network-planning?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Oct 30 |
 | **SES** | [Senior Controller](https://spacejobs.now/jobs/ses/senior-controller?utm_source=github&utm_medium=intl-list) | Bucharest, Romania and 1 more |  | Oct 30 |
 | **Iridium** | [Account Manager, EMEA](https://spacejobs.now/jobs/iridium/account-manager-emea?utm_source=github&utm_medium=intl-list) | McLean, VA |  | Oct 30 |
 | **Iridium** | [Director, North America Sales](https://spacejobs.now/jobs/iridium/director-north-america-sales?utm_source=github&utm_medium=intl-list) | McLean, VA | $180,000–$235,000/yr | Oct 30 |

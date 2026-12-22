@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "46 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, AST SpaceMobile, TRL11), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "44 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, AST SpaceMobile, TRL11, BAE Systems Space & Mission Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**46 open at 10 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, US Space Force, AST SpaceMobile, TRL11. Updated 22 Dec 2026.**
+**44 open at 10 companies, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, AST SpaceMobile, TRL11, BAE Systems Space & Mission Systems. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 21 |
 | **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 18 |
 | **US Space Force** | [Supervisory Operations Research Analyst Division Chief](https://spacejobs.now/jobs/us-space-force/supervisory-operations-research-analyst-division-chief?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $130,987–$197,200/yr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Artificial Intelligence and Machine Learning for Carbon Cycle Science](https://spacejobs.now/jobs/jpl/jpl-postdoc-artificial-intelligence-and-machine-learning-for-carbon-cycle-science?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
@@ -20,13 +21,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: NASA Soil Moisture Retrieval Algorithms and Applications](https://spacejobs.now/jobs/jpl/jpl-postdoc-nasa-soil-moisture-retrieval-algorithms-and-applications?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Scalable Stereo-Photoclinometry for Planetary Topography](https://spacejobs.now/jobs/jpl/jpl-postdoc-scalable-stereo-photoclinometry-for-planetary-topography?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Researcher in Nonlinear and Collective Phenomena in Rydberg Atomic Systems](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-researcher-in-nonlinear-and-collective-phenomena-in-rydberg-atomic?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
-| **US Space Force** | [Operations Research Analyst](https://spacejobs.now/jobs/us-space-force/operations-research-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $93,216–$144,102/yr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Maturation of Millimeter Wave in-situ Sensing Systems](https://spacejobs.now/jobs/jpl/jpl-postdoc-maturation-of-millimeter-wave-in-situ-sensing-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 14 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | Dec 11 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 8 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Optomechancial Engineer II](https://spacejobs.now/jobs/jpl/optomechancial-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $125,736–$151,944/yr | Dec 7 |
-| **US Space Force** | [Space Mission Area Program Expert](https://spacejobs.now/jobs/us-space-force/space-mission-area-program-expert?utm_source=github&utm_medium=intl-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | Dec 4 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Optical Engineer IV](https://spacejobs.now/jobs/jpl/optical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $185,952–$231,712/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Science Apps & Data Interaction Engineer III](https://spacejobs.now/jobs/jpl/science-apps-data-interaction-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,000–$182,416/yr | Nov 23 |

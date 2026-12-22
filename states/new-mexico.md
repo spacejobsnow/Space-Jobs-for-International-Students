@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in New Mexico open to international students"
-description: "40 open space roles in New Mexico (Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, Lockheed Martin, X-Bow Systems), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "40 open space roles in New Mexico (Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in New Mexico open to international students
 
-**40 open at 5 companies, most at Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, Lockheed Martin, X-Bow Systems. Updated 22 Dec 2026.**
+**40 open at 5 companies, most at Virgin Galactic, National Radio Astronomy Observatory, Sierra Lobo, X-Bow Systems, Lockheed Martin. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/new-mexico?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,16 +39,16 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virgin Galactic** | [Sr. Mechanical Systems Engineer](https://spacejobs.now/jobs/virgin-galactic/sr-mechanical-systems-engineer?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $130,028–$198,302/yr | Oct 30 |
 | **Virgin Galactic** | [Associate Engineer, Propulsion Operations](https://spacejobs.now/jobs/virgin-galactic/associate-engineer-propulsion-operations?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $88,279–$127,942/yr | Oct 30 |
 | **Virgin Galactic** | [Technician II, Tool Control](https://spacejobs.now/jobs/virgin-galactic/technician-ii-tool-control?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $53,040–$72,665/yr | Oct 30 |
-| **Virgin Galactic** | [Sr. Avionics Instrumentation Engineer](https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $143,031–$218,132/yr | Oct 30 |
 | **Virgin Galactic** | [Lead Mechanic, GSE](https://spacejobs.now/jobs/virgin-galactic/lead-mechanic-gse?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $72,134–$105,019/yr | Oct 30 |
 | **Virgin Galactic** | [Specialist Engineer, Stress](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-stress?utm_source=github&utm_medium=intl-list) | Phoenix-Mesa, Arizona and 1 more | $160,544–$244,948/yr | Oct 30 |
 | **Virgin Galactic** | [Sr. Eng, Mass Properties & Flight Sciences](https://spacejobs.now/jobs/virgin-galactic/sr-eng-mass-properties-flight-sciences?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $143,031–$218,132/yr | Oct 30 |
 | **Virgin Galactic** | [Supervisor, GSE Maintenance](https://spacejobs.now/jobs/virgin-galactic/supervisor-gse-maintenance?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $80,855–$123,342/yr | Oct 30 |
+| **Virgin Galactic** | [Sr. Avionics Instrumentation Engineer](https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $143,031–$218,132/yr | Oct 30 |
+| **Virgin Galactic** | [Specialist Facilities, Electrical](https://spacejobs.now/jobs/virgin-galactic/specialist-facilities-electrical?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
+| **Virgin Galactic** | [Specialist Facilities, HVAC](https://spacejobs.now/jobs/virgin-galactic/specialist-facilities-hvac?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
 | **Virgin Galactic** | [Quality Inspector](https://spacejobs.now/jobs/virgin-galactic/quality-inspector?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $53,040–$72,665/yr | Oct 30 |
 | **Virgin Galactic** | [Safety Specialist](https://spacejobs.now/jobs/virgin-galactic/safety-specialist?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $69,550–$100,925/yr | Oct 30 |
 | **Virgin Galactic** | [Sr. Inspector, Quality (A&P)](https://spacejobs.now/jobs/virgin-galactic/sr-inspector-quality-a-p?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
-| **Virgin Galactic** | [Specialist Facilities, Electrical](https://spacejobs.now/jobs/virgin-galactic/specialist-facilities-electrical?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
-| **Virgin Galactic** | [Specialist Facilities, HVAC](https://spacejobs.now/jobs/virgin-galactic/specialist-facilities-hvac?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $61,526–$87,516/yr | Oct 30 |
 | **Virgin Galactic** | [Pilot](https://spacejobs.now/jobs/virgin-galactic/pilot?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $260,000–$278,750/yr | Oct 30 |
 | **Virgin Galactic** | [Propulsion Technician 2](https://spacejobs.now/jobs/virgin-galactic/propulsion-technician-2?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $44,554–$60,996/yr | Oct 30 |
 | **Virgin Galactic** | [SpaceWrench, Avionics Technician](https://spacejobs.now/jobs/virgin-galactic/spacewrench-avionics-technician?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $64,235–$90,235/yr | Oct 30 |

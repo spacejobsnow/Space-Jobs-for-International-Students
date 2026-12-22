@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "85 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "86 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**85 open at 26 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 22 Dec 2026.**
+**86 open at 26 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -35,6 +35,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Intuitive Machines** | [Avionics Engineer – EE Design Engineer Intern](https://spacejobs.now/jobs/intuitive-machines/avionics-engineer-ee-design-engineer-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 16 |
 | **Lockheed Martin** | [Hardware Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $79,300–$163,700/yr | Nov 16 |
 | **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
+| **Aerodyne Industries** | [Avionics Radiation Hardness Assurance Engineer (R0173089) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-radiation-hardness-assurance-engineer-r0173089-a?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-ii-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |

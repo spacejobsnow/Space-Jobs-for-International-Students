@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "129 open software and it roles at US space companies (Amazon Leo, Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "126 open software and it roles at US space companies (Amazon Leo, Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**129 open at 25 companies, most at Amazon Leo, Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital. Updated 22 Dec 2026.**
+**126 open at 22 companies, most at Amazon Leo, Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,8 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Loft Orbital** | [Backend Engineer - Execution & Insights](https://spacejobs.now/jobs/loft-orbital/backend-engineer-execution-insights?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Dec 21 |
+| **Amazon Leo** | [Front End Engineer, Amazon Leo - Deployment & Release Engineering](https://spacejobs.now/jobs/amazon-leo/front-end-engineer-amazon-leo-deployment-release-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 21 |
 | **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
-| **NASA** | [Public Notice - Information Technology Specialist (Direct Hire)](https://spacejobs.now/jobs/nasa/public-notice-information-technology-specialist-direct-hire?utm_source=github&utm_medium=intl-list) | Bay St. Louis, MS | $74,678–$138,370/yr | Dec 17 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **Amazon Leo** | [Senior Manager, Ground Software Development, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ground-software-development-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Network Operations and OSS, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-network-operations-and-oss-amazon-leo-direct-to?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -65,7 +66,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [IT Platform Engineer](https://spacejobs.now/jobs/loft-orbital/it-platform-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $108,000–$162,000/yr | Nov 13 |
 | **Intuitive Machines** | [Data Analytics Intern](https://spacejobs.now/jobs/intuitive-machines/data-analytics-intern?utm_source=github&utm_medium=intl-list) | Phoenix, AZ |  | Nov 12 |
 | **Astrolab** | [Sr. Dev Ops Engineer](https://spacejobs.now/jobs/astrolab/sr-dev-ops-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA and 1 more | $155,000–$195,000/yr | Nov 11 |
-| **Amazon Leo** | [IT Application Engineer I, Amazon Leo, ALM365](https://spacejobs.now/jobs/amazon-leo/it-application-engineer-i-amazon-leo-alm365?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $90,700–$158,700/yr | Nov 10 |
 | **Loft Orbital** | [Backend Software Engineer - Mission Planning Strategy](https://spacejobs.now/jobs/loft-orbital/backend-software-engineer-mission-planning-strategy?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $150,000–$195,000/yr | Nov 9 |
 | **CACI** | [NASA Spacecraft Data Services Web Software Developer](https://spacejobs.now/jobs/caci/nasa-spacecraft-data-services-web-software-developer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Nov 9 |
 | **Amazon Leo** | [ECAD Application Engineer](https://spacejobs.now/jobs/amazon-leo/ecad-application-engineer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $98,200–$174,800/yr | Nov 9 |
@@ -76,14 +76,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [Senior Software Engineer - Test Infrastructure](https://spacejobs.now/jobs/loft-orbital/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more |  | Nov 3 |
 | **Lockheed Martin** | [Software Engineer - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-level-2-top-secret?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 3 |
 | **Lockheed Martin** | [Software Engineer Sr - Level 3 (TopSecret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3-topsecret?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 3 |
-| **X-Bow Systems** | [Solidworks PDM Administrator (7+ yrs Industry Experience)](https://spacejobs.now/jobs/x-bow-systems/solidworks-pdm-administrator-7-yrs-industry-experience?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Nov 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Cybersecurity Engineering and Operations III](https://spacejobs.now/jobs/jpl/cybersecurity-engineering-and-operations-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $134,056–$160,160/yr | Nov 3 |
 | **Lockheed Martin** | [Scrum Master / Software Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/scrum-master-software-engineer-sr?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Engineering Applications Software Engineer l](https://spacejobs.now/jobs/jpl/engineering-applications-software-engineer-l?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $93,080–$112,112/yr | Nov 2 |
 | **Loft Orbital** | [IT Administrator](https://spacejobs.now/jobs/loft-orbital/it-administrator?utm_source=github&utm_medium=intl-list) | Abu Dhabi, United Arab Emirates and 1 more |  | Oct 30 |
 | **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
-| **SES** | [Data Service Architect, Network Planning](https://spacejobs.now/jobs/ses/data-service-architect-network-planning?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Oct 30 |
-| **SES** | [Media Service Architect, Network Planning](https://spacejobs.now/jobs/ses/media-service-architect-network-planning?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Oct 30 |
 | **Iridium** | [Network Systems Administrator III](https://spacejobs.now/jobs/iridium/network-systems-administrator-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Oct 30 |
 | **Iridium** | [IT Security (Cloud) Analyst III](https://spacejobs.now/jobs/iridium/it-security-cloud-analyst-iii?utm_source=github&utm_medium=intl-list) | Chandler, AZ | $90,000–$120,000/yr | Oct 30 |
 | **Iridium** | [Network Security Administrator III (Firewall)](https://spacejobs.now/jobs/iridium/network-security-administrator-iii-firewall?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $90,000–$120,000/yr | Oct 30 |

@@ -30,9 +30,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Journeyman Research Laboratory Mechanic (RLM) Technician - Engine Research Building (ERB)](https://spacejobs.now/jobs/sierra-lobo/journeyman-research-laboratory-mechanic-rlm-technician-engine-research-building-erb?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 11 |
 | **Sierra Lobo** | [Senior Project Technical Lead](https://spacejobs.now/jobs/sierra-lobo/senior-project-technical-lead?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
 | **Sierra Lobo** | [Thermal Analyst](https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
-| **Sierra Lobo** | [Safety & Training Specialist](https://spacejobs.now/jobs/sierra-lobo/safety-training-specialist?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
 | **Sierra Lobo** | [Buyer II](https://spacejobs.now/jobs/sierra-lobo/buyer-ii?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Laborer (PTC/ISP)](https://spacejobs.now/jobs/sierra-lobo/laborer-ptc-isp?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
+| **Sierra Lobo** | [Safety & Training Specialist](https://spacejobs.now/jobs/sierra-lobo/safety-training-specialist?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
 | **Sierra Lobo** | [Business Development Specialist, Facilities and Collaboration](https://spacejobs.now/jobs/sierra-lobo/business-development-specialist-facilities-and-collaboration?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Electronics Technician (NEAT/D-Site)](https://spacejobs.now/jobs/sierra-lobo/electronics-technician-neat-d-site?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
 | **Sierra Lobo** | [Journeyman Electrician - Wind Tunnel Drives](https://spacejobs.now/jobs/sierra-lobo/journeyman-electrician-wind-tunnel-drives?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |

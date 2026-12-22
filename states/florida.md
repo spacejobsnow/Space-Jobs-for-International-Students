@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "56 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, US Space Force, Airbus U.S. Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "55 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, US Space Force, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**56 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, CACI, US Space Force, Airbus U.S. Space & Defense. Updated 22 Dec 2026.**
+**55 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, CACI, US Space Force, ASRC Federal. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,7 +17,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **US Space Force** | [Supervisory Force Development Specialist](https://spacejobs.now/jobs/us-space-force/supervisory-force-development-specialist?utm_source=github&utm_medium=intl-list) | Patrick AFB, FL | $90,173–$139,398/yr | Dec 18 |
 | **Lockheed Martin** | [Project Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/project-engineering-sr-mgr-l6?utm_source=github&utm_medium=intl-list) | Titusville, FL and 1 more | $158,700–$368,400/yr | Dec 17 |
 | **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
-| **Lockheed Martin** | [Project Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/project-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |

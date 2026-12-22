@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC space jobs open to international students (US)"
-description: "58 open flight software and gnc roles at US space companies (E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Reflect Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "60 open flight software and gnc roles at US space companies (E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Flight software and GNC space jobs open to international students (US)
 
-**58 open at 18 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, Reflect Orbital. Updated 22 Dec 2026.**
+**60 open at 18 companies, most at E-Space, Amazon Leo, Intuitive Machines, Loft Orbital, NASA Jet Propulsion Laboratory (JPL). Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer II](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,248–$144,144/yr | Dec 21 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Guidance and Control Engineer III](https://spacejobs.now/jobs/jpl/guidance-and-control-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $145,808–$182,728/yr | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Navigation Engineer II](https://spacejobs.now/jobs/jpl/navigation-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,248–$144,144/yr | Dec 17 |
 | **CACI** | [NASA Space Vehicle Guidance, Navigation, and Control (GNC) Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-vehicle-guidance-navigation-and-control-gnc-modeling-and-simulation-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX | $76,000–$155,700/yr | Dec 17 |
 | **Amazon Leo** | [Senior SDM, Software Architecture & Specifications Amazon Leo, D2D Software, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-sdm-software-architecture-specifications-amazon-leo-d2d-software-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -40,10 +42,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Senior Software Engineer (Lead) - Terminal Software](https://spacejobs.now/jobs/viasat/senior-software-engineer-lead-terminal-software?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $168,000–$265,000/yr | Oct 30 |
 | **Viasat** | [Embedded Software Engineer - Space](https://spacejobs.now/jobs/viasat/embedded-software-engineer-space?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $140,500–$221,500/yr | Oct 27 |
 | **Vast** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/vast/senior-flight-software-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, California | $159,000–$220,000/yr | Oct 20 |
-| **The Exploration Company** | [Senior Software System Engineer](https://spacejobs.now/jobs/the-exploration-company/senior-software-system-engineer?utm_source=github&utm_medium=intl-list) | Munich, Germany and 2 more |  | Oct 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Computer Vision Engineer III](https://spacejobs.now/jobs/jpl/computer-vision-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $152,360–$189,280/yr | Oct 7 |
 | **E-Space** | [Constellation Architecture Design & Simulation Engineer](https://spacejobs.now/jobs/e-space/constellation-architecture-design-simulation-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Sep 29 |
 | **E-Space** | [Senior 5G MAC Software Engineer](https://spacejobs.now/jobs/e-space/senior-5g-mac-software-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$200,000/yr | Sep 26 |
+| **The Exploration Company** | [Senior Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/senior-software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Sep 25 |
 | **E-Space** | [Senior DSP Software Engineer](https://spacejobs.now/jobs/e-space/senior-dsp-software-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$200,000/yr | Sep 24 |
 | **Intuitive Machines** | [Nebula Flight Software Engineer](https://spacejobs.now/jobs/intuitive-machines/nebula-flight-software-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 24 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Glen Burnie, MD and 11 more |  | Sep 23 |

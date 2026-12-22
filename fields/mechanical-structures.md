@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "83 open mechanical, structures and thermal roles at US space companies (Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "84 open mechanical, structures and thermal roles at US space companies (Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**83 open at 28 companies, most at Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile. Updated 22 Dec 2026.**
+**84 open at 28 companies, most at Intuitive Machines, Virgin Galactic, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -45,6 +45,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Sr. Opto-Mechanical Engineer](https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 9 |
 | **Sierra Lobo** | [Thermal Analyst](https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Aerodyne Industries** | [Fracture Control Engineer (R0174099) (A)](https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,600–$70,000/yr | Nov 9 |
+| **Aerodyne Industries** | [Structural Dynamics Engineer (R0174105) (A)](https://spacejobs.now/jobs/aerodyne-industries/structural-dynamics-engineer-r0174105-a?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,600–$70,000/yr | Nov 9 |
 | **National Radio Astronomy Observatory** | [Engineer Group Lead, VLA](https://spacejobs.now/jobs/national-radio-astronomy-observatory/engineer-group-lead-vla?utm_source=github&utm_medium=intl-list) | Socorro, NM and 1 more | $123,000–$153,000/yr | Nov 6 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Designer IV](https://spacejobs.now/jobs/jpl/mechanical-designer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $159,952–$190,632/yr | Nov 6 |
 | **Red Canyon Engineering & Software** | [Thermal Design Engineer](https://spacejobs.now/jobs/red-canyon-software/thermal-design-engineer?utm_source=github&utm_medium=intl-list) | Louisville, CO | $60–$100/hr | Nov 3 |
