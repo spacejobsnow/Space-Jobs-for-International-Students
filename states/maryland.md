@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Maryland open to international students"
-description: "45 open space roles in Maryland (AST SpaceMobile, Intuitive Machines, ASRC Federal, Johns Hopkins APL, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "45 open space roles in Maryland (AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Maryland open to international students
 
-**45 open at 7 companies, most at AST SpaceMobile, Intuitive Machines, ASRC Federal, Johns Hopkins APL, Lockheed Martin. Updated 22 Dec 2026.**
+**45 open at 7 companies, most at AST SpaceMobile, Intuitive Machines, ASRC Federal, Lockheed Martin, Johns Hopkins APL. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

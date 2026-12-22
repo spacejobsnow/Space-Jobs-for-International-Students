@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Arizona open to international students"
-description: "39 open space roles in Arizona (Viasat, Solestial, Iridium, Virgin Galactic, Comtech), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "39 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Arizona open to international students
 
-**39 open at 7 companies, most at Viasat, Solestial, Iridium, Virgin Galactic, Comtech. Updated 22 Dec 2026.**
+**39 open at 7 companies, most at Viasat, Solestial, Iridium, Comtech, Virgin Galactic. Updated 22 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
