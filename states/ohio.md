@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Ohio open to international students"
-description: "26 open space roles in Ohio (Sierra Lobo, NASA), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "25 open space roles in Ohio (Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Ohio open to international students
 
-**26 open at 2 companies, most at Sierra Lobo, NASA. Updated 23 Dec 2026.**
+**25 open at 1 companies, most at Sierra Lobo. Updated 23 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ohio?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,7 +14,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Sierra Lobo** | [Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field](https://spacejobs.now/jobs/sierra-lobo/procurement-reach-backs-idiq-subcontract-management-prism-project-specialist-lewis-field?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 16 |
-| **NASA** | [Director, Space Transportation/Infrastructure Advance Technology Office](https://spacejobs.now/jobs/nasa/director-space-transportation-infrastructure-advance-technology-office?utm_source=github&utm_medium=intl-list) | Wallops Island, VA and 2 more | $210,812–$217,332/yr | Dec 14 |
 | **Sierra Lobo** | [Custodian (PTC)](https://spacejobs.now/jobs/sierra-lobo/custodian-ptc?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 10 |
 | **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **Sierra Lobo** | [Logistics VIII - Mechanic - Logistics Transportation](https://spacejobs.now/jobs/sierra-lobo/logistics-viii-mechanic-logistics-transportation?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 9 |
@@ -29,9 +28,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Training Coordinator/Document Control Specialist](https://spacejobs.now/jobs/sierra-lobo/training-coordinator-document-control-specialist?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 13 |
 | **Sierra Lobo** | [Journeyman Research Laboratory Mechanic (RLM) Technician - Engine Research Building (ERB)](https://spacejobs.now/jobs/sierra-lobo/journeyman-research-laboratory-mechanic-rlm-technician-engine-research-building-erb?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 11 |
 | **Sierra Lobo** | [Senior Project Technical Lead](https://spacejobs.now/jobs/sierra-lobo/senior-project-technical-lead?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
-| **Sierra Lobo** | [Thermal Analyst](https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Buyer II](https://spacejobs.now/jobs/sierra-lobo/buyer-ii?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Laborer (PTC/ISP)](https://spacejobs.now/jobs/sierra-lobo/laborer-ptc-isp?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
+| **Sierra Lobo** | [Thermal Analyst](https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Safety & Training Specialist](https://spacejobs.now/jobs/sierra-lobo/safety-training-specialist?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
 | **Sierra Lobo** | [Business Development Specialist, Facilities and Collaboration](https://spacejobs.now/jobs/sierra-lobo/business-development-specialist-facilities-and-collaboration?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **Sierra Lobo** | [Electronics Technician (NEAT/D-Site)](https://spacejobs.now/jobs/sierra-lobo/electronics-technician-neat-d-site?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Nov 9 |
