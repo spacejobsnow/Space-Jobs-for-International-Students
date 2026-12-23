@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "20 open propulsion roles at US space companies (Intuitive Machines, Blue Canyon Technologies, X-Bow Systems, Virgin Galactic, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "19 open propulsion roles at US space companies (Intuitive Machines, Agile Space Industries, X-Bow Systems, Lockheed Martin, Virgin Galactic), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**20 open at 8 companies, most at Intuitive Machines, Blue Canyon Technologies, X-Bow Systems, Virgin Galactic, Lockheed Martin. Updated 22 Dec 2026.**
+**19 open at 8 companies, most at Intuitive Machines, Agile Space Industries, X-Bow Systems, Lockheed Martin, Virgin Galactic. Updated 23 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,12 +14,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Voyager Technologies** | [Propulsion Engineering Manager (Hall Thrusters)](https://spacejobs.now/jobs/voyager/propulsion-engineering-manager-hall-thrusters?utm_source=github&utm_medium=intl-list) | Littleton, CO | $180,000–$195,000/yr | Dec 18 |
+| **Voyager Technologies** | [Quality Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/quality-engineer-launch-systems?utm_source=github&utm_medium=intl-list) | Mojave, CA and 2 more | $125,000–$170,000/yr | Dec 18 |
 | **Agile Space Industries** | [Senior Propulsion Design Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-propulsion-design-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $116,000–$145,000/yr | Nov 19 |
-| **Blue Canyon Technologies** | [Principal Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/principal-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $130,000–$230,000/yr | Nov 16 |
 | **Intuitive Machines** | [Propulsion Intern - Aerospace Engineering](https://spacejobs.now/jobs/intuitive-machines/propulsion-intern-aerospace-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 12 |
 | **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $156,000–$210,000/yr | Nov 10 |
 | **X-Bow Systems** | [Propellant Chemist I / II](https://spacejobs.now/jobs/x-bow-systems/propellant-chemist-i-ii?utm_source=github&utm_medium=intl-list) | Socorro, NM |  | Nov 6 |
-| **Blue Canyon Technologies** | [Sr. Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list) | Lafayette, Colorado |  | Nov 4 |
 | **X-Bow Systems** | [Solid Rocket Motor (SRM) Ballistics Engineer (4+ yrs Industry Experience)](https://spacejobs.now/jobs/x-bow-systems/solid-rocket-motor-srm-ballistics-engineer-4-yrs-industry-experience?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Nov 3 |
 | **Virgin Galactic** | [Engineer II, Propulsion Operations](https://spacejobs.now/jobs/virgin-galactic/engineer-ii-propulsion-operations?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $118,031–$180,069/yr | Oct 30 |
 | **Virgin Galactic** | [Senior Engineer, Propulsion Test](https://spacejobs.now/jobs/virgin-galactic/senior-engineer-propulsion-test?utm_source=github&utm_medium=intl-list) | Mojave, California | $143,031–$218,132/yr | Oct 30 |
@@ -28,8 +27,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Elveo Mobile** | [Propulsion Design Engineer](https://spacejobs.now/jobs/elveo-mobile/propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Oct 23 |
 | **Lockheed Martin** | [Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/propulsion-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $79,300–$147,300/yr | Sep 24 |
 | **Lockheed Martin** | [Propulsion Engineer Sr Stf](https://spacejobs.now/jobs/lockheed-martin/propulsion-engineer-sr-stf?utm_source=github&utm_medium=intl-list) | Littleton, CO | $145,100–$269,500/yr | Sep 24 |
-| **Blue Canyon Technologies** | [Propulsion Subsystem Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/propulsion-subsystem-engineer-ii?utm_source=github&utm_medium=intl-list) | Lafayette, Colorado |  | Sep 21 |
 | **Lockheed Martin** | [Mechanical Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Englewood, CO | $79,300–$147,300/yr | Aug 21 |
 | **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Aug 20 |
+| **Orbital Operations** | [Turbomachinery Mechanical Design Engineer](https://spacejobs.now/jobs/orbital-operations/turbomachinery-mechanical-design-engineer?utm_source=github&utm_medium=intl-list) | Long Beach, CA |  | Aug 17 |
 | **Intuitive Machines** | [Propulsion Systems Lead – IM-5 (Nova-D)](https://spacejobs.now/jobs/intuitive-machines/propulsion-systems-lead-im-5-nova-d?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Jun 16 |
 | **Intuitive Machines** | [Propulsion Engineer – Tank Test & Development](https://spacejobs.now/jobs/intuitive-machines/propulsion-engineer-tank-test-development?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Apr 8 |
