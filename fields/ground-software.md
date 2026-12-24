@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "94 open software and it roles at US space companies (Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "91 open software and it roles at US space companies (Viasat, Lockheed Martin, AST SpaceMobile, Amazon Leo, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**94 open at 17 companies, most at Viasat, Lockheed Martin, AST SpaceMobile, Loft Orbital, Amazon Leo. Updated 23 Dec 2026.**
+**91 open at 17 companies, most at Viasat, Lockheed Martin, AST SpaceMobile, Amazon Leo, Loft Orbital. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **PlanetiQ** | [Software Engineer, Weather Forecast Verification](https://spacejobs.now/jobs/planetiq/software-engineer-weather-forecast-verification?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
 | **Agile Space Industries** | [AI Integrations and Automations Engineer](https://spacejobs.now/jobs/agile-space-industries/ai-integrations-and-automations-engineer?utm_source=github&utm_medium=intl-list) | Durango, CO | $124,000–$170,000/yr | Dec 21 |
 | **Loft Orbital** | [Backend Engineer - Execution & Insights](https://spacejobs.now/jobs/loft-orbital/backend-engineer-execution-insights?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Dec 21 |
 | **Amazon Leo** | [Front End Engineer, Amazon Leo - Deployment & Release Engineering](https://spacejobs.now/jobs/amazon-leo/front-end-engineer-amazon-leo-deployment-release-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 21 |
@@ -23,7 +24,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Software Development Manager, Regulatory, Compliance, and Security, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-regulatory-compliance-and-security-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Signalling, Interconnect, and MNO Integration, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-signalling-interconnect-and-mno-integration-amazon?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
-| **Lockheed Martin** | [Software Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-e1?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $75,400–$140,000/yr | Dec 14 |
 | **Amazon Leo** | [Senior Software Development Engineer, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $168,100–$227,400/yr | Dec 14 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $87,000–$106,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Mgmt Info Systems - BI Developer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/mgmt-info-systems-bi-developer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more | $87,390–$105,788/yr year | Dec 11 |
@@ -60,12 +60,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Cybersecurity Engineering and Operations III](https://spacejobs.now/jobs/jpl/cybersecurity-engineering-and-operations-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $134,056–$160,160/yr | Nov 3 |
 | **Lockheed Martin** | [Scrum Master / Software Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/scrum-master-software-engineer-sr?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Engineering Applications Software Engineer l](https://spacejobs.now/jobs/jpl/engineering-applications-software-engineer-l?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $93,080–$112,112/yr | Nov 2 |
-| **Loft Orbital** | [IT Administrator](https://spacejobs.now/jobs/loft-orbital/it-administrator?utm_source=github&utm_medium=intl-list) | Abu Dhabi, United Arab Emirates and 1 more |  | Oct 30 |
 | **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Systems Administrator III](https://spacejobs.now/jobs/iridium/network-systems-administrator-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Oct 30 |
-| **Virgin Galactic** | [Business Systems Analyst III - Spaceline Product Development & Production](https://spacejobs.now/jobs/virgin-galactic/business-systems-analyst-iii-spaceline-product-development-production?utm_source=github&utm_medium=intl-list) | Tustin, California | $112,157–$162,662/yr | Oct 30 |
-| **Virgin Galactic** | [IT Developer III, Spaceline Product Development & Production](https://spacejobs.now/jobs/virgin-galactic/it-developer-iii-spaceline-product-development-production?utm_source=github&utm_medium=intl-list) | Tustin, California | $135,385–$202,400/yr | Oct 30 |
-| **Virgin Galactic** | [IT Developer III, Supply Chain & Finance](https://spacejobs.now/jobs/virgin-galactic/it-developer-iii-supply-chain-finance?utm_source=github&utm_medium=intl-list) | Tustin, California | $135,385–$202,400/yr | Oct 30 |
 | **Viasat** | [Senior Security Specialist, Vulnerability Management](https://spacejobs.now/jobs/viasat/senior-security-specialist-vulnerability-management?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 30 |
 | **Viasat** | [Software Engineer - Access Edge Terminal Software](https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list) | Duluth, GA | $117,000–$185,000/yr | Oct 30 |
 | **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $110,300–$309,900/yr | Oct 29 |
@@ -77,14 +73,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [ISO27001 Compliance Analyst](https://spacejobs.now/jobs/viasat/iso27001-compliance-analyst?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $147,000–$232,000/yr | Oct 14 |
 | **Redwire** | [Information Systems Security Officer (ISSO) Lead - Littleton, CO](https://spacejobs.now/jobs/redwire/information-systems-security-officer-isso-lead-littleton-co?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$175,000/yr | Oct 14 |
 | **Lockheed Martin** | [Application Software Engineer - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/application-software-engineer-ts-sci-with-poly-required?utm_source=github&utm_medium=intl-list) | Herndon, VA | $91,200–$169,400/yr | Oct 13 |
-| **Trinzic** | [Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/satellite-command-control-systems-engineer?utm_source=github&utm_medium=intl-list) | El Segundo, California | $157,000–$196,200/yr | Oct 13 |
-| **Trinzic** | [Senior Satellite Command & Control Systems Engineer](https://spacejobs.now/jobs/trinzic/senior-satellite-command-control-systems-engineer?utm_source=github&utm_medium=intl-list) | El Segundo, California | $191,100–$239,800/yr | Oct 13 |
 | **Loft Orbital** | [Information Systems Data Engineer](https://spacejobs.now/jobs/loft-orbital/information-systems-data-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $90,000–$130,000/yr | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | Oct 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Teamcenter Developer IV](https://spacejobs.now/jobs/jpl/teamcenter-developer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $172,432–$221,936/yr | Oct 5 |
 | **E-Space** | [Core Software Engineer](https://spacejobs.now/jobs/e-space/core-software-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $160,000–$200,000/yr | Oct 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 1 |
 | **Virginia Space** | [IT Intern](https://spacejobs.now/jobs/virginia-space/it-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
+| **Loft Orbital** | [IT Administrator](https://spacejobs.now/jobs/loft-orbital/it-administrator?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$140,000/yr | Sep 22 |
 | **E-Space** | [SIM Management, 5G Core Engineer](https://spacejobs.now/jobs/e-space/sim-management-5g-core-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $170,000–$200,000/yr | Sep 16 |
 | **Amazon Leo** | [Support Engineer, Amazon Leo Enterprise Customer Support](https://spacejobs.now/jobs/amazon-leo/support-engineer-amazon-leo-enterprise-customer-support?utm_source=github&utm_medium=intl-list) | Arlington, Virginia and 1 more |  | Sep 14 |
 | **Loft Orbital** | [Full Stack Engineer - Marketplace](https://spacejobs.now/jobs/loft-orbital/full-stack-engineer-marketplace?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Sep 7 |
@@ -99,11 +94,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [Site Reliability Engineer (Network)](https://spacejobs.now/jobs/loft-orbital/site-reliability-engineer-network?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 1 more |  | Jul 21 |
 | **AST SpaceMobile** | [Ground Software Engineer (Senior)](https://spacejobs.now/jobs/ast-spacemobile/ground-software-engineer-senior?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Jul 2 |
 | **Viasat** | [Core-Platform Software Engineer](https://spacejobs.now/jobs/viasat/core-platform-software-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA and 1 more |  | May 8 |
+| **Observable Space** | [Staff Full Stack Software Engineer](https://spacejobs.now/jobs/observable-space/staff-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Apr 20 |
 | **AST SpaceMobile** | [Associate Manufacturing Engineer Systems (Tulip)](https://spacejobs.now/jobs/ast-spacemobile/associate-manufacturing-engineer-systems-tulip?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Mar 18 |
 | **AST SpaceMobile** | [Data Analyst](https://spacejobs.now/jobs/ast-spacemobile/data-analyst?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Feb 21 |
 | **AST SpaceMobile** | [Senior Network and Infrastructure Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-network-and-infrastructure-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Feb 19 |
 | **Planet** | [Software Engineer, Platform Operations (Kubernetes)](https://spacejobs.now/jobs/planet/software-engineer-platform-operations-kubernetes?utm_source=github&utm_medium=intl-list) | Remote (United States, Canada) |  | Feb 10 |
 | **AST SpaceMobile** | [Information Technology (IT) Technician](https://spacejobs.now/jobs/ast-spacemobile/information-technology-it-technician?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Dec 18 |
+| **Observable Space** | [Sr. Full Stack Software Engineer](https://spacejobs.now/jobs/observable-space/sr-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Oct 20 |
 | **Loft Orbital** | [Senior Cloud Infrastructure Engineer](https://spacejobs.now/jobs/loft-orbital/senior-cloud-infrastructure-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more | $180,000–$240,000/yr | May 6 |
 | **E-Space** | [Ground Communications Software Engineer Lead - 5G Core](https://spacejobs.now/jobs/e-space/ground-communications-software-engineer-lead-5g-core?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $180,000–$220,000/yr | May 5 |
 | **Telesat** | [Netcracker Senior Application Specialist](https://spacejobs.now/jobs/telesat/netcracker-senior-application-specialist?utm_source=github&utm_medium=intl-list) | Ottawa, Canada and 1 more |  | Mar 27 |

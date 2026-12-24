@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "66 open space roles in Virginia (Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "65 open space roles in Virginia (Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**66 open at 14 companies, most at Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo. Updated 23 Dec 2026.**
+**65 open at 14 companies, most at Iridium, Virginia Space, National Radio Astronomy Observatory, Lockheed Martin, Amazon Leo. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 23 |
 | **Trinzic** | [Engineering Technician II](https://spacejobs.now/jobs/trinzic/engineering-technician-ii?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 21 |
 | **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
@@ -43,13 +44,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $138,466–$182,416/yr | Nov 20 |
 | **National Radio Astronomy Observatory** | [Administrative Assistant II](https://spacejobs.now/jobs/national-radio-astronomy-observatory/administrative-assistant-ii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 20 |
 | **HawkEye 360** | [Senior Electronic Warfare (EW) Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-electronic-warfare-ew-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 18 |
-| **BAE Systems Space & Mission Systems** | [Entry Level SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 17 |
 | **Iridium** | [Senior Systems Design Engineer](https://spacejobs.now/jobs/iridium/senior-systems-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Nov 17 |
 | **Amazon Leo** | [SAP Procure to Pay Functional , ALEET Procure to Pay](https://spacejobs.now/jobs/amazon-leo/sap-procure-to-pay-functional-aleet-procure-to-pay?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $153,600–$207,800/yr | Nov 16 |
 | **Iridium** | [Senior Software Design Engineer](https://spacejobs.now/jobs/iridium/senior-software-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$165,000/yr | Nov 14 |
 | **Virginia Space** | [Summer Camp Administrator](https://spacejobs.now/jobs/virginia-space/summer-camp-administrator?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $96,385–$125,760/yr | Nov 10 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | Nov 10 |
-| **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Nov 9 |
 | **SES** | [Media Service Architect, Network Planning 1](https://spacejobs.now/jobs/ses/media-service-architect-network-planning-1?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Nov 8 |
 | **National Radio Astronomy Observatory** | [Software Engineer III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-iii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $79,000–$121,000/yr | Nov 6 |
 | **Iridium** | [Test Engineer III](https://spacejobs.now/jobs/iridium/test-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 5 |

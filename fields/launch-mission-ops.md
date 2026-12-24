@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "20 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "20 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**20 open at 8 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Astrolab. Updated 23 Dec 2026.**
+**20 open at 8 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Loft Orbital. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,13 +17,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level I – M2020](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
 | **National Radio Astronomy Observatory** | [VLBA Specialist II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/vlba-specialist-ii-iii?utm_source=github&utm_medium=intl-list) | North Liberty, IA | $36.00–$47.00/hr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 17 |
+| **Loft Orbital** | [Customer Delivery Engineer](https://spacejobs.now/jobs/loft-orbital/customer-delivery-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more |  | Dec 16 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
 | **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **Astrolab** | [Mission Operations Engineer](https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $145,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Operations Engineer I](https://spacejobs.now/jobs/iridium/network-operations-engineer-i?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $65,000–$80,000/yr | Oct 30 |
-| **Virgin Galactic** | [Pilot](https://spacejobs.now/jobs/virgin-galactic/pilot?utm_source=github&utm_medium=intl-list) | Truth or Consequences, New Mexico | $260,000–$278,750/yr | Oct 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Maintenance and Operations Engineer II](https://spacejobs.now/jobs/jpl/maintenance-and-operations-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,424–$121,784/yr | Oct 5 |
 | **Virginia Space** | [Technical Operations Engineer Intern](https://spacejobs.now/jobs/virginia-space/technical-operations-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **AST SpaceMobile** | [RAN Wireless NOC Engineer](https://spacejobs.now/jobs/ast-spacemobile/ran-wireless-noc-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Sep 23 |

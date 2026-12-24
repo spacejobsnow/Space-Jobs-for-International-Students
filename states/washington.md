@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "56 open space roles in Washington (Amazon Leo, Agile Space Industries, Lockheed Martin, Kymeta), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "57 open space roles in Washington (Amazon Leo, Agile Space Industries, Lockheed Martin, Kymeta), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**56 open at 4 companies, most at Amazon Leo, Agile Space Industries, Lockheed Martin, Kymeta. Updated 23 Dec 2026.**
+**57 open at 4 companies, most at Amazon Leo, Agile Space Industries, Lockheed Martin, Kymeta. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,6 +14,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Amazon Leo** | [SSL Functional Tech III, Amazon Leo, Space Simulation Lab](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-iii-amazon-leo-space-simulation-lab?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $41.25–$45.25/hr | Dec 23 |
+| **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | Dec 23 |
 | **Amazon Leo** | [Front End Engineer, Amazon Leo - Deployment & Release Engineering](https://spacejobs.now/jobs/amazon-leo/front-end-engineer-amazon-leo-deployment-release-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 21 |
 | **Amazon Leo** | [Aerospace Manufacturing Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Dec 16 |
 | **Amazon Leo** | [Senior Manager, Ground Software Development, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ground-software-development-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -38,8 +39,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Program Manager, Merchandising & Field Branding](https://spacejobs.now/jobs/amazon-leo/program-manager-merchandising-field-branding?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $82,700–$141,100/yr | Dec 10 |
 | **Amazon Leo** | [Integration Specialist Lab Engineer I, Final Integration](https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $39.47–$69.09/hr | Dec 9 |
 | **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 9 |
-| **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $184,900–$250,200/yr | Dec 8 |
+| **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
 | **Agile Space Industries** | [Enterprise Technology Leader](https://spacejobs.now/jobs/agile-space-industries/enterprise-technology-leader?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$215,000/yr | Dec 4 |
 | **Amazon Leo** | [System Development Engineer II, Sustaining Engineering](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-ii-sustaining-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $129,200–$174,800/yr | Dec 4 |
 | **Amazon Leo** | [Sr Mgr, Technology Business Development, Amazon Leo DTD](https://spacejobs.now/jobs/amazon-leo/sr-mgr-technology-business-development-amazon-leo-dtd?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $193,700–$262,000/yr | Dec 3 |
@@ -54,9 +55,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Sr Interactive Art Director](https://spacejobs.now/jobs/amazon-leo/sr-interactive-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 20 |
 | **Amazon Leo** | [Senior Media Manager, B2B, Global Media](https://spacejobs.now/jobs/amazon-leo/senior-media-manager-b2b-global-media?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $125,400–$169,600/yr | Nov 18 |
 | **Lockheed Martin** | [Interactive Media - E2](https://spacejobs.now/jobs/lockheed-martin/interactive-media-e2?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $67,400–$125,200/yr | Nov 17 |
-| **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $156,000–$210,000/yr | Nov 10 |
 | **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
+| **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Nov 9 |
+| **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 2 more | $156,000–$210,000/yr | Nov 9 |
 | **Amazon Leo** | [Senior Manufacturing Test Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/senior-manufacturing-test-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Nov 2 |
 | **Amazon Leo** | [Senior Art Director](https://spacejobs.now/jobs/amazon-leo/senior-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **Amazon Leo** | [Video Editor & Media Manager, Amazon Leo Marketing](https://spacejobs.now/jobs/amazon-leo/video-editor-media-manager-amazon-leo-marketing?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
@@ -64,7 +66,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | Oct 16 |
 | **Amazon Leo** | [Marketing Operations Manager](https://spacejobs.now/jobs/amazon-leo/marketing-operations-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $109,100–$160,000/yr | Oct 15 |
 | **Amazon Leo** | [Sr Logistics Program Manager, AMZ Leo Global Logistics](https://spacejobs.now/jobs/amazon-leo/sr-logistics-program-manager-amz-leo-global-logistics?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $147,900–$200,100/yr | Sep 7 |
-| **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Aug 20 |
 | **Amazon Leo** | [Equipment Engineer](https://spacejobs.now/jobs/amazon-leo/equipment-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Jul 15 |
 | **Amazon Leo** | [Electrical Engineer](https://spacejobs.now/jobs/amazon-leo/electrical-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Jun 11 |
 | **Amazon Leo** | [RF Engineer, amazon LEO, Plexus](https://spacejobs.now/jobs/amazon-leo/rf-engineer-amazon-leo-plexus?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | May 19 |

@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "36 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, Lockheed Martin, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "39 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, PlanetiQ, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**36 open at 7 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, Lockheed Martin, Johns Hopkins APL. Updated 23 Dec 2026.**
+**39 open at 9 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, PlanetiQ, Lockheed Martin. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Dec 23 |
+| **PlanetiQ** | [Meteorological Data Scientist](https://spacejobs.now/jobs/planetiq/meteorological-data-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 21 |
 | **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Artificial Intelligence and Machine Learning for Carbon Cycle Science](https://spacejobs.now/jobs/jpl/jpl-postdoc-artificial-intelligence-and-machine-learning-for-carbon-cycle-science?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
@@ -43,6 +45,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral: Edge Vision Language Models and Foundation Models](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-edge-vision-language-models-and-foundation-models?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientist III](https://spacejobs.now/jobs/jpl/scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Oct 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Earth Action](https://spacejobs.now/jobs/jpl/postdoc-earth-action?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Sep 10 |
+| **Observable Space** | [Computer Vision Engineer](https://spacejobs.now/jobs/observable-space/computer-vision-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Aug 26 |
 | **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 25 |
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Millimeter-Wave Radar Systems, Remote Sensing, and Machine Learning](https://spacejobs.now/jobs/jpl/postdoc-millimeter-wave-radar-systems-remote-sensing-and-machine-learning?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Aug 14 |

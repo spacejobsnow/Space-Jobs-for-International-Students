@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "49 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, Airbus U.S. Space & Defense, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "49 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, ASRC Federal, Airbus U.S. Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**49 open at 8 companies, most at Lockheed Martin, AST SpaceMobile, CACI, Airbus U.S. Space & Defense, ASRC Federal. Updated 23 Dec 2026.**
+**49 open at 8 companies, most at Lockheed Martin, AST SpaceMobile, CACI, ASRC Federal, Airbus U.S. Space & Defense. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -28,8 +28,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/program-management-mgr-l5?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Dec 7 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
 | **Lockheed Martin** | [Systems Integration/Test Engineering Dir - L7](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-dir-l7?utm_source=github&utm_medium=intl-list) | FL | $180,000–$325,000/yr | Nov 24 |
+| **CACI** | [Electronic Test Technician](https://spacejobs.now/jobs/caci/electronic-test-technician?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Nov 21 |
+| **CACI** | [Electronic Test Technician (2nd Shift)](https://spacejobs.now/jobs/caci/electronic-test-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Nov 21 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Test Conductor](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list) | FL | $104,900–$194,700/yr | Nov 12 |
 | **CACI** | [CrossBeam Product Line Product Director (Executive Director)](https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list) | Orlando, FL | $168,200–$370,000/yr | Oct 30 |
+| **CACI** | [Environmental Systems Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Oct 30 |
 | **CACI** | [Program Manager Optical Communication Terminal Production](https://spacejobs.now/jobs/caci/program-manager-optical-communication-terminal-production?utm_source=github&utm_medium=intl-list) | Orlando, FL | $78,000–$163,800/yr | Oct 30 |
 | **SES** | [Senior Controller](https://spacejobs.now/jobs/ses/senior-controller?utm_source=github&utm_medium=intl-list) | Bucharest, Romania and 1 more |  | Oct 30 |
 | **CACI** | [System Test Technician](https://spacejobs.now/jobs/caci/system-test-technician?utm_source=github&utm_medium=intl-list) | Orlando, FL | $49,200–$100,900/yr | Oct 27 |
@@ -42,12 +45,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [ORION Stress Analyst Engineer](https://spacejobs.now/jobs/asrc-federal/orion-stress-analyst-engineer?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Sep 1 |
 | **CACI** | [Manufacturing Electrical Test Engineer](https://spacejobs.now/jobs/caci/manufacturing-electrical-test-engineer?utm_source=github&utm_medium=intl-list) | Orlando, FL | $85,800–$180,200/yr | Sep 1 |
 | **Lockheed Martin** | [Program Material Manager](https://spacejobs.now/jobs/lockheed-martin/program-material-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Aug 31 |
-| **CACI** | [Electronic Test Technician (2nd Shift)](https://spacejobs.now/jobs/caci/electronic-test-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Aug 19 |
-| **CACI** | [Electronic Test Technician](https://spacejobs.now/jobs/caci/electronic-test-technician?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Jul 29 |
 | **Airbus U.S. Space & Defense** | [Controls and Automation Engineer III](https://spacejobs.now/jobs/airbus-us-space-and-defense/controls-and-automation-engineer-iii?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Jul 21 |
 | **Airbus U.S. Space & Defense** | [Manager (Operational Excellence)](https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-operational-excellence?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Jul 14 |
 | **AST SpaceMobile** | [Mechanisms Launch Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-launch-engineer?utm_source=github&utm_medium=intl-list) | Titusville, Florida |  | Jul 13 |
-| **CACI** | [Environmental Systems Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Jun 29 |
 | **AST SpaceMobile** | [Battery Production & Test Supervisor](https://spacejobs.now/jobs/ast-spacemobile/battery-production-test-supervisor?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Apr 20 |
 | **Telesat** | [Customer Solutions Engineer - LATAM](https://spacejobs.now/jobs/telesat/customer-solutions-engineer-latam?utm_source=github&utm_medium=intl-list) | Florida and 1 more |  | Mar 18 |
 | **AST SpaceMobile** | [Launch Operations Mechanical Engineer Lead](https://spacejobs.now/jobs/ast-spacemobile/launch-operations-mechanical-engineer-lead?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Feb 12 |

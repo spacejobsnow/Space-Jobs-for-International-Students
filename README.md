@@ -4,7 +4,7 @@ Most US space jobs are closed to anyone who is not a US citizen or permanent res
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens?utm_source=github&utm_medium=intl-list), a free job board for the space industry. Always read the full posting before applying: a company can still ask for work authorization, and each role's page says what its posting states.
 
-**936 open in the United States at 50 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, E-Space, Amazon Leo. Updated 23 Dec 2026.**
+**928 open in the United States at 52 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, E-Space, Amazon Leo. Updated 24 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 
@@ -17,23 +17,23 @@ A role is added when the company posts it and taken off when the company takes i
 
 ## By field
 
-- [Software and IT](fields/ground-software.md) (94)
-- [Flight software and GNC](fields/gnc-flight-software.md) (34)
+- [Software and IT](fields/ground-software.md) (91)
+- [Flight software and GNC](fields/gnc-flight-software.md) (40)
 - [Mechanical, structures and thermal](fields/mechanical-structures.md) (55)
-- [Avionics and electrical](fields/avionics-electrical.md) (63)
-- [RF, communications and payloads](fields/rf-communications.md) (37)
-- [Propulsion](fields/propulsion.md) (10)
-- [Systems, integration and test](fields/systems-test.md) (91)
+- [Avionics and electrical](fields/avionics-electrical.md) (66)
+- [RF, communications and payloads](fields/rf-communications.md) (36)
+- [Propulsion](fields/propulsion.md) (6)
+- [Systems, integration and test](fields/systems-test.md) (86)
 - [Launch and mission operations](fields/launch-mission-ops.md) (20)
-- [Manufacturing](fields/manufacturing.md) (172)
-- [Quality and mission assurance](fields/quality-safety.md) (52)
-- [Science, imaging and Earth data](fields/science-imaging.md) (36)
-- [Business and programs](fields/business-programs.md) (186)
-- [Supply chain and facilities](fields/supply-chain-facilities.md) (80)
+- [Manufacturing](fields/manufacturing.md) (173)
+- [Quality and mission assurance](fields/quality-safety.md) (46)
+- [Science, imaging and Earth data](fields/science-imaging.md) (39)
+- [Business and programs](fields/business-programs.md) (189)
+- [Supply chain and facilities](fields/supply-chain-facilities.md) (76)
 
 ## By state
 
-[California](states/california.md) (317), [Texas](states/texas.md) (200), [Colorado](states/colorado.md) (137), [Virginia](states/virginia.md) (66), [Washington](states/washington.md) (56), [Florida](states/florida.md) (49), [New Mexico](states/new-mexico.md) (37), [Maryland](states/maryland.md) (32), [Alabama](states/alabama.md) (26), [Ohio](states/ohio.md) (25), [Arizona](states/arizona.md) (21), [Pennsylvania](states/pennsylvania.md) (21), [Georgia](states/georgia.md) (5)
+[California](states/california.md) (328), [Texas](states/texas.md) (200), [Colorado](states/colorado.md) (136), [Virginia](states/virginia.md) (65), [Washington](states/washington.md) (57), [Florida](states/florida.md) (49), [Maryland](states/maryland.md) (33), [Alabama](states/alabama.md) (25), [Ohio](states/ohio.md) (25), [Pennsylvania](states/pennsylvania.md) (21), [New Mexico](states/new-mexico.md) (18), [Arizona](states/arizona.md) (16), [Georgia](states/georgia.md) (5)
 
 ## Internships and co-ops open to non-US citizens (27)
 
@@ -53,7 +53,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **NASA Jet Propulsion Laboratory (JPL)** | [Task Order Management Intern](https://spacejobs.now/jobs/jpl/task-order-management-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Dec 8 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $17–$22/hr | Dec 4 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Business Administration Academic Part-time Intern](https://spacejobs.now/jobs/jpl/business-administration-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 20 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21/hr | Oct 13 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Oct 13 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Virginia Space** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/virginia-space/mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Virginia Space** | [Branding and Design Intern](https://spacejobs.now/jobs/virginia-space/branding-and-design-intern?utm_source=github&utm_medium=intl-list) | Norfolk, VA | $22/hr | Sep 30 |
@@ -67,11 +67,21 @@ A role is added when the company posts it and taken off when the company takes i
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA and 2 more |  | Sep 17 |
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Sep 11 |
 
-## Newest roles open to non-US citizens (latest 150 of 909)
+## Newest roles open to non-US citizens (latest 150 of 901)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
+| **SES** | [Senior Manager, Product Management](https://spacejobs.now/jobs/ses/senior-manager-product-management?utm_source=github&utm_medium=intl-list) | Chicago, IL |  | Dec 23 |
+| **PlanetiQ** | [Software Engineer, Weather Forecast Verification](https://spacejobs.now/jobs/planetiq/software-engineer-weather-forecast-verification?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
+| **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Dec 23 |
+| **PlanetiQ** | [Meteorological Data Scientist](https://spacejobs.now/jobs/planetiq/meteorological-data-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
+| **AST SpaceMobile** | [GNC Lead](https://spacejobs.now/jobs/ast-spacemobile/gnc-lead?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 23 |
+| **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 23 |
+| **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $94,400–$198,200/yr | Dec 23 |
+| **Amazon Leo** | [Process Excellence Manager, Silicon Operations, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/process-excellence-manager-silicon-operations-silicon-operations?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $185,200–$250,000/yr | Dec 23 |
 | **Amazon Leo** | [SSL Functional Tech III, Amazon Leo, Space Simulation Lab](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-iii-amazon-leo-space-simulation-lab?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $41.25–$45.25/hr | Dec 23 |
+| **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Technician III – Electronic Product Fabrication and Assembly](https://spacejobs.now/jobs/bae-systems-space/technician-iii-electronic-product-fabrication-and-assembly?utm_source=github&utm_medium=intl-list) | Westminster, CO | $57,319–$91,710/yr | Dec 22 |
 | **Astrolab** | [Sr Supplier Development Engineer](https://spacejobs.now/jobs/astrolab/sr-supplier-development-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $160,000–$185,000/yr | Dec 22 |
 | **CACI** | [Senior Supply Chain Manager (Aerospace & Defense)](https://spacejobs.now/jobs/caci/senior-supply-chain-manager-aerospace-defense?utm_source=github&utm_medium=intl-list) | Danbury, CT | $98,800–$217,500/yr | Dec 22 |
@@ -115,6 +125,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Program Management Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/program-management-sr-stf-e5?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $166,900–$309,900/yr | Dec 16 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |
+| **Loft Orbital** | [Customer Delivery Engineer](https://spacejobs.now/jobs/loft-orbital/customer-delivery-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more |  | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Dec 16 |
 | **Sierra Lobo** | [Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field](https://spacejobs.now/jobs/sierra-lobo/procurement-reach-backs-idiq-subcontract-management-prism-project-specialist-lewis-field?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 16 |
@@ -137,6 +148,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **E-Space** | [OISL Manufacturing Engineer](https://spacejobs.now/jobs/e-space/oisl-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [GNC Manufacturing Engineer](https://spacejobs.now/jobs/e-space/gnc-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
+| **Observable Space** | [Embedded Controls Engineer](https://spacejobs.now/jobs/observable-space/embedded-controls-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Dec 15 |
 | **Lockheed Martin** | [Missile Mechanic Sr](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-sr?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $27.90–$51.61/hr | Dec 15 |
 | **Viasat** | [Executive Assistant, Office of the CEO](https://spacejobs.now/jobs/viasat/executive-assistant-office-of-the-ceo?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $101,500–$160,000/yr | Dec 15 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
@@ -152,12 +164,11 @@ A role is added when the company posts it and taken off when the company takes i
 | **Agile Space Industries** | [Program Manager - Systems](https://spacejobs.now/jobs/agile-space-industries/program-manager-systems?utm_source=github&utm_medium=intl-list) | Denver, CO | $160,000–$220,000/yr | Dec 14 |
 | **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
 | **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
-| **Lockheed Martin** | [Software Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-e1?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $75,400–$140,000/yr | Dec 14 |
 | **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
 | **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III (Support Equipment Hardware)](https://spacejobs.now/jobs/jpl/systems-engineer-iii-support-equipment-hardware?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Loads and Dynamics Engineer IV](https://spacejobs.now/jobs/jpl/loads-and-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Engineer III (Power Systems Engineering)](https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Loads and Dynamics Engineer IV](https://spacejobs.now/jobs/jpl/loads-and-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer V (Lead Payload Systems Engineer)](https://spacejobs.now/jobs/jpl/systems-engineer-v-lead-payload-systems-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $213,824–$266,552/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Maturation of Millimeter Wave in-situ Sensing Systems](https://spacejobs.now/jobs/jpl/jpl-postdoc-maturation-of-millimeter-wave-in-situ-sensing-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Schedule Analyst III](https://spacejobs.now/jobs/jpl/project-schedule-analyst-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $107,016–$128,024/yr | Dec 14 |
@@ -200,8 +211,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **Viasat** | [Manager, Endpoint Engineering & Architecture](https://spacejobs.now/jobs/viasat/manager-endpoint-engineering-architecture?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $144,000–$227,500/yr | Dec 9 |
 | **Lockheed Martin** | [Project Engineer - Lab Manager](https://spacejobs.now/jobs/lockheed-martin/project-engineer-lab-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $65,500–$121,700/yr | Dec 9 |
 | **Sierra Lobo** | [Construction Project Lead](https://spacejobs.now/jobs/sierra-lobo/construction-project-lead?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 9 |
-| **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **Sierra Lobo** | [Logistics VIII - Mechanic - Logistics Transportation](https://spacejobs.now/jobs/sierra-lobo/logistics-viii-mechanic-logistics-transportation?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 9 |
+| **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **Astrolab** | [Sr. Social Media Manager](https://spacejobs.now/jobs/astrolab/sr-social-media-manager?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$140,000/yr | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=intl-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 9 |
@@ -210,26 +221,18 @@ A role is added when the company posts it and taken off when the company takes i
 | **E-Space** | [Senior Embedded Software Engineer — GNC Flight Software](https://spacejobs.now/jobs/e-space/senior-embedded-software-engineer-gnc-flight-software?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Dec 8 |
 | **E-Space** | [Senior DevOps Engineer](https://spacejobs.now/jobs/e-space/senior-devops-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $160,000–$210,000/yr | Dec 8 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
-| **Planet** | [Employment Counsel](https://spacejobs.now/jobs/planet/employment-counsel?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $205,800–$257,200/yr | Dec 8 |
-| **Sierra Lobo** | [Civil Engineer](https://spacejobs.now/jobs/sierra-lobo/civil-engineer?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
-| **Sierra Lobo** | [Mechanical Engineer, Facilities 3/4](https://spacejobs.now/jobs/sierra-lobo/mechanical-engineer-facilities-3-4?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
-| **Sierra Lobo** | [Electrical Engineer, Facilities](https://spacejobs.now/jobs/sierra-lobo/electrical-engineer-facilities?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
-| **E-Space** | [Employment Counsel](https://spacejobs.now/jobs/e-space/employment-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **E-Space** | [Maintenance HVAC Technician](https://spacejobs.now/jobs/e-space/maintenance-hvac-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **E-Space** | [Maintenance Technician](https://spacejobs.now/jobs/e-space/maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **E-Space** | [Electronics Maintenance Technician](https://spacejobs.now/jobs/e-space/electronics-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 8 |
-| **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
 
-## Postings that offer visa sponsorship (36)
+## Postings that offer visa sponsorship (60)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Business Immigration Specialist](https://spacejobs.now/jobs/spacex/business-immigration-specialist?utm_source=github&utm_medium=intl-list) | Austin, TX |  | Dec 23 |
 | **Amazon Leo** | [Senior RF and Systems Integration Test Engineering](https://spacejobs.now/jobs/amazon-leo/senior-rf-and-systems-integration-test-engineering?utm_source=github&utm_medium=intl-list) | Austin, Texas | $159,200–$215,300/yr | Dec 23 |
+| **ThinkOrbital** | [Director of Systems Engineering - ThinkXT](https://spacejobs.now/jobs/thinkorbital/director-of-systems-engineering-thinkxt?utm_source=github&utm_medium=intl-list) | Boulder, Colorado |  | Dec 22 |
 | **Muon Space** | [Senior Software Engineer, Hardware Test](https://spacejobs.now/jobs/muon-space/senior-software-engineer-hardware-test?utm_source=github&utm_medium=intl-list) | San Jose, CA | $184,000–$208,000/yr | Dec 18 |
 | **SpaceX** | [Hardware Test Engineer (Starlink)](https://spacejobs.now/jobs/spacex/hardware-test-engineer-starlink?utm_source=github&utm_medium=intl-list) | Redmond, WA | $105,000–$145,000/yr | Dec 16 |
 | **Viasat** | [Executive Assistant, Office of the CEO](https://spacejobs.now/jobs/viasat/executive-assistant-office-of-the-ceo?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $101,500–$160,000/yr | Dec 15 |
+| **ThinkOrbital** | [Senior Electrical Engineer](https://spacejobs.now/jobs/thinkorbital/senior-electrical-engineer?utm_source=github&utm_medium=intl-list) | Boulder, Colorado |  | Dec 6 |
 | **The Exploration Company** | [Space Vehicle Aerodynamics Lead, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-aerodynamics-lead-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 5 |
 | **The Exploration Company** | [Space Vehicle Structural Analysis Lead, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-structural-analysis-lead-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 5 |
 | **The Exploration Company** | [Space Vehicle Deputy Project Manager, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-deputy-project-manager-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 5 |
@@ -238,30 +241,51 @@ A role is added when the company posts it and taken off when the company takes i
 | **The Exploration Company** | [Space Vehicle Mission Operations Engineer, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-mission-operations-engineer-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 5 |
 | **The Exploration Company** | [Space Vehicle Systems Engineering & Integration Lead, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-systems-engineering-integration-lead-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 5 |
 | **The Exploration Company** | [Space Vehicle Chief Engineer, Nyx](https://spacejobs.now/jobs/the-exploration-company/space-vehicle-chief-engineer-nyx?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
+| **ThinkOrbital** | [Aerospace Test Engineer](https://spacejobs.now/jobs/thinkorbital/aerospace-test-engineer?utm_source=github&utm_medium=intl-list) | Boulder, Colorado |  | Dec 2 |
+| **ThinkOrbital** | [Junior Mechanical Engineer](https://spacejobs.now/jobs/thinkorbital/junior-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Boulder, Colorado |  | Dec 1 |
 | **SpaceX** | [Dispute Analyst, X Money](https://spacejobs.now/jobs/spacex/dispute-analyst-x-money?utm_source=github&utm_medium=intl-list) | Austin, TX |  | Dec 1 |
 | **SpaceX** | [Software Engineer, Development Test (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-development-test-starlink?utm_source=github&utm_medium=intl-list) | Redmond, WA | $125,000–$165,000/yr | Nov 20 |
-| **Intuitive Machines** | [Executive Assistant](https://spacejobs.now/jobs/intuitive-machines/executive-assistant?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 20 |
-| **ThinKom Solutions** | [Mechanical Assembler - Part Time](https://spacejobs.now/jobs/thinkom/mechanical-assembler-part-time?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $21–$28/hr | Nov 19 |
-| **ThinKom Solutions** | [Principal Mechanical Engineer](https://spacejobs.now/jobs/thinkom/principal-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Oklahoma City, OK and 1 more | $120,000–$200,000/yr | Nov 18 |
+| **Agile Space Industries** | [Senior LabVIEW Engineer – Test Systems & Automation](https://spacejobs.now/jobs/agile-space-industries/senior-labview-engineer-test-systems-automation?utm_source=github&utm_medium=intl-list) | Tulsa, OK | $92,000–$180,000/yr | Nov 9 |
 | **The Exploration Company** | [Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Nov 7 |
 | **SES** | [Engineer, Satellite Platform Engineering](https://spacejobs.now/jobs/ses/engineer-satellite-platform-engineering?utm_source=github&utm_medium=intl-list) | McLean, VA | $75,000–$110,000/yr | Oct 30 |
-| **Agile Space Industries** | [Senior LabVIEW Engineer – Test Systems & Automation](https://spacejobs.now/jobs/agile-space-industries/senior-labview-engineer-test-systems-automation?utm_source=github&utm_medium=intl-list) | Tulsa, OK | $92,000–$180,000/yr | Oct 19 |
 | **SpaceX** | [Lead Software Engineer, Components Test (Starshield)](https://spacejobs.now/jobs/spacex/lead-software-engineer-components-test-starshield?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $165,000–$265,000/yr | Oct 15 |
 | **CesiumAstro** | [Senior Electronics Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-electronics-test-engineer?utm_source=github&utm_medium=intl-list) | Westminster, CO | $133,000–$161,000/yr | Sep 29 |
 | **The Exploration Company** | [Senior Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/senior-software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Sep 25 |
 | **SpaceX** | [Sr. Software Engineer (Components)](https://spacejobs.now/jobs/spacex/sr-software-engineer-components?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $165,000–$265,000/yr | Sep 24 |
 | **SpaceX** | [Software Engineer (Components)](https://spacejobs.now/jobs/spacex/software-engineer-components?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 24 |
+| **Matter Intelligence** | [Optical Engineer](https://spacejobs.now/jobs/matter-intelligence/optical-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 18 |
+| **Matter Intelligence** | [Mechanical Drafter](https://spacejobs.now/jobs/matter-intelligence/mechanical-drafter?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Structural Analyst](https://spacejobs.now/jobs/matter-intelligence/structural-analyst?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Product Designer](https://spacejobs.now/jobs/matter-intelligence/product-designer?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Mechanical Designer - Airborne](https://spacejobs.now/jobs/matter-intelligence/mechanical-designer-airborne?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Head of Talent & Hiring](https://spacejobs.now/jobs/matter-intelligence/head-of-talent-hiring?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Head of Product & Deployment](https://spacejobs.now/jobs/matter-intelligence/head-of-product-deployment?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Head of IT and Security](https://spacejobs.now/jobs/matter-intelligence/head-of-it-and-security?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Full-Stack Software Engineer](https://spacejobs.now/jobs/matter-intelligence/full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Flight Firmware Engineer](https://spacejobs.now/jobs/matter-intelligence/flight-firmware-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Deputy Program Manager](https://spacejobs.now/jobs/matter-intelligence/deputy-program-manager?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Control Systems Engineer](https://spacejobs.now/jobs/matter-intelligence/control-systems-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Applied AI Engineer (Product)](https://spacejobs.now/jobs/matter-intelligence/applied-ai-engineer-product?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Electrical Architect](https://spacejobs.now/jobs/matter-intelligence/electrical-architect?utm_source=github&utm_medium=intl-list) | El Segundo |  | Sep 15 |
+| **Matter Intelligence** | [Data Infra - Telemetry and Observability (IC)](https://spacejobs.now/jobs/matter-intelligence/data-infra-telemetry-and-observability-ic?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Data Infra - Signals and Evaluations (IC)](https://spacejobs.now/jobs/matter-intelligence/data-infra-signals-and-evaluations-ic?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Product Intelligence Engineer](https://spacejobs.now/jobs/matter-intelligence/product-intelligence-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
+| **Matter Intelligence** | [Agent Infrastructure (IC)](https://spacejobs.now/jobs/matter-intelligence/agent-infrastructure-ic?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 15 |
 | **The Exploration Company** | [ISS Integration & Certification Senior Engineer](https://spacejobs.now/jobs/the-exploration-company/iss-integration-certification-senior-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 9 |
 | **The Exploration Company** | [Summer 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-software?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 3 |
 | **The Exploration Company** | [Summer 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/summer-2027-internship-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Software)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-software?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 3 |
 | **The Exploration Company** | [Spring 2027 Internship (Engineering)](https://spacejobs.now/jobs/the-exploration-company/spring-2027-internship-engineering?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 3 |
+| **Matter Intelligence** | [Product Researcher - Insurance](https://spacejobs.now/jobs/matter-intelligence/product-researcher-insurance?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Sep 2 |
+| **Matter Intelligence** | [Opto Mechanical Engineer](https://spacejobs.now/jobs/matter-intelligence/opto-mechanical-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Aug 18 |
 | **SpaceX** | [Software Development Test Engineer (Starlink)](https://spacejobs.now/jobs/spacex/software-development-test-engineer-starlink?utm_source=github&utm_medium=intl-list) | Bastrop, TX |  | Aug 5 |
 | **SpaceX** | [Software Engineer, Components (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-components-starshield?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 9 |
 | **SpaceX** | [Software Engineer, Components Test (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-components-test-starshield?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 9 |
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starshield?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $125,000–$150,000/yr | Jun 1 |
 | **SpaceX** | [Sr. Software Engineer, Components Test (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-components-test-starshield?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $165,000–$230,000/yr | May 28 |
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starlink?utm_source=github&utm_medium=intl-list) | Redmond, WA | $125,000–$145,000/yr | May 27 |
+| **Matter Intelligence** | [Data/ML Infrastructure Engineer](https://spacejobs.now/jobs/matter-intelligence/data-ml-infrastructure-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Mar 27 |
+| **Matter Intelligence** | [Electrical Engineer](https://spacejobs.now/jobs/matter-intelligence/electrical-engineer?utm_source=github&utm_medium=intl-list) | El Segundo |  | Mar 27 |
 
 ## Missing a company?
 

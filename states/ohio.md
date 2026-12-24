@@ -5,7 +5,7 @@ description: "25 open space roles in Ohio (Sierra Lobo), whose posting states no
 
 # Space jobs in Ohio open to international students
 
-**25 open at 1 companies, most at Sierra Lobo. Updated 23 Dec 2026.**
+**25 open at 1 companies, most at Sierra Lobo. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ohio?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -15,8 +15,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 |---|---|---|---|---|
 | **Sierra Lobo** | [Procurement, Reach-backs, IDIQ, & Subcontract Management (PRISM) Project Specialist - Lewis Field](https://spacejobs.now/jobs/sierra-lobo/procurement-reach-backs-idiq-subcontract-management-prism-project-specialist-lewis-field?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 16 |
 | **Sierra Lobo** | [Custodian (PTC)](https://spacejobs.now/jobs/sierra-lobo/custodian-ptc?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 10 |
-| **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **Sierra Lobo** | [Logistics VIII - Mechanic - Logistics Transportation](https://spacejobs.now/jobs/sierra-lobo/logistics-viii-mechanic-logistics-transportation?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 9 |
+| **Sierra Lobo** | [Project Manager](https://spacejobs.now/jobs/sierra-lobo/project-manager?utm_source=github&utm_medium=intl-list) | Cleveland, OH and 1 more |  | Dec 9 |
 | **Sierra Lobo** | [Research Facility Electrician (SEC)](https://spacejobs.now/jobs/sierra-lobo/research-facility-electrician-sec?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 5 |
 | **Sierra Lobo** | [HR Generalist](https://spacejobs.now/jobs/sierra-lobo/hr-generalist?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Dec 4 |
 | **Sierra Lobo** | [Research Laboratory Mechanic (SEC)](https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-sec?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 3 |

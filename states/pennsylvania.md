@@ -5,7 +5,7 @@ description: "21 open space roles in Pennsylvania (Lockheed Martin, Agile Space 
 
 # Space jobs in Pennsylvania open to international students
 
-**21 open at 2 companies, most at Lockheed Martin, Agile Space Industries. Updated 23 Dec 2026.**
+**21 open at 2 companies, most at Lockheed Martin, Agile Space Industries. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/pennsylvania?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
