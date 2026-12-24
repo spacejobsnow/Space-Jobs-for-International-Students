@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing space jobs open to international students (US)"
-description: "173 open manufacturing roles at US space companies (AST SpaceMobile, E-Space, Sierra Lobo, Amazon Leo, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "173 open manufacturing roles at US space companies (AST SpaceMobile, Sierra Lobo, E-Space, Amazon Leo, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Manufacturing space jobs open to international students (US)
 
-**173 open at 21 companies, most at AST SpaceMobile, E-Space, Sierra Lobo, Amazon Leo, Astrolab. Updated 24 Dec 2026.**
+**173 open at 21 companies, most at AST SpaceMobile, Sierra Lobo, E-Space, Amazon Leo, Lockheed Martin. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/manufacturing?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

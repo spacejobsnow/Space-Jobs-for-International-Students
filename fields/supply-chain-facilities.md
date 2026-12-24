@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "76 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "76 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**76 open at 15 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL). Updated 24 Dec 2026.**
+**76 open at 15 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

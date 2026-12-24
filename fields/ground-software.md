@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "91 open software and it roles at US space companies (Viasat, Lockheed Martin, AST SpaceMobile, Amazon Leo, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "91 open software and it roles at US space companies (Viasat, Lockheed Martin, Amazon Leo, AST SpaceMobile, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**91 open at 17 companies, most at Viasat, Lockheed Martin, AST SpaceMobile, Amazon Leo, Loft Orbital. Updated 24 Dec 2026.**
+**91 open at 17 companies, most at Viasat, Lockheed Martin, Amazon Leo, AST SpaceMobile, Loft Orbital. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

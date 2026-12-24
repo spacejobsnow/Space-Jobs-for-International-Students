@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "55 open mechanical, structures and thermal roles at US space companies (AST SpaceMobile, Observable Space, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "55 open mechanical, structures and thermal roles at US space companies (AST SpaceMobile, Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, MMA Design), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**55 open at 18 companies, most at AST SpaceMobile, Observable Space, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo. Updated 24 Dec 2026.**
+**55 open at 18 companies, most at AST SpaceMobile, Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, MMA Design. Updated 24 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
