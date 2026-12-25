@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "66 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "64 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**66 open at 16 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space. Updated 24 Dec 2026.**
+**64 open at 16 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,7 +17,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Engineer III (Power Systems Engineering)](https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
-| **BAE Systems Space & Mission Systems** | [Senior Engineer – Spacecraft Power Systems- $12.5K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-spacecraft-power-systems-12-5k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Boulder, CO | $95,106–$161,680/yr | Dec 9 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=intl-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 9 |
 | **Sierra Lobo** | [Electrical Engineer, Facilities](https://spacejobs.now/jobs/sierra-lobo/electrical-engineer-facilities?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
@@ -34,7 +33,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer II](https://spacejobs.now/jobs/jpl/power-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Nov 5 |
 | **Lockheed Martin** | [Circuit Design Engineer III - CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $91,200–$204,900/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Senior Principal FPGA Verification Engineer - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-fpga-verification-engineer-30k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
 | **Astrolab** | [Avionics Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
 | **Astrolab** | [Avionics Systems Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/avionics-systems-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
 | **Astrolab** | [Harness Engineer](https://spacejobs.now/jobs/astrolab/harness-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $169,000–$187,000/yr | Oct 30 |
@@ -42,11 +40,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Astrolab** | [Sr. EMC Engineer](https://spacejobs.now/jobs/astrolab/sr-emc-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $155,000–$200,000/yr | Oct 30 |
 | **Impulse Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/impulse-space/radiation-effects-engineer?utm_source=github&utm_medium=intl-list) | Redondo Beach, California | $120,000–$150,000/yr | Oct 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Integrated Photonics and Semiconductor Lasers for Quantum Applications](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-integrated-photonics-and-semiconductor-lasers-for-quantum?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 22 |
-| **BAE Systems Space & Mission Systems** | [Project Engineer II – FPGA Lead & Design Engineer - $20K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-fpga-lead-design-engineer-20k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, Colorado | $132,962–$226,035/yr | Oct 22 |
 | **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **AST SpaceMobile** | [Electrical Engineer - Mid/Senior Level](https://spacejobs.now/jobs/ast-spacemobile/electrical-engineer-mid-senior-level?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II](https://spacejobs.now/jobs/jpl/electronics-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Electronics Engineer I](https://spacejobs.now/jobs/jpl/power-electronics-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Oct 19 |
+| **Kepler Communications** | [FPGA Digital Design Engineer](https://spacejobs.now/jobs/kepler/fpga-digital-design-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States, Canada) |  | Oct 16 |
 | **Lockheed Martin** | [Electronics Engineer 5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-5?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 3 more | $116,100–$215,700/yr | Oct 14 |
 | **Observable Space** | [Sr. Electrical Engineer, Photonics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-photonics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA and 1 more |  | Oct 6 |
 | **Observable Space** | [Sr. Electrical Engineer, Avionics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-avionics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Oct 6 |

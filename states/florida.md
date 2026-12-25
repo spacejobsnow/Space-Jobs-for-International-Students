@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "49 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, Airbus U.S. Space & Defense, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "54 open space roles in Florida (Lockheed Martin, AST SpaceMobile, CACI, ASRC Federal, Airbus U.S. Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**49 open at 8 companies, most at Lockheed Martin, AST SpaceMobile, CACI, Airbus U.S. Space & Defense, ASRC Federal. Updated 24 Dec 2026.**
+**54 open at 9 companies, most at Lockheed Martin, AST SpaceMobile, CACI, ASRC Federal, Airbus U.S. Space & Defense. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,8 +13,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL |  | Dec 25 |
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
+| **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
+| **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |
+| **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Lockheed Martin** | [Project Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/project-engineering-sr-mgr-l6?utm_source=github&utm_medium=intl-list) | Titusville, FL and 1 more | $158,700–$368,400/yr | Dec 17 |
-| **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |
@@ -31,6 +35,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **CACI** | [Electronic Test Technician](https://spacejobs.now/jobs/caci/electronic-test-technician?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Nov 21 |
 | **CACI** | [Electronic Test Technician (2nd Shift)](https://spacejobs.now/jobs/caci/electronic-test-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $39,400–$75,900/yr | Nov 21 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Test Conductor](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list) | FL | $104,900–$194,700/yr | Nov 12 |
+| **Lockheed Martin** | [Systems Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 10 more | $104,900–$243,500/yr | Nov 3 |
 | **CACI** | [CrossBeam Product Line Product Director (Executive Director)](https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list) | Orlando, FL | $168,200–$370,000/yr | Oct 30 |
 | **CACI** | [Environmental Systems Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Oct 30 |
 | **CACI** | [Program Manager Optical Communication Terminal Production](https://spacejobs.now/jobs/caci/program-manager-optical-communication-terminal-production?utm_source=github&utm_medium=intl-list) | Orlando, FL | $78,000–$163,800/yr | Oct 30 |

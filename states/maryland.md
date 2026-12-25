@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Maryland open to international students"
-description: "33 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "35 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Maryland open to international students
 
-**33 open at 5 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat. Updated 24 Dec 2026.**
+**35 open at 5 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,11 +14,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **AST SpaceMobile** | [GNC Lead](https://spacejobs.now/jobs/ast-spacemobile/gnc-lead?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 23 |
+| **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **ASRC Federal** | [Senior Program Manager](https://spacejobs.now/jobs/asrc-federal/senior-program-manager?utm_source=github&utm_medium=intl-list) | Suitland-Silver Hill, MD |  | Dec 21 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
 | **AST SpaceMobile** | [Lead Harness Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-harness-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 3 |
 | **ASRC Federal** | [Subcontracts Administrator](https://spacejobs.now/jobs/asrc-federal/subcontracts-administrator?utm_source=github&utm_medium=intl-list) | Greenbelt, MD |  | Dec 2 |
 | **Lockheed Martin** | [Aeronautical Engineer IV](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-iv?utm_source=github&utm_medium=intl-list) | Severn, MD | $118,000–$219,100/yr | Nov 25 |
+| **Lockheed Martin** | [Systems Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 10 more | $104,900–$243,500/yr | Nov 3 |
 | **AST SpaceMobile** | [Assoc Electrical Software Test Engr Part Time](https://spacejobs.now/jobs/ast-spacemobile/assoc-electrical-software-test-engr-part-time?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 29 |
 | **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $110,300–$309,900/yr | Oct 29 |
 | **AST SpaceMobile** | [Mechanisms Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Oct 27 |

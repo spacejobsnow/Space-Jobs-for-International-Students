@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "76 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "79 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**76 open at 15 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo. Updated 24 Dec 2026.**
+**79 open at 17 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Sierra Lobo. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,13 +13,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Maintenance Planner/Parts Coordinator](https://spacejobs.now/jobs/amazon-leo/maintenance-planner-parts-coordinator?utm_source=github&utm_medium=intl-list) | Kirkland, Washington |  | Dec 24 |
 | **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 23 |
 | **CACI** | [Senior Supply Chain Manager (Aerospace & Defense)](https://spacejobs.now/jobs/caci/senior-supply-chain-manager-aerospace-defense?utm_source=github&utm_medium=intl-list) | Danbury, CT | $98,800–$217,500/yr | Dec 22 |
 | **Space Dynamics Laboratory** | [Material Resource Planner](https://spacejobs.now/jobs/space-dynamics-laboratory/material-resource-planner?utm_source=github&utm_medium=intl-list) | North Logan, UT | $64,000–$105,000/yr | Dec 21 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
+| **Observable Space** | [Inventory Control Manager](https://spacejobs.now/jobs/observable-space/inventory-control-manager?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Dec 16 |
 | **Firefly Aerospace** | [Supplier Development Engineer – Turbomachinery](https://spacejobs.now/jobs/firefly-aerospace/supplier-development-engineer-turbomachinery?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Dec 16 |
-| **Amazon Leo** | [Maintenance Planner/Parts Coordinator](https://spacejobs.now/jobs/amazon-leo/maintenance-planner-parts-coordinator?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $96,000–$166,300/yr | Dec 16 |
 | **Lockheed Martin** | [Material Destruction Worker](https://spacejobs.now/jobs/lockheed-martin/material-destruction-worker?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $21.40–$34.87/hr | Dec 15 |
+| **Karman Space & Defense** | [Shipping & Receiving Clerk](https://spacejobs.now/jobs/karman-space-defense/shipping-receiving-clerk?utm_source=github&utm_medium=intl-list) | Santa Ana, California | $21–$26/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Traffic Administrator III](https://spacejobs.now/jobs/jpl/traffic-administrator-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $89,752–$113,256/yr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Dec 14 |
 | **Lockheed Martin** | [Shop Clerk A](https://spacejobs.now/jobs/lockheed-martin/shop-clerk-a?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $20.49–$33.97/hr | Dec 11 |
@@ -49,6 +51,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Transportation Inbound / Outbound Scheduling Supervisor](https://spacejobs.now/jobs/ast-spacemobile/transportation-inbound-outbound-scheduling-supervisor?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 16 |
 | **MMA Design** | [Procurement Specialist](https://spacejobs.now/jobs/mma-design/procurement-specialist?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $65,000–$85,000/yr | Nov 14 |
 | **Lockheed Martin** | [Facilities Projects Rep Stf - E4](https://spacejobs.now/jobs/lockheed-martin/facilities-projects-rep-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
+| **Karman Space & Defense** | [Inventory Control Clerk](https://spacejobs.now/jobs/karman-space-defense/inventory-control-clerk?utm_source=github&utm_medium=intl-list) | Huntington Beach, California | $22–$26/hr | Nov 11 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Purchase Card Coordinator](https://spacejobs.now/jobs/jpl/purchase-card-coordinator?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Nov 11 |
 | **AST SpaceMobile** | [Strategic Operations Manager (Expansion Strategy)](https://spacejobs.now/jobs/ast-spacemobile/strategic-operations-manager-expansion-strategy?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
 | **Sierra Lobo** | [Buyer II](https://spacejobs.now/jobs/sierra-lobo/buyer-ii?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |

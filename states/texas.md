@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "200 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "201 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**200 open at 8 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, Aerodyne Industries. Updated 24 Dec 2026.**
+**201 open at 8 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,6 +14,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
+| **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **Firefly Aerospace** | [Supplier Development Engineer – Turbomachinery](https://spacejobs.now/jobs/firefly-aerospace/supplier-development-engineer-turbomachinery?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Dec 16 |
@@ -101,8 +102,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Mechanisms Technician 2nd shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 1st shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-1st-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
 | **Firefly Aerospace** | [Technical Project Manager II-GSE](https://spacejobs.now/jobs/firefly-aerospace/technical-project-manager-ii-gse?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
-| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list) | Cedar Park, TX |  | Oct 20 |
+| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |

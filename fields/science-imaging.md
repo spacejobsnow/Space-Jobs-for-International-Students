@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "39 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, Lockheed Martin, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "45 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**39 open at 9 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, BAE Systems Space & Mission Systems, Lockheed Martin, PlanetiQ. Updated 24 Dec 2026.**
+**45 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,10 +13,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL |  | Dec 25 |
+| **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM |  | Dec 25 |
 | **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Dec 23 |
 | **PlanetiQ** | [Meteorological Data Scientist](https://spacejobs.now/jobs/planetiq/meteorological-data-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
-| **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 21 |
-| **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Artificial Intelligence and Machine Learning for Carbon Cycle Science](https://spacejobs.now/jobs/jpl/jpl-postdoc-artificial-intelligence-and-machine-learning-for-carbon-cycle-science?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Multistatic Radar Remote Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoc-multistatic-radar-remote-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: NASA Soil Moisture Retrieval Algorithms and Applications](https://spacejobs.now/jobs/jpl/jpl-postdoc-nasa-soil-moisture-retrieval-algorithms-and-applications?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |
@@ -25,9 +25,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Maturation of Millimeter Wave in-situ Sensing Systems](https://spacejobs.now/jobs/jpl/jpl-postdoc-maturation-of-millimeter-wave-in-situ-sensing-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 14 |
 | **Johns Hopkins APL** | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://spacejobs.now/jobs/johns-hopkins-apl/recent-phd-graduate-krimigis-postdoctoral-scholarship-program-in-the-solar-space-physics?utm_source=github&utm_medium=intl-list) | Laurel, MD | $85,300/yr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 8 |
+| **Smithsonian National Air and Space Museum** | [Astronomy Education Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/astronomy-education-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Decoding the Shapes of Tahiti's Pebbles, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-decoding-the-shapes-of-tahiti-s-pebbles-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Geologic Mapping of Titan's Impact Craters, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-geologic-mapping-of-titan-s-impact-craters-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Mars 2020 Rover Ground-Penetrating Radar, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-mars-2020-rover-ground-penetrating-radar-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Science Apps & Data Interaction Engineer III](https://spacejobs.now/jobs/jpl/science-apps-data-interaction-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,000–$182,416/yr | Nov 23 |
 | **National Radio Astronomy Observatory** | [Assistant Scientist/A](https://spacejobs.now/jobs/national-radio-astronomy-observatory/assistant-scientist-a?utm_source=github&utm_medium=intl-list) | Socorro, NM and 1 more |  | Nov 20 |
+| **Lawrence Livermore National Laboratory** | [Space Science Institute Undergraduate Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/space-science-institute-undergraduate-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Nov 20 |
+| **Lawrence Livermore National Laboratory** | [Space Science Institute Graduate Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/space-science-institute-graduate-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $6,752–$8,201/mo | Nov 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Cryogenic Instrumentation & Sensor Systems (mm-Wave / Infrared)](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-cryogenic-instrumentation-sensor-systems-mm-wave-infrared?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Nov 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Biodiversity Scientist](https://spacejobs.now/jobs/jpl/biodiversity-scientist?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $110,032–$139,672/yr | Nov 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc - Remote Sensing Data Analytics for Mapping and Modeling Forest Carbon Change and Vulnerability to Climate](https://spacejobs.now/jobs/jpl/jpl-postdoc-remote-sensing-data-analytics-for-mapping-and-modeling-forest-carbon-change?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Nov 11 |

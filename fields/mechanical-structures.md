@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "55 open mechanical, structures and thermal roles at US space companies (AST SpaceMobile, Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, MMA Design), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "59 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**55 open at 18 companies, most at AST SpaceMobile, Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, MMA Design. Updated 24 Dec 2026.**
+**59 open at 18 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Engineer IV](https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $159,952–$190,632/yr | Dec 24 |
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
+| **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $94,400–$198,200/yr | Dec 23 |
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
@@ -30,6 +33,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Observable Space** | [Mechanical Engineer - New Graduate 2027](https://spacejobs.now/jobs/observable-space/mechanical-engineer-new-graduate-2027?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Nov 12 |
 | **Observable Space** | [Mechanical Engineer - Lasercom](https://spacejobs.now/jobs/observable-space/mechanical-engineer-lasercom?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Nov 12 |
 | **Sierra Lobo** | [Mechanical Designer](https://spacejobs.now/jobs/sierra-lobo/mechanical-designer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 11 |
+| **Observable Space** | [Sr. Industrial Designer](https://spacejobs.now/jobs/observable-space/sr-industrial-designer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Nov 9 |
 | **Agile Space Industries** | [Senior Materials & Process Engineer I/II – Welding](https://spacejobs.now/jobs/agile-space-industries/senior-materials-process-engineer-i-ii-welding?utm_source=github&utm_medium=intl-list) | Durango, CO | $116,000–$192,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
 | **Sierra Lobo** | [Sr. Opto-Mechanical Engineer](https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 9 |

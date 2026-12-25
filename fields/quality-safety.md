@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "46 open quality and mission assurance roles at US space companies (AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "49 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**46 open at 15 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 24 Dec 2026.**
+**49 open at 16 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab, Viasat. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -31,6 +31,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **MMA Design** | [Quality Engineer](https://spacejobs.now/jobs/mma-design/quality-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $75,000–$125,000/yr | Nov 13 |
 | **Viasat** | [Quality Engineering Technician](https://spacejobs.now/jobs/viasat/quality-engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $24.28–$38.46/hr | Nov 12 |
 | **Lockheed Martin** | [Sr Supplier Quality Engineer (E3)](https://spacejobs.now/jobs/lockheed-martin/sr-supplier-quality-engineer-e3?utm_source=github&utm_medium=intl-list) | Courtland, AL | $85,300–$158,300/yr | Nov 12 |
+| **Karman Space & Defense** | [Environmental Health & Safety Manager](https://spacejobs.now/jobs/karman-space-defense/environmental-health-safety-manager?utm_source=github&utm_medium=intl-list) | Huntington Beach, California | $115,000–$145,000/yr | Nov 12 |
+| **Karman Space & Defense** | [Quality Inspector - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/quality-inspector-2nd-shift?utm_source=github&utm_medium=intl-list) | South El Monte, California | $21–$25/hr | Nov 11 |
 | **AST SpaceMobile** | [Director, Safety and Reliability](https://spacejobs.now/jobs/ast-spacemobile/director-safety-and-reliability?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 10 |
 | **Sierra Lobo** | [Metrology Technician C](https://spacejobs.now/jobs/sierra-lobo/metrology-technician-c?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
 | **Sierra Lobo** | [Safety & Training Specialist](https://spacejobs.now/jobs/sierra-lobo/safety-training-specialist?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |
@@ -52,6 +54,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Quality Inspector II, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 9 |
 | **Viasat** | [Product Quality Engineer](https://spacejobs.now/jobs/viasat/product-quality-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $64,500–$101,500/yr | May 28 |
 | **AST SpaceMobile** | [Metrology Technician (El Paso, TX → Midland, TX)](https://spacejobs.now/jobs/ast-spacemobile/metrology-technician-el-paso-tx-midland-tx?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Apr 26 |
+| **Amazon Leo** | [Sr. HW Reliability Engineer, Leo, Product Integrity, Hardware Reliability, Product Integrity](https://spacejobs.now/jobs/amazon-leo/sr-hw-reliability-engineer-leo-product-integrity-hardware-reliability-product-integrity?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Feb 12 |
 | **AST SpaceMobile** | [Associate Flight Assurance Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-flight-assurance-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 24 |
 | **AST SpaceMobile** | [Quality Engineer - CIC](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-cic?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |
 | **AST SpaceMobile** | [Quality Engineer – Thruster and Electric Propulsion Production Line](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-thruster-and-electric-propulsion-production-line?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |

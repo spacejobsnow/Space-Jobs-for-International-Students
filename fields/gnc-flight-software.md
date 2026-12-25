@@ -5,7 +5,7 @@ description: "40 open flight software and gnc roles at US space companies (E-Spa
 
 # Flight software and GNC space jobs open to international students (US)
 
-**40 open at 12 companies, most at E-Space, NASA Jet Propulsion Laboratory (JPL), Loft Orbital, Amazon Leo, Observable Space. Updated 24 Dec 2026.**
+**40 open at 12 companies, most at E-Space, NASA Jet Propulsion Laboratory (JPL), Loft Orbital, Amazon Leo, Observable Space. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

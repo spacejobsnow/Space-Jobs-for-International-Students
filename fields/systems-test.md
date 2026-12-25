@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "86 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "87 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**86 open at 20 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL). Updated 24 Dec 2026.**
+**87 open at 20 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -49,6 +49,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **The Exploration Company** | [Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Nov 7 |
 | **Iridium** | [Test Engineer III](https://spacejobs.now/jobs/iridium/test-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 5 |
 | **Lockheed Martin** | [Systems Engineer Sr Stf - Level 5](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $145,100–$269,500/yr | Nov 3 |
+| **Lockheed Martin** | [Systems Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 10 more | $104,900–$243,500/yr | Nov 3 |
 | **Amazon Leo** | [Senior Manufacturing Test Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/senior-manufacturing-test-engineer-amazon-leo-oisl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Nov 2 |
 | **CACI** | [Environmental Systems Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/environmental-systems-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=intl-list) | Orlando, FL | $71,500–$150,200/yr | Oct 30 |
 | **AST SpaceMobile** | [Sr. Principal Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/sr-principal-device-validation-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 30 |

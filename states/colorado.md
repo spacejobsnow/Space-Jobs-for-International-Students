@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "136 open space roles in Colorado (Lockheed Martin, Loft Orbital, Agile Space Industries, BAE Systems Space & Mission Systems, MMA Design), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "127 open space roles in Colorado (Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**136 open at 10 companies, most at Lockheed Martin, Loft Orbital, Agile Space Industries, BAE Systems Space & Mission Systems, MMA Design. Updated 24 Dec 2026.**
+**127 open at 9 companies, most at Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,19 +13,20 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
+| **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **PlanetiQ** | [Software Engineer, Weather Forecast Verification](https://spacejobs.now/jobs/planetiq/software-engineer-weather-forecast-verification?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
 | **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Dec 23 |
 | **PlanetiQ** | [Meteorological Data Scientist](https://spacejobs.now/jobs/planetiq/meteorological-data-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
-| **BAE Systems Space & Mission Systems** | [Technician III – Electronic Product Fabrication and Assembly](https://spacejobs.now/jobs/bae-systems-space/technician-iii-electronic-product-fabrication-and-assembly?utm_source=github&utm_medium=intl-list) | Westminster, CO | $57,319–$91,710/yr | Dec 22 |
+| **Lockheed Martin** | [Administrative Assistant Sr - N3](https://spacejobs.now/jobs/lockheed-martin/administrative-assistant-sr-n3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $56,600–$105,000/yr | Dec 23 |
+| **Lockheed Martin** | [Contracts Management - E2](https://spacejobs.now/jobs/lockheed-martin/contracts-management-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $67,400–$125,200/yr | Dec 23 |
+| **Lockheed Martin** | [Contracts Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/contracts-management-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $81,500–$151,300/yr | Dec 22 |
+| **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Agile Space Industries** | [AI Integrations and Automations Engineer](https://spacejobs.now/jobs/agile-space-industries/ai-integrations-and-automations-engineer?utm_source=github&utm_medium=intl-list) | Durango, CO | $124,000–$170,000/yr | Dec 21 |
 | **Loft Orbital** | [Backend Engineer - Execution & Insights](https://spacejobs.now/jobs/loft-orbital/backend-engineer-execution-insights?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Dec 21 |
 | **Agile Space Industries** | [Senior Quality Engineer II](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $130,000–$165,000/yr | Dec 21 |
-| **BAE Systems Space & Mission Systems** | [Data Science Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/data-science-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 21 |
-| **BAE Systems Space & Mission Systems** | [Payloads Systems Intern, Summer 2027](https://spacejobs.now/jobs/bae-systems-space/payloads-systems-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $26.50–$35.75/hr | Dec 18 |
-| **BAE Systems Space & Mission Systems** | [Principal Inventory Accountant](https://spacejobs.now/jobs/bae-systems-space/principal-inventory-accountant?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $101,398–$172,377/yr | Dec 18 |
 | **Voyager Technologies** | [Propulsion Engineering Manager (Hall Thrusters)](https://spacejobs.now/jobs/voyager/propulsion-engineering-manager-hall-thrusters?utm_source=github&utm_medium=intl-list) | Littleton, CO | $180,000–$195,000/yr | Dec 18 |
 | **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 17 |
-| **Lockheed Martin** | [Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO and 9 more | $104,900–$219,100/yr | Dec 17 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Dec 17 |
 | **Lockheed Martin** | [Manufacturing Support Team Member - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-e2?utm_source=github&utm_medium=intl-list) | Courtland, AL and 3 more | $59,900–$125,200/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
@@ -42,11 +43,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
 | **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
 | **Lockheed Martin** | [Program Management Staff](https://spacejobs.now/jobs/lockheed-martin/program-management-staff?utm_source=github&utm_medium=intl-list) | Louisville, CO | $135,700–$251,900/yr | Dec 11 |
-| **Lockheed Martin** | [College Student - Non-Technical - N3](https://spacejobs.now/jobs/lockheed-martin/college-student-non-technical-n3?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $22.66–$35.19/hr | Dec 11 |
 | **Lockheed Martin** | [Facility Operations Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facility-operations-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $81,500–$151,300/yr | Dec 10 |
 | **Lockheed Martin** | [Subcontract Administration](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $67,400–$125,200/yr | Dec 10 |
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | Dec 10 |
-| **BAE Systems Space & Mission Systems** | [Senior Engineer – Spacecraft Power Systems- $12.5K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-engineer-spacecraft-power-systems-12-5k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Boulder, CO | $95,106–$161,680/yr | Dec 9 |
 | **Lockheed Martin** | [Project Engineer - Lab Manager](https://spacejobs.now/jobs/lockheed-martin/project-engineer-lab-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $65,500–$121,700/yr | Dec 9 |
 | **Agile Space Industries** | [Senior Project Manager](https://spacejobs.now/jobs/agile-space-industries/senior-project-manager?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$200,000/yr | Dec 7 |
 | **Lockheed Martin** | [Program Management Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/program-management-mgr-l5?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Dec 7 |
@@ -54,7 +53,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Work-in-progress (WIP) Coordinator I](https://spacejobs.now/jobs/agile-space-industries/work-in-progress-wip-coordinator-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $19–$24/hr | Dec 4 |
 | **Agile Space Industries** | [Senior Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-manufacturing-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $90,000–$132,000/yr | Dec 4 |
 | **MMA Design** | [Principal Mechanical Engineer (IV)](https://spacejobs.now/jobs/mma-design/principal-mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $105,000–$207,000/yr | Dec 3 |
-| **BAE Systems Space & Mission Systems** | [Program Controls Analyst Principal](https://spacejobs.now/jobs/bae-systems-space/program-controls-analyst-principal?utm_source=github&utm_medium=intl-list) | Boulder, CO | $101,398–$172,377/yr | Dec 3 |
 | **Lockheed Martin** | [Director, Deputy Orion Program Manager](https://spacejobs.now/jobs/lockheed-martin/director-deputy-orion-program-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $195,000–$350,000/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
 | **Lockheed Martin** | [Contracts Management Stf (Top Secret Clearnce Required)](https://spacejobs.now/jobs/lockheed-martin/contracts-management-stf-top-secret-clearnce-required?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $100,200–$186,200/yr | Dec 2 |
@@ -73,9 +71,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [IT Platform Engineer](https://spacejobs.now/jobs/loft-orbital/it-platform-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $108,000–$162,000/yr | Nov 13 |
 | **MMA Design** | [Quality Engineer](https://spacejobs.now/jobs/mma-design/quality-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $75,000–$125,000/yr | Nov 13 |
 | **MMA Design** | [Business Administrator/Analyst](https://spacejobs.now/jobs/mma-design/business-administrator-analyst?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $85,000–$130,000/yr | Nov 13 |
+| **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Nov 13 |
 | **Lockheed Martin** | [Facilities Projects Rep Stf - E4](https://spacejobs.now/jobs/lockheed-martin/facilities-projects-rep-stf-e4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
 | **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
-| **BAE Systems Space & Mission Systems** | [Technician III - Development Technician](https://spacejobs.now/jobs/bae-systems-space/technician-iii-development-technician?utm_source=github&utm_medium=intl-list) | Westminster, CO | $57,319–$91,710/yr | Nov 11 |
 | **Lockheed Martin** | [Contracts Management Asc - E1](https://spacejobs.now/jobs/lockheed-martin/contracts-management-asc-e1?utm_source=github&utm_medium=intl-list) | Littleton, CO | $55,700–$103,400/yr | Nov 10 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | Nov 10 |
 | **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
@@ -94,22 +92,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Technical Trainer](https://spacejobs.now/jobs/lockheed-martin/technical-trainer?utm_source=github&utm_medium=intl-list) | MS and 3 more | $59,900–$139,100/yr | Nov 3 |
 | **Loft Orbital** | [Senior Software Engineer - Test Infrastructure](https://spacejobs.now/jobs/loft-orbital/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more |  | Nov 3 |
 | **Loft Orbital** | [Embedded Software Engineer](https://spacejobs.now/jobs/loft-orbital/embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Nov 3 |
+| **Lockheed Martin** | [Systems Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 10 more | $104,900–$243,500/yr | Nov 3 |
 | **Lockheed Martin** | [Procurement Planning & Control Stf - E4](https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-stf-e4?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $100,200–$186,200/yr | Oct 31 |
 | **Lockheed Martin** | [Circuit Design Engineer III - CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $91,200–$204,900/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Prototype Machinist](https://spacejobs.now/jobs/bae-systems-space/prototype-machinist?utm_source=github&utm_medium=intl-list) | Boulder, CO | $66,017–$105,628/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Technician IV - Metrology](https://spacejobs.now/jobs/bae-systems-space/technician-iv-metrology?utm_source=github&utm_medium=intl-list) | Westminster, CO | $66,017–$105,628/yr | Oct 30 |
 | **Lockheed Martin** | [Engineering Aide Sr - N2](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-sr-n2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $54,200–$100,600/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Machinist IV – Prototype](https://spacejobs.now/jobs/bae-systems-space/machinist-iv-prototype?utm_source=github&utm_medium=intl-list) | Boulder, CO | $66,017–$105,628/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Program Controls Analyst Senior Principal](https://spacejobs.now/jobs/bae-systems-space/program-controls-analyst-senior-principal?utm_source=github&utm_medium=intl-list) | Boulder, CO | $118,747–$201,870/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Senior Principal FPGA Verification Engineer - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-fpga-verification-engineer-30k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, CO | $132,962–$226,035/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Machinist IV – Prototype DMG CMX Mills](https://spacejobs.now/jobs/bae-systems-space/machinist-iv-prototype-dmg-cmx-mills?utm_source=github&utm_medium=intl-list) | Boulder, CO | $66,017–$105,628/yr | Oct 30 |
-| **BAE Systems Space & Mission Systems** | [Machinist V – Prototype DMG DMU Mills](https://spacejobs.now/jobs/bae-systems-space/machinist-v-prototype-dmg-dmu-mills?utm_source=github&utm_medium=intl-list) | Boulder, CO | $75,998–$121,597/yr | Oct 30 |
 | **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $110,300–$309,900/yr | Oct 29 |
 | **Lockheed Martin** | [Inspector Asc](https://spacejobs.now/jobs/lockheed-martin/inspector-asc?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $21.32–$42.33/hr | Oct 28 |
 | **Loft Orbital** | [Test Technician](https://spacejobs.now/jobs/loft-orbital/test-technician?utm_source=github&utm_medium=intl-list) | Golden, CO | $68,000–$95,000/yr | Oct 27 |
 | **Loft Orbital** | [Test Engineer](https://spacejobs.now/jobs/loft-orbital/test-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$155,000/yr | Oct 27 |
 | **Lockheed Martin** | [Manufacturing Support Team Member/MRP - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-mrp-level-2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $67,400–$125,200/yr | Oct 22 |
-| **BAE Systems Space & Mission Systems** | [Project Engineer II – FPGA Lead & Design Engineer - $20K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-fpga-lead-design-engineer-20k-sign-on-bonus?utm_source=github&utm_medium=intl-list) | Westminster, Colorado | $132,962–$226,035/yr | Oct 22 |
 | **Lockheed Martin** | [Control Account Manager-Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/control-account-manager-project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Englewood, CO | $118,000–$219,100/yr | Oct 20 |
 | **Lockheed Martin** | [Electro-Optical Systems Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-optical-systems-engineer-senior?utm_source=github&utm_medium=intl-list) | Louisville, CO | $110,300–$204,900/yr | Oct 20 |
 | **Lockheed Martin** | [Software Integration/DevSecOps Engineer](https://spacejobs.now/jobs/lockheed-martin/software-integration-devsecops-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,300–$204,900/yr | Oct 19 |

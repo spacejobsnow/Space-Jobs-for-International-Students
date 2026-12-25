@@ -5,7 +5,7 @@ description: "16 open space roles in Arizona (Viasat, Solestial, Iridium, Comtec
 
 # Space jobs in Arizona open to international students
 
-**16 open at 4 companies, most at Viasat, Solestial, Iridium, Comtech. Updated 24 Dec 2026.**
+**16 open at 4 companies, most at Viasat, Solestial, Iridium, Comtech. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Dec 16 |
+| **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Dec 16 |
 | **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Dec 15 |
 | **Viasat** | [Engineering Technician](https://spacejobs.now/jobs/viasat/engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $23.80–$50.96/hr | Dec 7 |
 | **Iridium** | [Software Engineer II](https://spacejobs.now/jobs/iridium/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ and 1 more | $83,000–$105,000/yr | Nov 25 |
@@ -24,8 +24,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Director, Strategy and Integration, Space Infrastructure](https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 30 |
 | **Viasat** | [Senior Director, LEO Programs](https://spacejobs.now/jobs/viasat/senior-director-leo-programs?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $225,500–$356,500/yr | Oct 26 |
 | **Viasat** | [Senior Staff Satellite Assembly, Integration, and Test (AI&T) Lead](https://spacejobs.now/jobs/viasat/senior-staff-satellite-assembly-integration-and-test-ai-t-lead?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 22 |
-| **Solestial** | [PECVD/ PVD Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/pecvd-pvd-process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Oct 22 |
-| **Solestial** | [Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Oct 14 |
-| **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | United States and 1 more |  | Aug 21 |
+| **Solestial** | [PECVD/ PVD Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/pecvd-pvd-process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Oct 22 |
+| **Solestial** | [Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Oct 14 |
+| **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Aug 21 |
 | **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |
 | **Viasat** | [Engineer – Test Data Architecture](https://spacejobs.now/jobs/viasat/engineer-test-data-architecture?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $141,500–$224,000/yr | Jul 21 |

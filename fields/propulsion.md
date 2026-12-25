@@ -5,7 +5,7 @@ description: "6 open propulsion roles at US space companies (Lockheed Martin, Ag
 
 # Propulsion space jobs open to international students (US)
 
-**6 open at 3 companies, most at Lockheed Martin, Agile Space Industries, Voyager Technologies. Updated 24 Dec 2026.**
+**6 open at 3 companies, most at Lockheed Martin, Agile Space Industries, Voyager Technologies. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
