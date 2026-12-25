@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "45 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "45 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**45 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 25 Dec 2026.**
+**45 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, PlanetiQ. Updated 25 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
