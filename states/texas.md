@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "201 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "199 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**201 open at 8 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, Aerodyne Industries. Updated 25 Dec 2026.**
+**199 open at 8 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -22,7 +22,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [OISL Manufacturing Engineer](https://spacejobs.now/jobs/e-space/oisl-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [GNC Manufacturing Engineer](https://spacejobs.now/jobs/e-space/gnc-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
-| **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [Employment Counsel](https://spacejobs.now/jobs/e-space/employment-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
@@ -42,7 +41,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [RAN Principal Engineer (Non-Terrestrial Networks)](https://spacejobs.now/jobs/ast-spacemobile/ran-principal-engineer-non-terrestrial-networks?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 30 |
 | **AST SpaceMobile** | [Senior Wireless LAB Engineer (Non-Terrestrial Networks)](https://spacejobs.now/jobs/ast-spacemobile/senior-wireless-lab-engineer-non-terrestrial-networks?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 30 |
 | **E-Space** | [Environmental and Safety Coordinator](https://spacejobs.now/jobs/e-space/environmental-and-safety-coordinator?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 25 |
-| **Aerodyne Industries** | [Buyer - COSMOS 0033-027](https://spacejobs.now/jobs/aerodyne-industries/buyer-cosmos-0033-027?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$74,693/yr | Nov 25 |
 | **AST SpaceMobile** | [Contract Manager](https://spacejobs.now/jobs/ast-spacemobile/contract-manager?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 24 |
 | **AST SpaceMobile** | [Production Control Associate, 1st Shift, Site 2 (BSAT, CSAT, PLM, Bldgs 8/9/10/12)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-1st-shift-site-2-bsat-csat-plm-bldgs-8-9-10-12?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Nov 24 |
 | **AST SpaceMobile** | [Process Engineer - Service Assurance](https://spacejobs.now/jobs/ast-spacemobile/process-engineer-service-assurance?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 24 |

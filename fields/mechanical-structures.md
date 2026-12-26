@@ -5,7 +5,7 @@ description: "59 open mechanical, structures and thermal roles at US space compa
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**59 open at 18 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin. Updated 25 Dec 2026.**
+**59 open at 18 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

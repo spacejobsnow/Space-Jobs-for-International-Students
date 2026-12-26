@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "jobs": [
   {
    "company": "University of Florida",
@@ -10,7 +10,7 @@
    "states": [
     "FL"
    ],
-   "pay": null,
+   "pay": "$6,000 for 10 weeks",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt",
@@ -26,7 +26,7 @@
    "states": [
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 16 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -42,13 +42,29 @@
    "states": [
     "NM"
    ],
-   "pay": null,
+   "pay": "$15,000 for the summer",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt"
    ],
    "posted": "2026-12-25",
    "url": "https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Center for Astrophysics, Harvard & Smithsonian",
+   "title": "AI and Astrophysics Research Intern, Summer 2027",
+   "location": "Cambridge, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": null,
+   "field": "science-imaging",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/center-for-astrophysics/ai-and-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -165,8 +181,8 @@
    "states": [
     "CO",
     "CA",
-    "FL",
     "AL",
+    "FL",
     "PA"
    ],
    "pay": "$85,300\u2013$198,000/yr",
@@ -1641,22 +1657,6 @@
    "url": "https://spacejobs.now/jobs/e-space/people-operations-support-specialist-us-payroll-benefits?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer - EMI/EMC",
-   "location": "Highlands Ranch, CO and 1 more",
-   "states": [
-    "CO",
-    "TX"
-   ],
-   "pay": "$88,100\u2013$163,700/yr",
-   "field": "systems-test",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-15",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Iridium",
    "title": "Partner Account Specialist II",
    "location": "Tempe, AZ",
@@ -2708,22 +2708,6 @@
    "url": "https://spacejobs.now/jobs/planet/employment-counsel?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer (System Safety) - Intern",
-   "location": "King of Prussia, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$22.66\u2013$31.67/hr",
-   "field": "quality-safety",
-   "tags": [
-    "f-1-opt-cpt",
-    "internships"
-   ],
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-system-safety-intern?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Sierra Lobo",
    "title": "Civil Engineer",
    "location": "Las Cruces, NM",
@@ -3727,7 +3711,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "business-programs",
    "tags": [
     "f-1-opt-cpt",
@@ -3743,7 +3727,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "ground-software",
    "tags": [
     "f-1-opt-cpt",
@@ -3759,7 +3743,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt",
@@ -3775,7 +3759,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt",
@@ -3791,7 +3775,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt",
@@ -3807,7 +3791,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "science-imaging",
    "tags": [
     "f-1-opt-cpt",
@@ -3823,7 +3807,7 @@
    "states": [
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3840,7 +3824,7 @@
     "DC",
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3857,7 +3841,7 @@
     "DC",
     "VA"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3873,7 +3857,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3889,7 +3873,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3905,7 +3889,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3921,7 +3905,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3937,7 +3921,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3953,7 +3937,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3969,7 +3953,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -3985,7 +3969,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4001,7 +3985,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4017,7 +4001,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4033,7 +4017,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4049,7 +4033,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4065,7 +4049,7 @@
    "states": [
     "DC"
    ],
-   "pay": null,
+   "pay": "$8,000 for 10 weeks",
    "field": "other",
    "tags": [
     "f-1-opt-cpt",
@@ -4405,21 +4389,6 @@
    "url": "https://spacejobs.now/jobs/e-space/environmental-and-safety-coordinator?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Aerodyne Industries",
-   "title": "Buyer - COSMOS 0033-027",
-   "location": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$64,950\u2013$74,693/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/buyer-cosmos-0033-027?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Sierra Lobo",
    "title": "Journeyman Electronics Technician II",
    "location": "Cleveland, OH",
@@ -4554,6 +4523,21 @@
    ],
    "posted": "2026-11-24",
    "url": "https://spacejobs.now/jobs/viasat/senior-director-engineering-platform-services?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Stf - Level 4",
+   "location": "Fairfax, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$135,700\u2013$251,900/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -7373,6 +7357,21 @@
    "url": "https://spacejobs.now/jobs/caci/spatial-metrology-engineer-cmm?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Cyber Systems Security Engineering Sr Stf - E5",
+   "location": "Littleton, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$166,900\u2013$309,900/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-04",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-stf-e5?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "AST SpaceMobile",
    "title": "Incident Management",
    "location": "Dallas, Texas",
@@ -8541,21 +8540,6 @@
   },
   {
    "company": "Viasat",
-   "title": "Software Engineer - Access Edge Terminal Software",
-   "location": "Duluth, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$117,000\u2013$185,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
    "title": "Senior Full Stack Software Engineer",
    "location": "Boston, MA",
    "states": [
@@ -8568,6 +8552,21 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Software Engineer - Access Edge Terminal Software",
+   "location": "Duluth, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$117,000\u2013$185,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -10000,23 +9999,6 @@
    ],
    "posted": "2026-10-14",
    "url": "https://spacejobs.now/jobs/redwire/information-systems-security-officer-isso-lead-littleton-co?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Procurement Planning & Control - E2",
-   "location": "Huntsville, AL and 2 more",
-   "states": [
-    "AL",
-    "CO",
-    "PA"
-   ],
-   "pay": "$67,400\u2013$125,200/yr",
-   "field": "supply-chain-facilities",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-e2?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",

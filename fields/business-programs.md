@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "200 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "200 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**200 open at 40 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile. Updated 25 Dec 2026.**
+**200 open at 40 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -78,7 +78,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [Subcontracts Administrator](https://spacejobs.now/jobs/asrc-federal/subcontracts-administrator?utm_source=github&utm_medium=intl-list) | Greenbelt, MD |  | Dec 2 |
 | **Skylo** | [Customer Success Lead - Devices](https://spacejobs.now/jobs/skylo/customer-success-lead-devices?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $187,000–$200,000/yr | Dec 2 |
 | **Amazon Leo** | [Senior Program Manager, Emergency Services, Leo Global Customer Operations, Leo Global Customer Operations](https://spacejobs.now/jobs/amazon-leo/senior-program-manager-emergency-services-leo-global-customer-operations-leo-global?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $115,600–$160,000/yr | Dec 2 |
-| **Smithsonian National Air and Space Museum** | [Publications and Marketing Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/publications-and-marketing-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Publications and Marketing Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/publications-and-marketing-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
 | **Skylo** | [Corporate Export & Defense Compliance Manager](https://spacejobs.now/jobs/skylo/corporate-export-defense-compliance-manager?utm_source=github&utm_medium=intl-list) | Remote (United States) | $165,000–$185,000/yr | Nov 30 |
 | **Astrolab** | [Head of Government Affairs](https://spacejobs.now/jobs/astrolab/head-of-government-affairs?utm_source=github&utm_medium=intl-list) | Washington, DC | $160,000–$200,000/yr | Nov 26 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Schedule Analyst IV](https://spacejobs.now/jobs/jpl/project-schedule-analyst-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $131,456–$159,432/yr | Nov 25 |

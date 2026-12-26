@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "127 open space roles in Colorado (Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "126 open space roles in Colorado (Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**127 open at 9 companies, most at Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ. Updated 25 Dec 2026.**
+**126 open at 9 companies, most at Lockheed Martin, Loft Orbital, Agile Space Industries, MMA Design, PlanetiQ. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -35,7 +35,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Courtland, AL and 6 more | $80,200–$186,200/yr | Dec 16 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
-| **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |
 | **Agile Space Industries** | [Senior Additive Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $120,000–$144,000/yr | Dec 14 |
 | **Agile Space Industries** | [Program Manager - Biprops](https://spacejobs.now/jobs/agile-space-industries/program-manager-biprops?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $160,000–$220,000/yr | Dec 14 |
 | **Agile Space Industries** | [Program Manager - Systems](https://spacejobs.now/jobs/agile-space-industries/program-manager-systems?utm_source=github&utm_medium=intl-list) | Denver, CO | $160,000–$220,000/yr | Dec 14 |
@@ -88,6 +87,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Integrated Program Planner - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sda-programs?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $74,900–$139,100/yr | Nov 5 |
 | **Lockheed Martin** | [Integrated Program Planner Sr - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sr-sda-programs?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $81,500–$151,300/yr | Nov 5 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-sda-programs?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $55,700–$103,400/yr | Nov 5 |
+| **Lockheed Martin** | [Cyber Systems Security Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-stf-e5?utm_source=github&utm_medium=intl-list) | Littleton, CO | $166,900–$309,900/yr | Nov 4 |
 | **Loft Orbital** | [Flight Dynamics Software Engineer](https://spacejobs.now/jobs/loft-orbital/flight-dynamics-software-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 2 more |  | Nov 4 |
 | **Lockheed Martin** | [Technical Trainer](https://spacejobs.now/jobs/lockheed-martin/technical-trainer?utm_source=github&utm_medium=intl-list) | MS and 3 more | $59,900–$139,100/yr | Nov 3 |
 | **Loft Orbital** | [Senior Software Engineer - Test Infrastructure](https://spacejobs.now/jobs/loft-orbital/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more |  | Nov 3 |
@@ -107,7 +107,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | Oct 16 |
 | **Lockheed Martin** | [Electronics Engineer 5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-5?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 3 more | $116,100–$215,700/yr | Oct 14 |
 | **Redwire** | [Information Systems Security Officer (ISSO) Lead - Littleton, CO](https://spacejobs.now/jobs/redwire/information-systems-security-officer-isso-lead-littleton-co?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$175,000/yr | Oct 14 |
-| **Lockheed Martin** | [Procurement Planning & Control - E2](https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-e2?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $67,400–$125,200/yr | Oct 14 |
 | **Loft Orbital** | [Information Systems Data Engineer](https://spacejobs.now/jobs/loft-orbital/information-systems-data-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $90,000–$130,000/yr | Oct 9 |
 | **Loft Orbital** | [Technical Recruiter – Hardware](https://spacejobs.now/jobs/loft-orbital/technical-recruiter-hardware?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $120,000–$150,000/yr | Oct 9 |
 | **Lockheed Martin** | [Manufacturing Support Team Member / Buy Part Planner - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-buy-part-planner-level-1?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $55,700–$103,400/yr | Oct 1 |

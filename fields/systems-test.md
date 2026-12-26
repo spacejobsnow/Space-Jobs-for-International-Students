@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "87 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "86 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**87 open at 20 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 25 Dec 2026.**
+**86 open at 20 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -14,7 +14,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
-| **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III (Support Equipment Hardware)](https://spacejobs.now/jobs/jpl/systems-engineer-iii-support-equipment-hardware?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
 | **Lockheed Martin** | [Systems Architect Staff](https://spacejobs.now/jobs/lockheed-martin/systems-architect-staff?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $120,600–$224,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more | $87,000–$121,000/yr | Dec 11 |

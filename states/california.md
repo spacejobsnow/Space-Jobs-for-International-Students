@@ -5,7 +5,7 @@ description: "364 open space roles in California (NASA Jet Propulsion Laboratory
 
 # Space jobs in California open to international students
 
-**364 open at 22 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Observable Space, Lockheed Martin. Updated 25 Dec 2026.**
+**364 open at 22 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Observable Space, Lockheed Martin. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

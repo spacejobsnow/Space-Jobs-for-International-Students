@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "49 open quality and mission assurance roles at US space companies (AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "48 open quality and mission assurance roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**49 open at 16 companies, most at AST SpaceMobile, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab, Viasat. Updated 25 Dec 2026.**
+**48 open at 16 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab, Viasat. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -22,7 +22,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
 | **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
-| **Lockheed Martin** | [Systems Engineer (System Safety) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-system-safety-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 8 |
 | **Lockheed Martin** | [Insp Mechanical Mfg Sr](https://spacejobs.now/jobs/lockheed-martin/insp-mechanical-mfg-sr?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $30.93–$58.42/hr | Dec 3 |
 | **E-Space** | [Environmental and Safety Coordinator](https://spacejobs.now/jobs/e-space/environmental-and-safety-coordinator?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 25 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Hardware Quality Assurance Engineer IV](https://spacejobs.now/jobs/jpl/hardware-quality-assurance-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $146,640–$175,552/yr | Nov 20 |

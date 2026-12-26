@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "68 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "69 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**68 open at 14 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 25 Dec 2026.**
+**69 open at 14 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Smithsonian National Air and Space Museum** | [School Programs Intern, Spring 2027](https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 25 |
+| **Smithsonian National Air and Space Museum** | [School Programs Intern, Spring 2027](https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $8,000 for 16 weeks | Dec 25 |
 | **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Trinzic** | [Engineering Technician II](https://spacejobs.now/jobs/trinzic/engineering-technician-ii?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 21 |
@@ -38,12 +38,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $17–$22/hr | Dec 4 |
 | **Iridium** | [IT Services Specialist II](https://spacejobs.now/jobs/iridium/it-services-specialist-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $70,000–$95,000/yr | Dec 2 |
 | **Amazon Leo** | [Senior Program Manager, Emergency Services, Leo Global Customer Operations, Leo Global Customer Operations](https://spacejobs.now/jobs/amazon-leo/senior-program-manager-emergency-services-leo-global-customer-operations-leo-global?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $115,600–$160,000/yr | Dec 2 |
-| **Smithsonian National Air and Space Museum** | [Aviation Explorers Camp Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/aviation-explorers-camp-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Interpretive Resources Intern (Museum Tours), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/interpretive-resources-intern-museum-tours-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Teacher Innovator Institute Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teacher-innovator-institute-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Aviation Explorers Camp Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/aviation-explorers-camp-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Interpretive Resources Intern (Museum Tours), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/interpretive-resources-intern-museum-tours-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Teacher Innovator Institute Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teacher-innovator-institute-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more | $8,000 for 10 weeks | Dec 1 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
 | **Iridium** | [Software Engineer II](https://spacejobs.now/jobs/iridium/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ and 1 more | $83,000–$105,000/yr | Nov 25 |
 | **Amazon Leo** | [Programmatic Risk Manager III](https://spacejobs.now/jobs/amazon-leo/programmatic-risk-manager-iii?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $121,200–$163,900/yr | Nov 25 |
+| **Lockheed Martin** | [Software Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $135,700–$251,900/yr | Nov 24 |
 | **Iridium** | [Sales Engineer III](https://spacejobs.now/jobs/iridium/sales-engineer-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Nov 24 |
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $138,466–$182,416/yr | Nov 20 |
 | **National Radio Astronomy Observatory** | [Administrative Assistant II](https://spacejobs.now/jobs/national-radio-astronomy-observatory/administrative-assistant-ii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA |  | Nov 20 |

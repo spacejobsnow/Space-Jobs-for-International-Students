@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "95 open software and it roles at US space companies (Viasat, Lockheed Martin, Amazon Leo, Loft Orbital, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "97 open software and it roles at US space companies (Lockheed Martin, Viasat, AST SpaceMobile, Loft Orbital, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**95 open at 20 companies, most at Viasat, Lockheed Martin, Amazon Leo, Loft Orbital, AST SpaceMobile. Updated 25 Dec 2026.**
+**97 open at 20 companies, most at Lockheed Martin, Viasat, AST SpaceMobile, Loft Orbital, Amazon Leo. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,11 +39,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [IT Services Specialist II](https://spacejobs.now/jobs/iridium/it-services-specialist-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $70,000–$95,000/yr | Dec 2 |
 | **AST SpaceMobile** | [Manager, Network Engineering](https://spacejobs.now/jobs/ast-spacemobile/manager-network-engineering?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 1 |
 | **Planet** | [Staff Software Engineer, Cloud Systems](https://spacejobs.now/jobs/planet/staff-software-engineer-cloud-systems?utm_source=github&utm_medium=intl-list) | Remote (United States) | $193,700–$242,100/yr | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Digital (Web) Content Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-web-content-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Digital (Web) Content Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-web-content-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Enterprise Applications Software Engineer III - Alfresco Administrator](https://spacejobs.now/jobs/jpl/enterprise-applications-software-engineer-iii-alfresco-administrator?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $132,184–$169,832/yr | Dec 1 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-for-government?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 1 |
 | **Iridium** | [Software Engineer II](https://spacejobs.now/jobs/iridium/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ and 1 more | $83,000–$105,000/yr | Nov 25 |
 | **Viasat** | [Senior Director - Engineering Platform & Services](https://spacejobs.now/jobs/viasat/senior-director-engineering-platform-services?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $247,500–$391,000/yr | Nov 24 |
+| **Lockheed Martin** | [Software Engineer Stf - Level 4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-level-4?utm_source=github&utm_medium=intl-list) | Fairfax, VA | $135,700–$251,900/yr | Nov 24 |
 | **Viasat** | [Sr EBS Developer – Integrations and Reports](https://spacejobs.now/jobs/viasat/sr-ebs-developer-integrations-and-reports?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Viasat** | [SR EBS DEVELOPER – Code and Triggers](https://spacejobs.now/jobs/viasat/sr-ebs-developer-code-and-triggers?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Loft Orbital** | [Backend Engineer - Mission Experiences](https://spacejobs.now/jobs/loft-orbital/backend-engineer-mission-experiences?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 2 more |  | Nov 24 |
@@ -57,6 +58,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Software Engineering Intern - Summer 2027](https://spacejobs.now/jobs/lockheed-martin/software-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Nov 13 |
 | **Astrolab** | [Sr. Dev Ops Engineer](https://spacejobs.now/jobs/astrolab/sr-dev-ops-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA and 1 more | $155,000–$195,000/yr | Nov 11 |
 | **Loft Orbital** | [Backend Software Engineer - Mission Planning Strategy](https://spacejobs.now/jobs/loft-orbital/backend-software-engineer-mission-planning-strategy?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $150,000–$195,000/yr | Nov 9 |
+| **Lockheed Martin** | [Cyber Systems Security Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-stf-e5?utm_source=github&utm_medium=intl-list) | Littleton, CO | $166,900–$309,900/yr | Nov 4 |
 | **Loft Orbital** | [Senior Software Engineer - Test Infrastructure](https://spacejobs.now/jobs/loft-orbital/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more |  | Nov 3 |
 | **Lockheed Martin** | [Software Engineer - Level 2 (Top Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-level-2-top-secret?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $91,200–$169,400/yr | Nov 3 |
 | **Lockheed Martin** | [Software Engineer Sr - Level 3 (TopSecret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-level-3-topsecret?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 3 |
@@ -66,8 +68,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Systems Administrator III](https://spacejobs.now/jobs/iridium/network-systems-administrator-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Oct 30 |
 | **Viasat** | [Senior Security Specialist, Vulnerability Management](https://spacejobs.now/jobs/viasat/senior-security-specialist-vulnerability-management?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 30 |
-| **Viasat** | [Software Engineer - Access Edge Terminal Software](https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list) | Duluth, GA | $117,000–$185,000/yr | Oct 30 |
 | **Viasat** | [Senior Full Stack Software Engineer](https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Boston, MA | $165,000–$260,500/yr | Oct 30 |
+| **Viasat** | [Software Engineer - Access Edge Terminal Software](https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list) | Duluth, GA | $117,000–$185,000/yr | Oct 30 |
 | **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $110,300–$309,900/yr | Oct 29 |
 | **AST SpaceMobile** | [Principal Gateway Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-gateway-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
 | **Viasat** | [Team Lead, Connectivity Management — Aviation Edge Software (MAS)](https://spacejobs.now/jobs/viasat/team-lead-connectivity-management-aviation-edge-software-mas?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $168,000–$265,000/yr | Oct 27 |

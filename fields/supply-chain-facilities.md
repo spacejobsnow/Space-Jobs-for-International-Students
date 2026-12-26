@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "79 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "77 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**79 open at 17 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL). Updated 25 Dec 2026.**
+**77 open at 16 companies, most at AST SpaceMobile, Lockheed Martin, E-Space, Sierra Lobo, NASA Jet Propulsion Laboratory (JPL). Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -37,7 +37,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-2nd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **Amazon Leo** | [ASIC Supply Chain Manager, New Product Ramp](https://spacejobs.now/jobs/amazon-leo/asic-supply-chain-manager-new-product-ramp?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 2 |
 | **AST SpaceMobile** | [Senior Director, Facilities & Maintenance](https://spacejobs.now/jobs/ast-spacemobile/senior-director-facilities-maintenance?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 30 |
-| **Aerodyne Industries** | [Buyer - COSMOS 0033-027](https://spacejobs.now/jobs/aerodyne-industries/buyer-cosmos-0033-027?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$74,693/yr | Nov 25 |
 | **Amazon Leo** | [PCBA Commodity Manager](https://spacejobs.now/jobs/amazon-leo/pcba-commodity-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $82,700–$139,100/yr | Nov 25 |
 | **Lockheed Martin** | [Utility Worker, Asc](https://spacejobs.now/jobs/lockheed-martin/utility-worker-asc?utm_source=github&utm_medium=intl-list) | Littleton, CO | $23.92–$41.67/hr | Nov 24 |
 | **AST SpaceMobile** | [Production Control Associate, 1st Shift, Site 2 (BSAT, CSAT, PLM, Bldgs 8/9/10/12)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-1st-shift-site-2-bsat-csat-plm-bldgs-8-9-10-12?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Nov 24 |
@@ -72,7 +71,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 1](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-1?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Material Handler/Cycle Counter/Kitting, 3rd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-cycle-counter-kitting-3rd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Material Handler, 2nd shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-2nd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 14 |
-| **Lockheed Martin** | [Procurement Planning & Control - E2](https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-e2?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $67,400–$125,200/yr | Oct 14 |
 | **AST SpaceMobile** | [Driver, 3rd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/driver-3rd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $20.00/hr | Oct 13 |
 | **Lockheed Martin** | [Truck Driver General](https://spacejobs.now/jobs/lockheed-martin/truck-driver-general?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $29.31–$53.88/hr | Oct 2 |
 | **Lockheed Martin** | [Manufacturing Support Team Member / Buy Part Planner - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-buy-part-planner-level-1?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $55,700–$103,400/yr | Oct 1 |

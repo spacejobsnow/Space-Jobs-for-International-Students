@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "28 open space roles in Alabama (Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "27 open space roles in Alabama (Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**28 open at 6 companies, most at Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries. Updated 25 Dec 2026.**
+**27 open at 6 companies, most at Lockheed Martin, Stellar Solutions, Beyond Gravity, ALL.SPACE, Aerodyne Industries. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,5 +39,4 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ALL.SPACE** | [Supplier Quality Manager](https://spacejobs.now/jobs/all-space/supplier-quality-manager?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 29 |
 | **ALL.SPACE** | [Product Manager - Hydra Core Terminal](https://spacejobs.now/jobs/all-space/product-manager-hydra-core-terminal?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 19 |
 | **Lockheed Martin** | [Electronics Engineer 5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-5?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 3 more | $116,100–$215,700/yr | Oct 14 |
-| **Lockheed Martin** | [Procurement Planning & Control - E2](https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-e2?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $67,400–$125,200/yr | Oct 14 |
 | **Lockheed Martin** | [Program Material Manager](https://spacejobs.now/jobs/lockheed-martin/program-material-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Aug 31 |

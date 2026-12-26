@@ -5,7 +5,7 @@ description: "17 open space roles in New Mexico (National Radio Astronomy Observ
 
 # Space jobs in New Mexico open to international students
 
-**17 open at 3 companies, most at National Radio Astronomy Observatory, Sierra Lobo, Los Alamos National Laboratory. Updated 25 Dec 2026.**
+**17 open at 3 companies, most at National Radio Astronomy Observatory, Sierra Lobo, Los Alamos National Laboratory. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/new-mexico?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM |  | Dec 25 |
+| **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM | $15,000 for the summer | Dec 25 |
 | **National Radio Astronomy Observatory** | [Community Engagement Specialist, Workforce Development](https://spacejobs.now/jobs/national-radio-astronomy-observatory/community-engagement-specialist-workforce-development?utm_source=github&utm_medium=intl-list) | Socorro, NM | $67,000–$81,000/yr | Dec 18 |
 | **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
 | **National Radio Astronomy Observatory** | [Contracts Specialist, Sr.](https://spacejobs.now/jobs/national-radio-astronomy-observatory/contracts-specialist-sr?utm_source=github&utm_medium=intl-list) | Albuquerque, NM | $87,000–$106,000/yr | Dec 11 |

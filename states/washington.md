@@ -5,7 +5,7 @@ description: "67 open space roles in Washington (Amazon Leo, Agile Space Industr
 
 # Space jobs in Washington open to international students
 
-**67 open at 5 companies, most at Amazon Leo, Agile Space Industries, Karman Space & Defense, Lockheed Martin, Kymeta. Updated 25 Dec 2026.**
+**67 open at 5 companies, most at Amazon Leo, Agile Space Industries, Karman Space & Defense, Lockheed Martin, Kymeta. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

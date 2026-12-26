@@ -4,7 +4,7 @@ Most US space jobs are closed to anyone who is not a US citizen or permanent res
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens?utm_source=github&utm_medium=intl-list), a free job board for the space industry. Always read the full posting before applying: a company can still ask for work authorization, and each role's page says what its posting states.
 
-**990 open in the United States at 58 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, E-Space, Amazon Leo. Updated 25 Dec 2026.**
+**989 open in the United States at 59 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, E-Space, Amazon Leo. Updated 26 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting and how to apply.
 
@@ -17,30 +17,31 @@ A role is added when the company posts it and taken off when the company takes i
 
 ## By field
 
-- [Software and IT](fields/ground-software.md) (95)
+- [Software and IT](fields/ground-software.md) (97)
 - [Flight software and GNC](fields/gnc-flight-software.md) (40)
 - [Mechanical, structures and thermal](fields/mechanical-structures.md) (59)
 - [Avionics and electrical](fields/avionics-electrical.md) (64)
 - [RF, communications and payloads](fields/rf-communications.md) (36)
 - [Propulsion](fields/propulsion.md) (6)
-- [Systems, integration and test](fields/systems-test.md) (87)
+- [Systems, integration and test](fields/systems-test.md) (86)
 - [Launch and mission operations](fields/launch-mission-ops.md) (20)
 - [Manufacturing](fields/manufacturing.md) (187)
-- [Quality and mission assurance](fields/quality-safety.md) (49)
-- [Science, imaging and Earth data](fields/science-imaging.md) (45)
+- [Quality and mission assurance](fields/quality-safety.md) (48)
+- [Science, imaging and Earth data](fields/science-imaging.md) (46)
 - [Business and programs](fields/business-programs.md) (200)
-- [Supply chain and facilities](fields/supply-chain-facilities.md) (79)
+- [Supply chain and facilities](fields/supply-chain-facilities.md) (77)
 
 ## By state
 
-[California](states/california.md) (364), [Texas](states/texas.md) (201), [Colorado](states/colorado.md) (127), [Virginia](states/virginia.md) (68), [Washington](states/washington.md) (67), [Florida](states/florida.md) (54), [Maryland](states/maryland.md) (35), [Alabama](states/alabama.md) (28), [Ohio](states/ohio.md) (25), [Pennsylvania](states/pennsylvania.md) (25), [Washington, DC](states/district-of-columbia.md) (23), [New Mexico](states/new-mexico.md) (17), [Arizona](states/arizona.md) (16), [Georgia](states/georgia.md) (5), [Massachusetts](states/massachusetts.md) (5)
+[California](states/california.md) (364), [Texas](states/texas.md) (199), [Colorado](states/colorado.md) (126), [Virginia](states/virginia.md) (69), [Washington](states/washington.md) (67), [Florida](states/florida.md) (54), [Maryland](states/maryland.md) (35), [Alabama](states/alabama.md) (27), [Ohio](states/ohio.md) (25), [Washington, DC](states/district-of-columbia.md) (23), [Pennsylvania](states/pennsylvania.md) (23), [New Mexico](states/new-mexico.md) (17), [Arizona](states/arizona.md) (16), [Massachusetts](states/massachusetts.md) (6), [Georgia](states/georgia.md) (5)
 
 ## Internships and co-ops open to non-US citizens (54)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL |  | Dec 25 |
-| **Smithsonian National Air and Space Museum** | [School Programs Intern, Spring 2027](https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 25 |
+| **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL | $6,000 for 10 weeks | Dec 25 |
+| **Smithsonian National Air and Space Museum** | [School Programs Intern, Spring 2027](https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $8,000 for 16 weeks | Dec 25 |
+| **Center for Astrophysics, Harvard & Smithsonian** | [AI and Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/center-for-astrophysics/ai-and-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Cambridge, MA |  | Dec 25 |
 | **CACI** | [Optical Coating Engineering Intern - Summer 2027](https://spacejobs.now/jobs/caci/optical-coating-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Danbury, CT | $45,900–$91,900/yr | Dec 23 |
 | **CACI** | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://spacejobs.now/jobs/caci/configuration-control-data-management-co-op-spring-summer-2027?utm_source=github&utm_medium=intl-list) | Danbury, CT | $45,900–$91,900/yr | Dec 23 |
 | **Lockheed Martin** | [Contracts Intern](https://spacejobs.now/jobs/lockheed-martin/contracts-intern?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $25.18–$35.19/hr | Dec 21 |
@@ -51,31 +52,30 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontracts Business Operations (Academic Part Time Intern)](https://spacejobs.now/jobs/jpl/subcontracts-business-operations-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Dec 14 |
-| **Lockheed Martin** | [Systems Engineer (System Safety) - Intern](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-system-safety-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Task Order Management Intern](https://spacejobs.now/jobs/jpl/task-order-management-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Dec 8 |
 | **National Radio Astronomy Observatory** | [CDL - Central Devel Lab - CO-OP Student](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cdl-central-devel-lab-co-op-student?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $17–$22/hr | Dec 4 |
-| **Smithsonian National Air and Space Museum** | [Publications and Marketing Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/publications-and-marketing-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Digital (Web) Content Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-web-content-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Astronomy Education Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/astronomy-education-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Decoding the Shapes of Tahiti's Pebbles, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-decoding-the-shapes-of-tahiti-s-pebbles-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Geologic Mapping of Titan's Impact Craters, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-geologic-mapping-of-titan-s-impact-craters-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Mars 2020 Rover Ground-Penetrating Radar, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-mars-2020-rover-ground-penetrating-radar-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Aviation Explorers Camp Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/aviation-explorers-camp-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Interpretive Resources Intern (Museum Tours), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/interpretive-resources-intern-museum-tours-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Teacher Innovator Institute Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teacher-innovator-institute-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Accessibility Technology and Training Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/accessibility-technology-and-training-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [After-Hours Programs Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/after-hours-programs-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Bezos Learning Center Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/bezos-learning-center-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Collections Intern, Garber Move Team, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/collections-intern-garber-move-team-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Communications and Social Media Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/communications-and-social-media-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Digital Engagement and Media Production Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-engagement-and-media-production-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Early Childhood Education Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/early-childhood-education-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Exhibits Information Management Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/exhibits-information-management-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Family Programs Evaluation Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/family-programs-evaluation-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [International Space Station Heritage Project Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/international-space-station-heritage-project-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Prospect Research Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/prospect-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Spacesuit Research and Photo Rights Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/spacesuit-research-and-photo-rights-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
-| **Smithsonian National Air and Space Museum** | [Teaching Collection Intern (Spacesuit Textiles), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teaching-collection-intern-spacesuit-textiles-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC |  | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Publications and Marketing Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/publications-and-marketing-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Digital (Web) Content Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-web-content-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Astronomy Education Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/astronomy-education-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Decoding the Shapes of Tahiti's Pebbles, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-decoding-the-shapes-of-tahiti-s-pebbles-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Geologic Mapping of Titan's Impact Craters, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-geologic-mapping-of-titan-s-impact-craters-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Planetary Science Intern: Mars 2020 Rover Ground-Penetrating Radar, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/planetary-science-intern-mars-2020-rover-ground-penetrating-radar-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Aviation Explorers Camp Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/aviation-explorers-camp-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Chantilly, VA | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Interpretive Resources Intern (Museum Tours), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/interpretive-resources-intern-museum-tours-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Teacher Innovator Institute Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teacher-innovator-institute-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC and 1 more | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Accessibility Technology and Training Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/accessibility-technology-and-training-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [After-Hours Programs Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/after-hours-programs-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Bezos Learning Center Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/bezos-learning-center-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Collections Intern, Garber Move Team, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/collections-intern-garber-move-team-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Communications and Social Media Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/communications-and-social-media-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Digital Engagement and Media Production Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/digital-engagement-and-media-production-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Early Childhood Education Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/early-childhood-education-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Exhibits Information Management Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/exhibits-information-management-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Family Programs Evaluation Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/family-programs-evaluation-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [International Space Station Heritage Project Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/international-space-station-heritage-project-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Prospect Research Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/prospect-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Spacesuit Research and Photo Rights Intern, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/spacesuit-research-and-photo-rights-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
+| **Smithsonian National Air and Space Museum** | [Teaching Collection Intern (Spacesuit Textiles), Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/teaching-collection-intern-spacesuit-textiles-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
 | **Lawrence Livermore National Laboratory** | [Space Science Institute Undergraduate Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/space-science-institute-undergraduate-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Nov 20 |
 | **Lawrence Livermore National Laboratory** | [Space Science Institute Graduate Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/space-science-institute-graduate-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $6,752–$8,201/mo | Nov 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Business Administration Academic Part-time Intern](https://spacejobs.now/jobs/jpl/business-administration-academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 20 |
@@ -94,11 +94,11 @@ A role is added when the company posts it and taken off when the company takes i
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA and 2 more |  | Sep 17 |
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Sep 11 |
 
-## Newest roles open to non-US citizens (latest 150 of 936)
+## Newest roles open to non-US citizens (latest 150 of 935)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM |  | Dec 25 |
+| **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM | $15,000 for the summer | Dec 25 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Blanket Technician II](https://spacejobs.now/jobs/jpl/blanket-technician-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $75,504–$91,936/yr | Dec 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronic Cable Technician](https://spacejobs.now/jobs/jpl/electronic-cable-technician?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $60,736–$76,648/yr | Dec 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Environmental Development Technician III](https://spacejobs.now/jobs/jpl/environmental-development-technician-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,608–$109,200/yr | Dec 24 |
@@ -194,7 +194,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Karman Space & Defense** | [Shipping & Receiving Clerk](https://spacejobs.now/jobs/karman-space-defense/shipping-receiving-clerk?utm_source=github&utm_medium=intl-list) | Santa Ana, California | $21–$26/hr | Dec 15 |
 | **Karman Space & Defense** | [Deburr - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $24–$34/hr | Dec 15 |
 | **E-Space** | [People Operations Support Specialist - US Payroll & Benefits](https://spacejobs.now/jobs/e-space/people-operations-support-specialist-us-payroll-benefits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $80,000–$110,000/yr | Dec 15 |
-| **Lockheed Martin** | [Systems Engineer - EMI/EMC](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-emi-emc?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $88,100–$163,700/yr | Dec 15 |
 | **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Dec 15 |
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
@@ -248,6 +247,7 @@ A role is added when the company posts it and taken off when the company takes i
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | Dec 10 |
 | **Sierra Lobo** | [Custodian (PTC)](https://spacejobs.now/jobs/sierra-lobo/custodian-ptc?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 10 |
 | **Amazon Leo** | [Program Manager, Merchandising & Field Branding](https://spacejobs.now/jobs/amazon-leo/program-manager-merchandising-field-branding?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $82,700–$141,100/yr | Dec 10 |
+| **Skylo** | [Principal Product Manager, Platform Services](https://spacejobs.now/jobs/skylo/principal-product-manager-platform-services?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $225,000–$240,000/yr | Dec 9 |
 
 ## Postings that offer visa sponsorship (60)
 
