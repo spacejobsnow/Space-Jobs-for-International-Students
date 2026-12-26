@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Massachusetts open to international students"
-description: "6 open space roles in Massachusetts (Tomorrow.io, Viasat, Center for Astrophysics, Harvard & Smithsonian), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "6 open space roles in Massachusetts (Tomorrow.io, Center for Astrophysics, Harvard & Smithsonian, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Massachusetts open to international students
 
-**6 open at 3 companies, most at Tomorrow.io, Viasat, Center for Astrophysics, Harvard & Smithsonian. Updated 26 Dec 2026.**
+**6 open at 3 companies, most at Tomorrow.io, Center for Astrophysics, Harvard & Smithsonian, Viasat. Updated 26 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/massachusetts?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
