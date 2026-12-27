@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "199 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "202 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**199 open at 8 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company. Updated 26 Dec 2026.**
+**202 open at 9 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company. Updated 27 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list) | Houston, TX | $99,000–$225,000/yr | Dec 27 |
+| **Booz Allen Hamilton** | [Space Systems Engineer, Mid](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list) | Houston, TX | $61,900–$141,000/yr | Dec 27 |
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
@@ -23,6 +25,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [GNC Manufacturing Engineer](https://spacejobs.now/jobs/e-space/gnc-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
+| **Lockheed Martin** | [Classified Cyber Security Intern- Grand Prairie, TX](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-grand-prairie-tx?utm_source=github&utm_medium=intl-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 14 |
+| **Lockheed Martin** | [Finance Summer Intern](https://spacejobs.now/jobs/lockheed-martin/finance-summer-intern?utm_source=github&utm_medium=intl-list) | Troy, AL and 1 more | $20.14–$28.15/hr | Dec 10 |
+| **Lockheed Martin** | [IT Health Digital Solutions / AI Intern](https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=intl-list) | Fort Worth, TX and 6 more | $20.14–$28.15/hr | Dec 9 |
 | **E-Space** | [Employment Counsel](https://spacejobs.now/jobs/e-space/employment-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Maintenance HVAC Technician](https://spacejobs.now/jobs/e-space/maintenance-hvac-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
@@ -74,7 +79,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Sr. Principal Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/sr-principal-device-validation-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 30 |
 | **E-Space** | [Buyer](https://spacejobs.now/jobs/e-space/buyer?utm_source=github&utm_medium=intl-list) | Arlington, TX | $100,000–$200,000/yr | Oct 29 |
 | **AST SpaceMobile** | [Principle Systems Engineering- Software](https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 29 |
-| **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $110,300–$309,900/yr | Oct 29 |
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal Gateway Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-gateway-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal RF Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-rf-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
@@ -191,7 +195,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Senior CNC Programmer](https://spacejobs.now/jobs/ast-spacemobile/senior-cnc-programmer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Mar 4 |
 | **AST SpaceMobile** | [RF System Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-system-integration-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Feb 27 |
 | **AST SpaceMobile** | [Satellite Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/satellite-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Feb 22 |
-| **AST SpaceMobile** | [Data Analyst](https://spacejobs.now/jobs/ast-spacemobile/data-analyst?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Feb 21 |
 | **AST SpaceMobile** | [Process Engineer - SAT Ops](https://spacejobs.now/jobs/ast-spacemobile/process-engineer-sat-ops?utm_source=github&utm_medium=intl-list) | Dallas, Texas and 1 more |  | Feb 21 |
 | **AST SpaceMobile** | [Launch Operations Mechanical Engineer Lead](https://spacejobs.now/jobs/ast-spacemobile/launch-operations-mechanical-engineer-lead?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Feb 12 |
 | **E-Space** | [Senior Antenna Design Engineer - Phased Array Antenna & RF Front-End Electronics](https://spacejobs.now/jobs/e-space/senior-antenna-design-engineer-phased-array-antenna-rf-front-end-electronics?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Jan 27 |

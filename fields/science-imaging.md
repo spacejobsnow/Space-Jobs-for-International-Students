@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "46 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "50 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lawrence Livermore National Laboratory, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**46 open at 13 companies, most at NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 26 Dec 2026.**
+**50 open at 17 companies, most at NASA Jet Propulsion Laboratory (JPL), Smithsonian National Air and Space Museum, AST SpaceMobile, Lawrence Livermore National Laboratory, PlanetiQ. Updated 27 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,9 +13,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **MIT Lincoln Laboratory** | [Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24](https://spacejobs.now/jobs/mit-lincoln-laboratory/human-health-and-performance-systems-co-op-january-august-2027-group-02-24?utm_source=github&utm_medium=intl-list) | Lexington, MA | $25–$32/hr | Dec 26 |
 | **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL | $6,000 for 10 weeks | Dec 25 |
+| **SLAC National Accelerator Laboratory** | [Engineering and Detector Physics Intern (SLAC LCLS), Summer 2027](https://spacejobs.now/jobs/slac-national-accelerator-laboratory/engineering-and-detector-physics-intern-slac-lcls-summer-2027?utm_source=github&utm_medium=intl-list) | Menlo Park, CA |  | Dec 25 |
 | **Los Alamos National Laboratory** | [Space Weather Research Intern (PhD Students), Summer School 2027](https://spacejobs.now/jobs/los-alamos-national-laboratory/space-weather-research-intern-phd-students-summer-school-2027?utm_source=github&utm_medium=intl-list) | Los Alamos, NM | $15,000 for the summer | Dec 25 |
 | **Center for Astrophysics, Harvard & Smithsonian** | [AI and Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/center-for-astrophysics/ai-and-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Cambridge, MA |  | Dec 25 |
+| **California Institute of Technology (Caltech)** | [Science and Engineering Research Intern (SURF), Summer 2027](https://spacejobs.now/jobs/caltech/science-and-engineering-research-intern-surf-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $8,354 for 10 weeks | Dec 25 |
+| **Berkeley SETI Research Center, UC Berkeley** | [Radio Astronomy and SETI Research Intern, Summer 2027](https://spacejobs.now/jobs/uc-berkeley-seti/radio-astronomy-and-seti-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Berkeley, CA | $13,309 for 10 weeks | Dec 25 |
 | **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Dec 23 |
 | **PlanetiQ** | [Meteorological Data Scientist](https://spacejobs.now/jobs/planetiq/meteorological-data-scientist?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Artificial Intelligence and Machine Learning for Carbon Cycle Science](https://spacejobs.now/jobs/jpl/jpl-postdoc-artificial-intelligence-and-machine-learning-for-carbon-cycle-science?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $86,320/yr | Dec 17 |

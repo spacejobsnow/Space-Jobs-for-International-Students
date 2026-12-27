@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "20 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "22 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Peraton, Loft Orbital), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**20 open at 8 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, National Radio Astronomy Observatory, Astrolab. Updated 26 Dec 2026.**
+**22 open at 10 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Peraton, Loft Orbital. Updated 27 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -19,8 +19,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $118,872–$143,000/yr | Dec 17 |
 | **Loft Orbital** | [Customer Delivery Engineer](https://spacejobs.now/jobs/loft-orbital/customer-delivery-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more |  | Dec 16 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $180,000–$325,000/yr | Dec 15 |
+| **Peraton** | [Space Operations Controller](https://spacejobs.now/jobs/peraton/space-operations-controller?utm_source=github&utm_medium=intl-list) | Fort Irwin, CA |  | Dec 10 |
 | **Iridium** | [Service Desk Technician](https://spacejobs.now/jobs/iridium/service-desk-technician?utm_source=github&utm_medium=intl-list) | McLean, VA | $60,000–$80,000/yr | Dec 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
+| **EnduroSat** | [Flight Operations Engineer](https://spacejobs.now/jobs/endurosat/flight-operations-engineer?utm_source=github&utm_medium=intl-list) | Sofia, Bulgaria and 1 more |  | Nov 6 |
 | **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **Astrolab** | [Mission Operations Engineer](https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $145,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Operations Engineer I](https://spacejobs.now/jobs/iridium/network-operations-engineer-i?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $65,000–$80,000/yr | Oct 30 |

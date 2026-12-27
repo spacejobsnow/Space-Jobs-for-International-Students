@@ -5,7 +5,7 @@ description: "59 open mechanical, structures and thermal roles at US space compa
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**59 open at 18 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin. Updated 26 Dec 2026.**
+**59 open at 19 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Lockheed Martin. Updated 27 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -42,6 +42,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Designer IV](https://spacejobs.now/jobs/jpl/mechanical-designer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $159,952–$190,632/yr | Nov 6 |
 | **Observable Space** | [Sr. Optomechanical Engineer, Laser Communications](https://spacejobs.now/jobs/observable-space/sr-optomechanical-engineer-laser-communications?utm_source=github&utm_medium=intl-list) | Los Angeles, CA and 1 more |  | Nov 5 |
 | **Observable Space** | [Sr. Thermal Engineer (Space Payloads)](https://spacejobs.now/jobs/observable-space/sr-thermal-engineer-space-payloads?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Nov 5 |
+| **EnduroSat** | [Senior Thermal Engineer, Spacecraft](https://spacejobs.now/jobs/endurosat/senior-thermal-engineer-spacecraft?utm_source=github&utm_medium=intl-list) | Denver, CO | $110,000–$160,000/yr | Nov 2 |
 | **CACI** | [CAD Designer](https://spacejobs.now/jobs/caci/cad-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $66,100–$135,600/yr | Oct 30 |
 | **Lockheed Martin** | [Engineering Aide Sr - N2](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-sr-n2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $54,200–$100,600/yr | Oct 30 |
 | **Astrolab** | [Electromechanical Engineer (All-Levels)](https://spacejobs.now/jobs/astrolab/electromechanical-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
@@ -61,7 +62,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [ORION Stress Analyst Engineer](https://spacejobs.now/jobs/asrc-federal/orion-stress-analyst-engineer?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Sep 1 |
 | **Lockheed Martin** | [Senior Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-stress-analyst?utm_source=github&utm_medium=intl-list) | Englewood, CO | $95,900–$219,100/yr | Aug 27 |
 | **AST SpaceMobile** | [Lead Satellite Mechanical Design Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-satellite-mechanical-design-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Aug 8 |
-| **AST SpaceMobile** | [Mechanical Design Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanical-design-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Aug 8 |
 | **AST SpaceMobile** | [Tooling Engineer](https://spacejobs.now/jobs/ast-spacemobile/tooling-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 10 |
 | **MMA Design** | [Mechanical Engineer II](https://spacejobs.now/jobs/mma-design/mechanical-engineer-ii?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $73,000–$132,000/yr | Jun 25 |
 | **MMA Design** | [R+D Engineer](https://spacejobs.now/jobs/mma-design/r-d-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $86,000–$116,000/yr | Jun 24 |

@@ -1,8 +1,86 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
+  {
+   "company": "Parsons",
+   "title": "Jr. Cloud Operations Engineer",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$74,800\u2013$130,900/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Booz Allen Hamilton",
+   "title": "Space Systems Engineer, Lead",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$99,000\u2013$225,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Booz Allen Hamilton",
+   "title": "Space Systems Engineer, Mid",
+   "location": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$61,900\u2013$141,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Senior Systems Engineer",
+   "location": "Berlin, Germany and 2 more",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt",
+    "in-germany",
+    "in-luxembourg"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/endurosat/senior-systems-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "MIT Lincoln Laboratory",
+   "title": "Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24",
+   "location": "Lexington, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$25\u2013$32/hr",
+   "field": "science-imaging",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-26",
+   "url": "https://spacejobs.now/jobs/mit-lincoln-laboratory/human-health-and-performance-systems-co-op-january-august-2027-group-02-24?utm_source=github&utm_medium=intl-list"
+  },
   {
    "company": "University of Florida",
    "title": "Astrophysics Research Intern, Summer 2027",
@@ -36,6 +114,53 @@
    "url": "https://spacejobs.now/jobs/national-air-and-space-museum/school-programs-intern-spring-2027?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "SLAC National Accelerator Laboratory",
+   "title": "Engineering and Detector Physics Intern (SLAC LCLS), Summer 2027",
+   "location": "Menlo Park, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "science-imaging",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/slac-national-accelerator-laboratory/engineering-and-detector-physics-intern-slac-lcls-summer-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Purdue University College of Engineering",
+   "title": "Engineering Research Intern (SURF), Summer 2027",
+   "location": "West Lafayette, IN and 1 more",
+   "states": [
+    "IN"
+   ],
+   "pay": "$6,500 for 10 weeks",
+   "field": "other",
+   "tags": [
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/purdue-university/engineering-research-intern-surf-summer-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NSF National Center for Atmospheric Research (NCAR)",
+   "title": "Scientific Computing and HPC Intern (SIParCS), Summer 2027",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$23.41\u2013$28.32/hr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/nsf-ncar/scientific-computing-and-hpc-intern-siparcs-summer-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Los Alamos National Laboratory",
    "title": "Space Weather Research Intern (PhD Students), Summer School 2027",
    "location": "Los Alamos, NM",
@@ -65,6 +190,37 @@
    ],
    "posted": "2026-12-25",
    "url": "https://spacejobs.now/jobs/center-for-astrophysics/ai-and-astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "California Institute of Technology (Caltech)",
+   "title": "Science and Engineering Research Intern (SURF), Summer 2027",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$8,354 for 10 weeks",
+   "field": "science-imaging",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/caltech/science-and-engineering-research-intern-surf-summer-2027?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Berkeley SETI Research Center, UC Berkeley",
+   "title": "Radio Astronomy and SETI Research Intern, Summer 2027",
+   "location": "Berkeley, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$13,309 for 10 weeks",
+   "field": "science-imaging",
+   "tags": [
+    "internships"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://spacejobs.now/jobs/uc-berkeley-seti/radio-astronomy-and-seti-research-intern-summer-2027?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -125,6 +281,36 @@
    ],
    "posted": "2026-12-24",
    "url": "https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Software Engineer II",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$130,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/software-engineer-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Guidance Navigation Controls (GNC) Engineer II",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$140,000/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/guidance-navigation-controls-gnc-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -291,7 +477,7 @@
     "CO"
    ],
    "pay": "$67,400\u2013$125,200/yr",
-   "field": "other",
+   "field": "business-programs",
    "tags": [
     "f-1-opt-cpt"
    ],
@@ -312,6 +498,36 @@
    ],
    "posted": "2026-12-23",
    "url": "https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Construction Project Manager",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$185,000\u2013$210,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/endurosat/construction-project-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Project Field Engineer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$135,000\u2013$170,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/endurosat/project-field-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "CACI",
@@ -359,6 +575,51 @@
    "url": "https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Director of Shared Services Accounting",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$135,000\u2013$160,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/director-of-shared-services-accounting?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Internal Audit Manager",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$120,000\u2013$145,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/internal-audit-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Tax Manager",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$120,000\u2013$145,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/tax-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Amazon Leo",
    "title": "Process Excellence Manager, Silicon Operations, Silicon Operations",
    "location": "Sunnyvale, California",
@@ -397,12 +658,46 @@
     "FL"
    ],
    "pay": "$58,200\u2013$108,200/yr",
-   "field": "business-programs",
+   "field": "ground-software",
    "tags": [
     "f-1-opt-cpt"
    ],
    "posted": "2026-12-22",
    "url": "https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "TriVector Services",
+   "title": "HLS Propulsion Design Engineer",
+   "location": "Huntsville, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "field": "propulsion",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://spacejobs.now/jobs/trivector-services/hls-propulsion-design-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Financial Management Sr - E3",
+   "location": "virtual two, Colombia and 10 more",
+   "states": [
+    "FL",
+    "PA",
+    "AL",
+    "CO"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt",
+    "in-canada"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -450,6 +745,21 @@
    "url": "https://spacejobs.now/jobs/caci/senior-supply-chain-manager-aerospace-defense?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Director of Accounting & Reporting",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$150,000\u2013$175,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/director-of-accounting-reporting?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Software Engineering Mgr - L5",
    "location": "Highlands Ranch, CO and 10 more",
@@ -470,6 +780,23 @@
    ],
    "posted": "2026-12-21",
    "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "AI Factory Apps team-Intern",
+   "location": "GA and 4 more",
+   "states": [
+    "GA",
+    "FL"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "other",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/ai-factory-apps-team-intern?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -548,6 +875,225 @@
    ],
    "posted": "2026-12-21",
    "url": "https://spacejobs.now/jobs/trustpoint/commercial-sales-business-development-lead?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machinist - Weekend Shift",
+   "location": "Sullivan, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machinist - Weekend Night Shift",
+   "location": "Sullivan, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Inspector",
+   "location": "Huber Heights, OH and 1 more",
+   "states": [
+    "OH",
+    "MA"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Inspector - Night Shift",
+   "location": "Huber Heights, OH and 2 more",
+   "states": [
+    "OH",
+    "MO",
+    "IN"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-inspector-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machine Operator",
+   "location": "Huber Heights, OH and 1 more",
+   "states": [
+    "OH",
+    "IN"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Inspector - Weekend Shift",
+   "location": "Huber Heights, OH and 1 more",
+   "states": [
+    "OH",
+    "IN"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-inspector-weekend-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Brazing Operator - Night Shift",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/brazing-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machinist 3rd Shift",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$40/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machinist - Night Shift",
+   "location": "Bloomfield, CT and 2 more",
+   "states": [
+    "CT",
+    "MO",
+    "MA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machinist-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Milling Machinist",
+   "location": "Bloomfield, CT and 1 more",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$40/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Control Inspector - Night Shift",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$35/hr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Supply Chain Intern",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$800\u2013$1,000/wk",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/enjet-aero/supply-chain-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Product Support Manager",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$120,000\u2013$160,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/product-support-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Global Supply Chain - Intern",
+   "location": "Colorado Springs, CO and 1 more",
+   "states": [
+    "CO"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "ASRC Federal",
@@ -686,6 +1232,21 @@
    "url": "https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Test Engineer II",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$80,000\u2013$120,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/test-engineer-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Amazon Leo",
    "title": "Front End Engineer, Amazon Leo - Deployment & Release Engineering",
    "location": "Redmond, Washington",
@@ -815,6 +1376,51 @@
    ],
    "posted": "2026-12-18",
    "url": "https://spacejobs.now/jobs/jpl/business-administrator-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Inflection Space Systems",
+   "title": "Guidance, Navigation, and Control Engineer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/inflection-space-systems/guidance-navigation-and-control-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Inflection Space Systems",
+   "title": "Propulsion Engineer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "propulsion",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/inflection-space-systems/propulsion-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Inflection Space Systems",
+   "title": "Software Engineer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/inflection-space-systems/software-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Karman Space & Defense",
@@ -1270,24 +1876,6 @@
    "url": "https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Financial Management Stf - E4",
-   "location": "Courtland, AL and 6 more",
-   "states": [
-    "AL",
-    "CO",
-    "LA",
-    "PA"
-   ],
-   "pay": "$80,200\u2013$186,200/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Subcontract Manager ll",
    "location": "Pasadena, CA",
@@ -1379,21 +1967,6 @@
   },
   {
    "company": "Amazon Leo",
-   "title": "Senior Software Development Manager, Signalling, Interconnect, and MNO Integration, Amazon Leo Direct to Device Software",
-   "location": "Redmond, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$220,100\u2013$297,700/yr",
-   "field": "ground-software",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-signalling-interconnect-and-mno-integration-amazon?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
    "title": "Senior SDM, Software Architecture & Specifications Amazon Leo, D2D Software, Amazon Leo Direct to Device Software",
    "location": "Redmond, Washington",
    "states": [
@@ -1451,6 +2024,21 @@
    ],
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Senior Software Development Manager, Signalling, Interconnect, and MNO Integration, Amazon Leo Direct to Device Software",
+   "location": "Redmond, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$220,100\u2013$297,700/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-signalling-interconnect-and-mno-integration-amazon?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -1644,6 +2232,22 @@
    "url": "https://spacejobs.now/jobs/karman-space-defense/deburr-2nd-shift?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Data Engineer- Intern",
+   "location": "Colorado Springs, CO and 2 more",
+   "states": [
+    "CO"
+   ],
+   "pay": "$22.66\u2013$31.67/hr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "E-Space",
    "title": "People Operations Support Specialist - US Payroll & Benefits",
    "location": "Santa Clara, CA",
@@ -1655,6 +2259,177 @@
    "tags": [],
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/e-space/people-operations-support-specialist-us-payroll-benefits?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Turning Machinist - Night Shift",
+   "location": "Manchester, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$30\u2013$35/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Sheet Metal Operator - Night Shift",
+   "location": "Malden, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/sheet-metal-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "EDM Operator - Night Shift",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/edm-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "TIG Welder",
+   "location": "Huber Heights, OH and 2 more",
+   "states": [
+    "OH",
+    "CT",
+    "MA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/tig-welder?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Laser Operator - Night Shift",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/laser-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Deburr Operator",
+   "location": "Bloomfield, CT and 1 more",
+   "states": [
+    "CT",
+    "IN"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/deburr-operator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Manufacturing Engineer",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/manufacturing-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Director of QMS & Compliance",
+   "location": "Terre Haute, IN and 8 more",
+   "states": [
+    "IN",
+    "CT",
+    "OH",
+    "MO",
+    "MA",
+    "PA"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/director-of-qms-compliance?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Control Inspector",
+   "location": "Bloomfield, CT and 1 more",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-control-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Turning Machinist",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$40/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Milling & Turning Machinist",
+   "location": "Newington, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$23\u2013$34/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-milling-turning-machinist?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Iridium",
@@ -1715,6 +2490,21 @@
    ],
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/jpl/traffic-administrator-iii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Quality Inspector",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$75,000\u2013$95,000/yr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://spacejobs.now/jobs/endurosat/quality-inspector?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Agile Space Industries",
@@ -1796,6 +2586,22 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Classified Cyber Security Intern- Grand Prairie, TX",
+   "location": "Grand Prairie, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-14",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-grand-prairie-tx?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Subcontract Administration, Sr.",
    "location": "Highlands Ranch, CO and 2 more",
    "states": [
@@ -1809,6 +2615,21 @@
    ],
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Assembler",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$18\u2013$23/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-14",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/assembler?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -2005,6 +2826,21 @@
    ],
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Operations Analytics Engineer II",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$125,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-12",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/operations-analytics-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -2378,6 +3214,22 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Classified Cyber Security Intern- Orlando, FL",
+   "location": "Orlando, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-orlando-fl?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Facility Operations Sr - E3",
    "location": "Littleton, CO",
    "states": [
@@ -2426,6 +3278,23 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Finance Summer Intern",
+   "location": "Troy, AL and 1 more",
+   "states": [
+    "AL",
+    "TX"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/finance-summer-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Information Systems Security Officer - E4 (Clearance Required)",
    "location": "Colorado Springs, CO and 1 more",
    "states": [
@@ -2438,6 +3307,21 @@
    ],
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Jr. Maintenance Technician",
+   "location": "Newington, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://spacejobs.now/jobs/enjet-aero/jr-maintenance-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -2453,6 +3337,36 @@
    ],
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/sierra-lobo/custodian-ptc?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Peraton",
+   "title": "Space Operations Controller",
+   "location": "Fort Irwin, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "launch-mission-ops",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://spacejobs.now/jobs/peraton/space-operations-controller?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Quality Inspector II",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$25.00\u2013$38.00/hr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/quality-inspector-ii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -2483,6 +3397,27 @@
    ],
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/skylo/principal-product-manager-platform-services?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "IT Health Digital Solutions / AI Intern",
+   "location": "Fort Worth, TX and 6 more",
+   "states": [
+    "TX",
+    "FL",
+    "NY",
+    "CO",
+    "CT",
+    "VA"
+   ],
+   "pay": "$20.14\u2013$28.15/hr",
+   "field": "other",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -2619,6 +3554,21 @@
    ],
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Principal Business Development Manager",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$170,000\u2013$230,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/principal-business-development-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -2909,22 +3859,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Program Management Mgr - L5",
-   "location": "Littleton, CO and 2 more",
-   "states": [
-    "CO",
-    "FL"
-   ],
-   "pay": "$166,900\u2013$309,900/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/program-management-mgr-l5?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Engineering Technician",
    "location": "Tempe, AZ",
@@ -2938,6 +3872,53 @@
    ],
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/viasat/engineering-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "TIG Welder - Night Shift",
+   "location": "Huber Heights, OH and 1 more",
+   "states": [
+    "OH",
+    "MA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/enjet-aero/tig-welder-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machine Operator - Night Shift",
+   "location": "Erie, PA and 1 more",
+   "states": [
+    "PA",
+    "IN"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Senior Manufacturing & Process Engineer",
+   "location": "Malden, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/enjet-aero/senior-manufacturing-process-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -2970,6 +3951,21 @@
    "url": "https://spacejobs.now/jobs/astrolab/executive-assistant-finance-and-people-culture?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Business Development Manager",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$140,000\u2013$200,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-business-development-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Iridium",
    "title": "Service Desk Technician",
    "location": "McLean, VA",
@@ -2998,6 +3994,37 @@
    ],
    "posted": "2026-12-05",
    "url": "https://spacejobs.now/jobs/viasat/senior-workday-analyst-total-rewards?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "RTX",
+   "title": "Next Gen Systems - Intern Summer 2027 - Onsite",
+   "location": "Cedar Rapids, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$37,000\u2013$82,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/rtx/next-gen-systems-intern-summer-2027-onsite?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Peraton",
+   "title": "Project Coordinator",
+   "location": "Fort Irwin, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/peraton/project-coordinator?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Agile Space Industries",
@@ -3375,6 +4402,21 @@
    "url": "https://spacejobs.now/jobs/jpl/structural-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Business Development Manager II",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$105,000\u2013$160,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/business-development-manager-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Amazon Leo",
    "title": "Sr Mgr, Technology Business Development, Amazon Leo DTD",
    "location": "Redmond, Washington",
@@ -3481,6 +4523,21 @@
    ],
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/observable-space/cnc-machinist-precision-prototyping?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "TriVector Services",
+   "title": "Jira Analyst",
+   "location": "Huntsville, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/trivector-services/jira-analyst?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Karman Space & Defense",
@@ -3675,6 +4732,81 @@
    ],
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/manager-network-engineering?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Facilities Technician",
+   "location": "Manchester, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$30\u2013$38/hr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/enjet-aero/facilities-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Maintenance Technician",
+   "location": "Sullivan, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/enjet-aero/maintenance-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machine Operator - Weekend Night Shift",
+   "location": "Erie, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Assembly Technician",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$35/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/enjet-aero/assembly-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Milling Machinist - Night Shift",
+   "location": "Manchester, CT and 1 more",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist-night-shift?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -4361,6 +5493,36 @@
    "url": "https://spacejobs.now/jobs/astrolab/head-of-government-affairs?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Technician",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$34.00\u2013$42.00/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Quality Inspector",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$28.00\u2013$48.00/hr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-quality-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Aeronautical Engineer IV",
    "location": "Severn, MD",
@@ -4481,21 +5643,6 @@
   },
   {
    "company": "Amazon Leo",
-   "title": "Programmatic Risk Manager III",
-   "location": "Arlington, Virginia",
-   "states": [
-    "VA"
-   ],
-   "pay": "$121,200\u2013$163,900/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/amazon-leo/programmatic-risk-manager-iii?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
    "title": "Global Trade Compliance Specialist , Global Trade Compliance Assurance Team",
    "location": "Bellevue, Washington",
    "states": [
@@ -4508,6 +5655,21 @@
    ],
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/amazon-leo/global-trade-compliance-specialist-global-trade-compliance-assurance-team?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Programmatic Risk Manager III",
+   "location": "Arlington, Virginia",
+   "states": [
+    "VA"
+   ],
+   "pay": "$121,200\u2013$163,900/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-25",
+   "url": "https://spacejobs.now/jobs/amazon-leo/programmatic-risk-manager-iii?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -4734,6 +5896,96 @@
    "url": "https://spacejobs.now/jobs/skylo/people-programs-manager?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "Sheet Metal Mechanic",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$38/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/enjet-aero/sheet-metal-mechanic?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Machine Operator - Weekend Nights Shift",
+   "location": "Terre Haute, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-nights-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Project Specialist",
+   "location": "Farmington, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-project-specialist?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Tool & Die Maker/Manual Machinist",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$28\u2013$40/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/enjet-aero/tool-die-maker-manual-machinist?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Manual Operator",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/enjet-aero/manual-operator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Event Coordinator",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$30\u2013$35/hr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/event-coordinator?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Science Apps & Data Interaction Engineer III",
    "location": "Pasadena, CA",
@@ -4924,21 +6176,6 @@
   },
   {
    "company": "Agile Space Industries",
-   "title": "Test Technician III/IV \u2013 Mechanical",
-   "location": "Tulsa, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$26.92\u2013$33.64/hr",
-   "field": "manufacturing",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://spacejobs.now/jobs/agile-space-industries/test-technician-iii-iv-mechanical?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Agile Space Industries",
    "title": "Senior Propulsion Design Engineer I",
    "location": "Durango, CO",
    "states": [
@@ -5081,6 +6318,22 @@
    ],
    "posted": "2026-11-20",
    "url": "https://spacejobs.now/jobs/jpl/business-administration-academic-part-time-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Systems Engineer",
+   "location": "Toulouse, France and 1 more",
+   "states": [
+    "CO"
+   ],
+   "pay": null,
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt",
+    "in-france"
+   ],
+   "posted": "2026-11-20",
+   "url": "https://spacejobs.now/jobs/endurosat/systems-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -5287,6 +6540,67 @@
    "url": "https://spacejobs.now/jobs/e-space/construction-manager-utilities-mep-installation?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "Assembler",
+   "location": "Terre Haute, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/enjet-aero/assembler?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Welding Inspector",
+   "location": "Malden, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/enjet-aero/welding-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Press Operator",
+   "location": "Malden, MA and 1 more",
+   "states": [
+    "MA",
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/enjet-aero/press-operator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Press Operator - Night Shift",
+   "location": "Manchester, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/enjet-aero/press-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Astrolab",
    "title": "Sr. Structures Technician",
    "location": "Hawthorne, CA",
@@ -5392,6 +6706,21 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/interactive-media-e2?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "Shipping and Receiving Clerk",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/enjet-aero/shipping-and-receiving-clerk?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Astrolab",
    "title": "Laboratory Test Engineer",
    "location": "Hawthorne, CA",
@@ -5420,6 +6749,21 @@
    ],
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/astrolab/sr-integration-technician?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Principal Propulsion Subsystem Engineer",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$130,000\u2013$230,000/yr",
+   "field": "propulsion",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/principal-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Iridium",
@@ -5534,6 +6878,52 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-senior-manager?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "Manufacturing & Process Engineer Entry Level",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$65,000\u2013$75,000/yr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer-entry-level?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Manufacturing & Process Engineer - PPAP",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$80,000\u2013$125,000/yr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer-ppap?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Deburr Operator - Night Shift",
+   "location": "Terre Haute, IN and 1 more",
+   "states": [
+    "IN",
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/enjet-aero/deburr-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Hardware Engineer - E2",
    "location": "Littleton, CO and 2 more",
@@ -5625,6 +7015,37 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/transportation-inbound-outbound-scheduling-supervisor?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "Bench Operator",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/enjet-aero/bench-operator?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Manufacturing & Process Engineer",
+   "location": "Malden, MA and 1 more",
+   "states": [
+    "MA",
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Astrolab",
    "title": "Sr. Structures Manufacturing Engineer",
    "location": "Hawthorne, CA",
@@ -5683,6 +7104,21 @@
    ],
    "posted": "2026-11-16",
    "url": "https://spacejobs.now/jobs/jpl/subcontract-manager-iv?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Sr. Product Manager - Finance/ Supply Chain Analytics & Data Engineering, Amazon Leo Finance Acceleration (ALFA)",
+   "location": "Bellevue, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$151,200\u2013$204,600/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-16",
+   "url": "https://spacejobs.now/jobs/amazon-leo/sr-product-manager-finance-supply-chain-analytics-data-engineering-amazon-leo-finance?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -5864,21 +7300,6 @@
    ],
    "posted": "2026-11-13",
    "url": "https://spacejobs.now/jobs/sierra-lobo/training-coordinator-document-control-specialist?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Peraton",
-   "title": "Spacecraft Communications RF Equipment Technician",
-   "location": "Fort Irwin, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-13",
-   "url": "https://spacejobs.now/jobs/peraton/spacecraft-communications-rf-equipment-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Tomorrow.io",
@@ -6091,6 +7512,51 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "CNC Milling Supervisor",
+   "location": "Bloomfield, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-12",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-milling-supervisor?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Bench Operator - Night Shift",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-12",
+   "url": "https://spacejobs.now/jobs/enjet-aero/bench-operator-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CMM Programmer - Night Shift",
+   "location": "Newington, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-12",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cmm-programmer-night-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Karman Space & Defense",
    "title": "CNC Programmer - Supervisor",
    "location": "Huntington Beach, California",
@@ -6196,6 +7662,66 @@
    "url": "https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Enjet Aero",
+   "title": "CNC Machine Operator (Lathe)",
+   "location": "Erie, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-lathe?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "\"Class A\" Sheet Metal Mechanic & Hand Qualifier",
+   "location": "Manchester, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/enjet-aero/class-a-sheet-metal-mechanic-hand-qualifier?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "CNC Set-Up/Programmer",
+   "location": "Manchester, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$110,000\u2013$130,000/yr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/enjet-aero/cnc-set-up-programmer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Heat Treat Operator - Weekend Shift",
+   "location": "Huber Heights, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/enjet-aero/heat-treat-operator-weekend-shift?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Sierra Lobo",
    "title": "Mechanical Designer",
    "location": "Pasadena, CA",
@@ -6257,21 +7783,6 @@
   },
   {
    "company": "Astrolab",
-   "title": "Sr. Harness Technician",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$40\u2013$51/hr",
-   "field": "manufacturing",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-11",
-   "url": "https://spacejobs.now/jobs/astrolab/sr-harness-technician?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
    "title": "Sr. Dev Ops Engineer",
    "location": "Hawthorne, CA and 1 more",
    "states": [
@@ -6299,6 +7810,21 @@
    ],
    "posted": "2026-11-11",
    "url": "https://spacejobs.now/jobs/astrolab/gnc-engineer-all-levels?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Sr. Harness Technician",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$40\u2013$51/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/astrolab/sr-harness-technician?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -6374,6 +7900,21 @@
    ],
    "posted": "2026-11-11",
    "url": "https://spacejobs.now/jobs/jpl/jpl-postdoc-remote-sensing-data-analytics-for-mapping-and-modeling-forest-carbon-change?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Contracts Compliance Manager",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$100,000\u2013$150,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-contracts-compliance-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Observable Space",
@@ -6572,21 +8113,6 @@
   },
   {
    "company": "Beyond Gravity",
-   "title": "Manufacturing Engineer",
-   "location": "Trinity, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "field": "manufacturing",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/beyond-gravity/manufacturing-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Beyond Gravity",
    "title": "Technical Project Manager",
    "location": "Trinity, AL",
    "states": [
@@ -6599,6 +8125,21 @@
    ],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/beyond-gravity/technical-project-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Beyond Gravity",
+   "title": "Manufacturing Engineer",
+   "location": "Trinity, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/beyond-gravity/manufacturing-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Agile Space Industries",
@@ -6816,36 +8357,6 @@
   },
   {
    "company": "Sierra Lobo",
-   "title": "Sr. Opto-Mechanical Engineer",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "field": "mechanical-structures",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Sierra Lobo",
-   "title": "Thermal Analyst",
-   "location": "Milan, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": null,
-   "field": "mechanical-structures",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Sierra Lobo",
    "title": "Metrology Technician C",
    "location": "Las Cruces, NM",
    "states": [
@@ -6876,18 +8387,33 @@
   },
   {
    "company": "Sierra Lobo",
-   "title": "Business Development Specialist, Facilities and Collaboration",
+   "title": "Sr. Opto-Mechanical Engineer",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "mechanical-structures",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Sierra Lobo",
+   "title": "Thermal Analyst",
    "location": "Milan, OH",
    "states": [
     "OH"
    ],
    "pay": null,
-   "field": "business-programs",
+   "field": "mechanical-structures",
    "tags": [
     "f-1-opt-cpt"
    ],
    "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/sierra-lobo/business-development-specialist-facilities-and-collaboration?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -6963,6 +8489,21 @@
    ],
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-neat?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Sierra Lobo",
+   "title": "Business Development Specialist, Facilities and Collaboration",
+   "location": "Milan, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-09",
+   "url": "https://spacejobs.now/jobs/sierra-lobo/business-development-specialist-facilities-and-collaboration?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Sierra Lobo",
@@ -7084,22 +8625,6 @@
    "url": "https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Planet",
-   "title": "Customer Success Manager II, Commercial Markets",
-   "location": "San Francisco, CA and 1 more",
-   "states": [
-    "CA",
-    "CO"
-   ],
-   "pay": "$121,840\u2013$152,320/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-07",
-   "url": "https://spacejobs.now/jobs/planet/customer-success-manager-ii-commercial-markets?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "Viasat",
    "title": "Staff Embedded Software Engineer - 5G Devices & NTN Connectivity",
    "location": "Carlsbad, CA",
@@ -7173,6 +8698,21 @@
    "url": "https://spacejobs.now/jobs/jpl/mechanical-designer-iv?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "EnduroSat",
+   "title": "Flight Operations Engineer",
+   "location": "Sofia, Bulgaria and 1 more",
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "field": "launch-mission-ops",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-06",
+   "url": "https://spacejobs.now/jobs/endurosat/flight-operations-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Integrated Program Planner - SDA Programs",
    "location": "Sunnyvale, CA and 1 more",
@@ -7234,6 +8774,21 @@
    ],
    "posted": "2026-11-05",
    "url": "https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-sda-programs?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Financial Management Asc",
+   "location": "Englewood, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$55,700\u2013$103,400/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-asc?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Observable Space",
@@ -7405,6 +8960,54 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Financial Management Stf - E4",
+   "location": "Huntsville, AL and 6 more",
+   "states": [
+    "AL",
+    "LA",
+    "CO",
+    "PA"
+   ],
+   "pay": "$80,200\u2013$186,200/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-04",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Business Intelligence Developer II",
+   "location": "Boulder, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$125,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-04",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/business-intelligence-developer-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Propulsion Subsystem Engineer",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$108,000\u2013$165,000/yr",
+   "field": "propulsion",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-04",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-propulsion-subsystem-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Systems Engineer Sr Stf - Level 5",
    "location": "Fairfax, VA",
    "states": [
@@ -7479,6 +9082,22 @@
    ],
    "posted": "2026-11-03",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/material-handler-1st-shift-site-3?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Manufacturing Support Team Member Asc - E1",
+   "location": "Silverdale, WA and 1 more",
+   "states": [
+    "WA",
+    "AL"
+   ],
+   "pay": "$49,500\u2013$103,400/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-03",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-e1?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -7743,6 +9362,21 @@
    "url": "https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "EnduroSat",
+   "title": "Senior Thermal Engineer, Spacecraft",
+   "location": "Denver, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$110,000\u2013$160,000/yr",
+   "field": "mechanical-structures",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-02",
+   "url": "https://spacejobs.now/jobs/endurosat/senior-thermal-engineer-spacecraft?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Amazon Leo",
    "title": "Senior Manufacturing Test Engineer, Amazon Leo OISL",
    "location": "Redmond, Washington",
@@ -7804,6 +9438,22 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Electronics Engineer V, Responsible Engineer",
+   "location": "Sunnyvale, CA and 1 more",
+   "states": [
+    "CA",
+    "CO"
+   ],
+   "pay": "$161,300\u2013$299,500/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v-responsible-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Procurement Planning & Control Stf - E4",
    "location": "Highlands Ranch, CO",
    "states": [
@@ -7816,6 +9466,38 @@
    ],
    "posted": "2026-10-31",
    "url": "https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-stf-e4?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Guidance/Navigation/Control Engineering Stf - E4",
+   "location": "Huntsville, AL and 2 more",
+   "states": [
+    "AL",
+    "CA",
+    "CO"
+   ],
+   "pay": "$135,700\u2013$280,000/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Subcontract Administrator",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$135,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-subcontract-administrator?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -7846,6 +9528,21 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Systems Engineer-IT - E2",
+   "location": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$70,500\u2013$130,900/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-e2?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "CACI",
@@ -7984,18 +9681,18 @@
   },
   {
    "company": "Astrolab",
-   "title": "Sr. Program Systems Engineer",
+   "title": "Build Reliability Engineer",
    "location": "Hawthorne, CA",
    "states": [
     "CA"
    ],
-   "pay": "$150,000\u2013$180,000/yr",
-   "field": "systems-test",
+   "pay": "$92,000\u2013$140,000/yr",
+   "field": "quality-safety",
    "tags": [
     "f-1-opt-cpt"
    ],
    "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/sr-program-systems-engineer?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/astrolab/build-reliability-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -8119,21 +9816,6 @@
   },
   {
    "company": "Astrolab",
-   "title": "Build Reliability Engineer",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$92,000\u2013$140,000/yr",
-   "field": "quality-safety",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/build-reliability-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
    "title": "Lead Simulation Engineer",
    "location": "Hawthorne, CA and 1 more",
    "states": [
@@ -8191,6 +9873,21 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Astrolab",
+   "title": "Sr. Program Systems Engineer",
+   "location": "Hawthorne, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$150,000\u2013$180,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/astrolab/sr-program-systems-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Astrolab",
@@ -8525,21 +10222,6 @@
   },
   {
    "company": "Viasat",
-   "title": "Director, Strategy and Integration, Space Infrastructure",
-   "location": "Tempe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$180,500\u2013$285,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
    "title": "Senior Full Stack Software Engineer",
    "location": "Boston, MA",
    "states": [
@@ -8555,6 +10237,21 @@
   },
   {
    "company": "Viasat",
+   "title": "Director, Strategy and Integration, Space Infrastructure",
+   "location": "Tempe, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$180,500\u2013$285,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Viasat",
    "title": "Software Engineer - Access Edge Terminal Software",
    "location": "Duluth, GA",
    "states": [
@@ -8567,6 +10264,36 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/viasat/software-engineer-access-edge-terminal-software?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Material Program Manager II",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$70,000\u2013$115,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/material-program-manager-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Blue Canyon Technologies",
+   "title": "Sr. Material Program Manager",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$90,000\u2013$135,000/yr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/sr-material-program-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "E-Space",
@@ -8612,21 +10339,34 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Senior Software Engineer",
-   "location": "Highlands Ranch, CO and 2 more",
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Account Manager (Defense - Aviation Programs)",
+   "location": "Wichita, KS",
    "states": [
-    "CO",
-    "TX",
-    "MD"
+    "KS"
    ],
-   "pay": "$110,300\u2013$309,900/yr",
-   "field": "ground-software",
+   "pay": "$80,000\u2013$150,000/yr",
+   "field": "business-programs",
    "tags": [
     "f-1-opt-cpt"
    ],
    "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=intl-list"
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/account-manager-defense-aviation-programs?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Integration Manager",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$210,000\u2013$230,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-29",
+   "url": "https://spacejobs.now/jobs/endurosat/integration-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "ALL.SPACE",
@@ -8703,6 +10443,21 @@
    ],
    "posted": "2026-10-28",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/principal-rf-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Fleet Mechanic Asc",
+   "location": "Silverdale, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$31.39\u2013$48.02/hr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-28",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/fleet-mechanic-asc?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -9253,21 +11008,6 @@
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "JPL Postdoctoral Fellow - Integrated Photonics and Semiconductor Lasers for Quantum Applications",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$83,820/yr",
-   "field": "avionics-electrical",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-22",
-   "url": "https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-integrated-photonics-and-semiconductor-lasers-for-quantum?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Electrical Safety Engineer III",
    "location": "Pasadena, CA",
    "states": [
@@ -9280,6 +11020,21 @@
    ],
    "posted": "2026-10-22",
    "url": "https://spacejobs.now/jobs/jpl/electrical-safety-engineer-iii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "JPL Postdoctoral Fellow - Integrated Photonics and Semiconductor Lasers for Quantum Applications",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$83,820/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-22",
+   "url": "https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-integrated-photonics-and-semiconductor-lasers-for-quantum?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -9325,6 +11080,21 @@
    ],
    "posted": "2026-10-21",
    "url": "https://spacejobs.now/jobs/jpl/radiation-effects-test-engineer-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Harness Manufacturing Engineer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$100,000\u2013$135,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-21",
+   "url": "https://spacejobs.now/jobs/endurosat/harness-manufacturing-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -9580,6 +11350,36 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/software-integration-devsecops-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Software Simulation & Modeling Engineer",
+   "location": "Littleton, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$110,300\u2013$204,900/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-19",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-simulation-modeling-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Manager",
+   "location": "New Britain, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$100,000\u2013$140,000/yr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-19",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "AST SpaceMobile",
    "title": "Front Desk Security, 4th Shift, Site 4",
    "location": "Midland, Texas",
@@ -9788,6 +11588,36 @@
    ],
    "posted": "2026-10-15",
    "url": "https://spacejobs.now/jobs/lockheed-martin/solar-array-mechanic?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Engineer",
+   "location": "New Britain, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$80,000\u2013$120,000/yr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-15",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "EnduroSat",
+   "title": "Federal Contracts Lawyer",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$180,000\u2013$240,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-15",
+   "url": "https://spacejobs.now/jobs/endurosat/federal-contracts-lawyer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Amazon Leo",
@@ -10001,6 +11831,37 @@
    "url": "https://spacejobs.now/jobs/redwire/information-systems-security-officer-isso-lead-littleton-co?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Maintenance Trainer - E2",
+   "location": "Silverdale, WA and 1 more",
+   "states": [
+    "WA",
+    "GA"
+   ],
+   "pay": "$59,900\u2013$125,200/yr",
+   "field": "other",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-e2?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Safety Engineer - E2",
+   "location": "Silverdale, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$79,300\u2013$147,300/yr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-14",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/safety-engineer-e2?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "JPL Postdoc: Remote Sensing of WildFires",
    "location": "Pasadena, CA",
@@ -10147,6 +12008,21 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/5-axis-cnc-programmer-1st-shift-site-2?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Software Engineer - Embedded (Early-Mid Level)",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$80,000\u2013$120,000/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/software-engineer-embedded-early-mid-level?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Academic Part Time Intern",
    "location": "Pasadena, CA",
@@ -10239,6 +12115,21 @@
    "url": "https://spacejobs.now/jobs/loft-orbital/technical-recruiter-hardware?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "EnduroSat",
+   "title": "Program Manager",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$150,000\u2013$210,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-09",
+   "url": "https://spacejobs.now/jobs/endurosat/program-manager?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Systems Engineer-IT Stf - E4",
    "location": "King of Prussia, PA and 1 more",
@@ -10253,6 +12144,21 @@
    ],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Identification Clerk",
+   "location": "Cape Canaveral, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$19.94\u2013$33.07/hr",
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/identification-clerk?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -10283,6 +12189,21 @@
    ],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-stf-level-5-10k-sign-on?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Enjet Aero",
+   "title": "Quality Control Inspector - First Piece Inspector",
+   "location": "New Britain, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$25\u2013$42/hr",
+   "field": "quality-safety",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-first-piece-inspector?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Trinzic",
@@ -10343,6 +12264,21 @@
    ],
    "posted": "2026-10-07",
    "url": "https://spacejobs.now/jobs/loft-orbital/director-business-development-americas?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "RTX",
+   "title": "Systems Engineering Co-op - Boeing Platforms Displays (Summer/Fall)",
+   "location": "Cedar Rapids, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$37,000\u2013$82,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "internships"
+   ],
+   "posted": "2026-10-07",
+   "url": "https://spacejobs.now/jobs/rtx/systems-engineering-co-op-boeing-platforms-displays-summer-fall?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -10451,6 +12387,21 @@
    "url": "https://spacejobs.now/jobs/matter-intelligence/business-account-executive-insurance?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Technical Recruiter",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$50,000\u2013$70,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-06",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/technical-recruiter?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Hardware Quality Assurance Engineer II",
    "location": "Pasadena, CA",
@@ -10494,6 +12445,21 @@
    ],
    "posted": "2026-10-05",
    "url": "https://spacejobs.now/jobs/observable-space/sr-optical-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Field Service Engineer (Aircraft power and electrical systems)",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$75,000\u2013$95,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-05",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/field-service-engineer-aircraft-power-and-electrical-systems?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -10543,6 +12509,21 @@
    "url": "https://spacejobs.now/jobs/jpl/teamcenter-developer-iv?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "EnduroSat",
+   "title": "Senior Talent Partner",
+   "location": "Los Angeles, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$120,000\u2013$160,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-05",
+   "url": "https://spacejobs.now/jobs/endurosat/senior-talent-partner?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "E-Space",
    "title": "Core Software Engineer",
    "location": "Santa Clara, CA",
@@ -10584,6 +12565,37 @@
    ],
    "posted": "2026-10-01",
    "url": "https://spacejobs.now/jobs/lockheed-martin/machinist-dev-mech-elec-spec?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Electronics Engineer IV, Responsible Engineer",
+   "location": "Sunnyvale, CA and 1 more",
+   "states": [
+    "CA",
+    "CO"
+   ],
+   "pay": "$104,900\u2013$194,700/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-01",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-responsible-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Metal Finishing Technician - level 2",
+   "location": "Littleton, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$47,100\u2013$87,500/yr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-01",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/metal-finishing-technician-level-2?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -11332,6 +13344,21 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/manager-change-and-configuration-management?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Blue Canyon Technologies",
+   "title": "Propulsion Subsystem Engineer II",
+   "location": "Lafayette, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$80,000\u2013$130,000/yr",
+   "field": "propulsion",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-09-21",
+   "url": "https://spacejobs.now/jobs/blue-canyon-technologies/propulsion-subsystem-engineer-ii?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Inflection Space Systems",
    "title": "Spacecraft Analyst",
    "location": "Los Angeles, CA",
@@ -11360,6 +13387,21 @@
    ],
    "posted": "2026-09-20",
    "url": "https://spacejobs.now/jobs/inflection-space-systems/electrical-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Software Engineer (AHRS)",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$100,000\u2013$150,000/yr",
+   "field": "gnc-flight-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-09-18",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/software-engineer-ahrs?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Observable Space",
@@ -11873,6 +13915,21 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/production-planner-sr-n2?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Electrical Design Engineer (Li-ion Battery Management Systems)",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$90,000\u2013$130,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-08-26",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/electrical-design-engineer-li-ion-battery-management-systems?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "AST SpaceMobile",
    "title": "Fleet Scheduler Data Scientist",
    "location": "Lanham, Maryland",
@@ -12329,19 +14386,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/lead-satellite-mechanical-design-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "AST SpaceMobile",
-   "title": "Mechanical Design Engineer",
-   "location": "Remote (United States)",
-   "states": [],
-   "pay": null,
-   "field": "mechanical-structures",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-08-08",
-   "url": "https://spacejobs.now/jobs/ast-spacemobile/mechanical-design-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "E-Space",
    "title": "Senior Government Contracts Manager",
    "location": "Arlington, TX",
@@ -12706,6 +14750,21 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/ground-software-engineer-senior?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Software Certification Engineer (Software Verification Engineer)",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$70,000\u2013$110,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-07-02",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/software-certification-engineer-software-verification-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Gravitational-Wave Research Scientist III",
    "location": "Pasadena, CA",
@@ -13060,6 +15119,21 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/manufacturing-engineer-major-assembly?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Production Planner",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$60,000\u2013$80,000/yr",
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-06-02",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/production-planner?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "AST SpaceMobile",
    "title": "Driver, 1st Shift, Site 3",
    "location": "Midland, Texas",
@@ -13086,6 +15160,21 @@
    "tags": [],
    "posted": "2026-06-01",
    "url": "https://spacejobs.now/jobs/e-space/pv-design-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Electrical Design Engineer - Analog/Mixed",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$90,000\u2013$130,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-05-28",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/electrical-design-engineer-analog-mixed?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -13991,21 +16080,6 @@
   },
   {
    "company": "AST SpaceMobile",
-   "title": "Data Analyst",
-   "location": "Dallas, Texas",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "field": "ground-software",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-02-21",
-   "url": "https://spacejobs.now/jobs/ast-spacemobile/data-analyst?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "AST SpaceMobile",
    "title": "Process Engineer - SAT Ops",
    "location": "Dallas, Texas and 1 more",
    "states": [
@@ -14118,19 +16192,6 @@
    "tags": [],
    "posted": "2026-01-20",
    "url": "https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Telesat",
-   "title": "User Terminal Product Manager",
-   "location": "Ottawa, Canada and 1 more",
-   "states": [],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-01-15",
-   "url": "https://spacejobs.now/jobs/telesat/user-terminal-product-manager?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Matter Intelligence",
@@ -14692,6 +16753,21 @@
    "tags": [],
    "posted": "2025-04-14",
    "url": "https://spacejobs.now/jobs/e-space/senior-commercial-counsel?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Mid-Continent Instruments and Avionics",
+   "title": "Account Manager - OEM Aviation Program Sales",
+   "location": "Wichita, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$80,000\u2013$150,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2025-04-03",
+   "url": "https://spacejobs.now/jobs/mid-continent-instruments/account-manager-oem-aviation-program-sales?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Telesat",
