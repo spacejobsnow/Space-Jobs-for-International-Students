@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "64 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "74 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Rocketdyne, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**64 open at 19 companies, most at AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Astrolab. Updated 27 Dec 2026.**
+**74 open at 23 companies, most at AST SpaceMobile, Enjet Aero, Rocketdyne, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL). Updated 28 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Leonardo DRS** | [Supplier Quality Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/supplier-quality-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
+| **Rocketdyne** | [Associate Quality Analyst (Documentation)](https://spacejobs.now/jobs/rocketdyne/associate-quality-analyst-documentation?utm_source=github&utm_medium=intl-list) | Redmond, WA | $70,000–$95,000/yr | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | Dec 23 |
 | **Astrolab** | [Sr Supplier Development Engineer](https://spacejobs.now/jobs/astrolab/sr-supplier-development-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $160,000–$185,000/yr | Dec 22 |
 | **Agile Space Industries** | [Senior Quality Engineer II](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $130,000–$165,000/yr | Dec 21 |
@@ -23,6 +25,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Astrolab** | [Flight Reliability Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/flight-reliability-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $116,000–$218,000/yr | Dec 19 |
 | **Astrolab** | [Software Quality Engineer (All Levels)](https://spacejobs.now/jobs/astrolab/software-quality-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $130,000–$218,000/yr | Dec 19 |
 | **Lockheed Martin** | [NDT/NDI Test Engineer Supv - L3](https://spacejobs.now/jobs/lockheed-martin/ndt-ndi-test-engineer-supv-l3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 16 |
+| **GE Aerospace** | [GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-advanced-manufacturing-lab-ultrasonic-inspection-and-signal?utm_source=github&utm_medium=intl-list) | Niskayuna, NY | $1,000–$2,200/wk | Dec 16 |
 | **Enjet Aero** | [Director of QMS & Compliance](https://spacejobs.now/jobs/enjet-aero/director-of-qms-compliance?utm_source=github&utm_medium=intl-list) | Terre Haute, IN and 8 more |  | Dec 15 |
 | **Enjet Aero** | [Quality Control Inspector](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector?utm_source=github&utm_medium=intl-list) | Bloomfield, CT and 1 more |  | Dec 15 |
 | **EnduroSat** | [Quality Inspector](https://spacejobs.now/jobs/endurosat/quality-inspector?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $75,000–$95,000/yr | Dec 15 |
@@ -31,12 +34,16 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
 | **Blue Canyon Technologies** | [Quality Inspector II](https://spacejobs.now/jobs/blue-canyon-technologies/quality-inspector-ii?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $25.00–$38.00/hr | Dec 10 |
 | **Lockheed Martin** | [Insp Mechanical Mfg Sr](https://spacejobs.now/jobs/lockheed-martin/insp-mechanical-mfg-sr?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $30.93–$58.42/hr | Dec 3 |
+| **Rocketdyne** | [Lead, Quality Engineer - NDT Level III RT/PT](https://spacejobs.now/jobs/rocketdyne/lead-quality-engineer-ndt-level-iii-rt-pt?utm_source=github&utm_medium=intl-list) | Redmond, WA | $130,000–$170,000/yr | Dec 3 |
+| **BAE Systems** | [Quality Engineering Intern III (Summer 2027) Endicott, NY](https://spacejobs.now/jobs/bae-systems-space/quality-engineering-intern-iii-summer-2027-endicott-ny?utm_source=github&utm_medium=intl-list) | Endicott, NY | $46,437–$62,721/yr | Dec 2 |
 | **Blue Canyon Technologies** | [Sr. Quality Inspector](https://spacejobs.now/jobs/blue-canyon-technologies/sr-quality-inspector?utm_source=github&utm_medium=intl-list) | Boulder, CO | $28.00–$48.00/hr | Nov 26 |
 | **E-Space** | [Environmental and Safety Coordinator](https://spacejobs.now/jobs/e-space/environmental-and-safety-coordinator?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 25 |
+| **Rocketdyne** | [EHS Specialist (Training, Compliance, and Systems)](https://spacejobs.now/jobs/rocketdyne/ehs-specialist-training-compliance-and-systems?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $75,000–$90,000/yr | Nov 24 |
 | **Enjet Aero** | [Quality Project Specialist](https://spacejobs.now/jobs/enjet-aero/quality-project-specialist?utm_source=github&utm_medium=intl-list) | Farmington, CT |  | Nov 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Hardware Quality Assurance Engineer IV](https://spacejobs.now/jobs/jpl/hardware-quality-assurance-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $146,640–$175,552/yr | Nov 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Safety and Health Engineer II – Construction Safety Specialist](https://spacejobs.now/jobs/jpl/safety-and-health-engineer-ii-construction-safety-specialist?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $96,720–$119,600/yr | Nov 19 |
 | **Enjet Aero** | [Welding Inspector](https://spacejobs.now/jobs/enjet-aero/welding-inspector?utm_source=github&utm_medium=intl-list) | Malden, MA |  | Nov 18 |
+| **Rocketdyne** | [Senior Quality Engineer](https://spacejobs.now/jobs/rocketdyne/senior-quality-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $120,000–$140,000/yr | Nov 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Parts Engineer III (Microelectronics)](https://spacejobs.now/jobs/jpl/parts-engineer-iii-microelectronics?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $133,432–$164,424/yr | Nov 16 |
 | **MMA Design** | [Quality Engineer](https://spacejobs.now/jobs/mma-design/quality-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $75,000–$125,000/yr | Nov 13 |
 | **Viasat** | [Quality Engineering Technician](https://spacejobs.now/jobs/viasat/quality-engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $24.28–$38.46/hr | Nov 12 |
@@ -65,7 +72,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Hardware Quality Assurance Engineer II](https://spacejobs.now/jobs/jpl/hardware-quality-assurance-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $98,384–$116,688/yr | Oct 6 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=intl-list) | Orlando, FL | $90,800–$199,700/yr | Oct 6 |
 | **Virginia Space** | [Safety and Quality Intern](https://spacejobs.now/jobs/virginia-space/safety-and-quality-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Sep 30 |
+| **Rocketdyne** | [Assembly Inspector (2nd Shift)](https://spacejobs.now/jobs/rocketdyne/assembly-inspector-2nd-shift?utm_source=github&utm_medium=intl-list) | Redmond, WA | $28–$31.25/hr | Sep 29 |
+| **Rocketdyne** | [Associate Manager Quality Engineering](https://spacejobs.now/jobs/rocketdyne/associate-manager-quality-engineering?utm_source=github&utm_medium=intl-list) | Redmond, WA | $84,000–$156,000/yr | Aug 20 |
 | **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |
+| **Rocketdyne** | [Dimensional Inspector D](https://spacejobs.now/jobs/rocketdyne/dimensional-inspector-d?utm_source=github&utm_medium=intl-list) | Redmond, WA | $26.20–$56/hr | Aug 4 |
 | **AST SpaceMobile** | [Quality Inspector II, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 9 |
 | **Viasat** | [Product Quality Engineer](https://spacejobs.now/jobs/viasat/product-quality-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $64,500–$101,500/yr | May 28 |
 | **AST SpaceMobile** | [Metrology Technician (El Paso, TX → Midland, TX)](https://spacejobs.now/jobs/ast-spacemobile/metrology-technician-el-paso-tx-midland-tx?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Apr 26 |

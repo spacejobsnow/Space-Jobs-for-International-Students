@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "69 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "82 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Rocketdyne), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**69 open at 18 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space. Updated 27 Dec 2026.**
+**82 open at 24 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Rocketdyne. Updated 28 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,21 +13,31 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Oceaneering** | [Electrical Engineer I](https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 27 |
+| **BAE Systems** | [High School - Electrical Engineering Intern (C4ISR) - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/high-school-electrical-engineering-intern-c4isr-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $31,050–$41,940/yr | Dec 21 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
 | **Lockheed Martin** | [Electrical Engineering Intern](https://spacejobs.now/jobs/lockheed-martin/electrical-engineering-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 15 |
+| **Infleqtion** | [Summer 2027 Embedded Systems Intern - Time-Sensitive Networks](https://spacejobs.now/jobs/infleqtion/summer-2027-embedded-systems-intern-time-sensitive-networks?utm_source=github&utm_medium=intl-list) | Louisville, Illinois | $25–$35/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Engineer III (Power Systems Engineering)](https://spacejobs.now/jobs/jpl/system-engineer-iii-power-systems-engineering?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
+| **GE Aerospace** | [GE Aerospace Research - 2027 Internship: Electric Machines and Systems](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-2027-internship-electric-machines-and-systems?utm_source=github&utm_medium=intl-list) | Niskayuna, NY | $1,000–$2,200/wk | Dec 11 |
+| **GE Aerospace** | [GE Aerospace Research - 2027 Internship: Power Controls & Systems](https://spacejobs.now/jobs/ge-aerospace/ge-aerospace-research-2027-internship-power-controls-systems?utm_source=github&utm_medium=intl-list) | Niskayuna, NY | $1,000–$2,200/wk | Dec 11 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=intl-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 9 |
 | **Sierra Lobo** | [Electrical Engineer, Facilities](https://spacejobs.now/jobs/sierra-lobo/electrical-engineer-facilities?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Dec 8 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 7 |
+| **Rocketdyne** | [Specialist Analog Design Engineer](https://spacejobs.now/jobs/rocketdyne/specialist-analog-design-engineer?utm_source=github&utm_medium=intl-list) | Mason, OH |  | Dec 3 |
+| **Rocketdyne** | [Digital Hardware Design Engineer](https://spacejobs.now/jobs/rocketdyne/digital-hardware-design-engineer?utm_source=github&utm_medium=intl-list) | Mason, OH |  | Dec 3 |
 | **AST SpaceMobile** | [Lead Harness Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-harness-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 3 |
+| **BAE Systems** | [Electrical Engineering Intern (C4ISR) - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electrical-engineering-intern-c4isr-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $39,510–$53,370/yr | Dec 2 |
+| **BAE Systems** | [Electrical Engineering Intern - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $41,792–$56,449/yr | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Microdevices Engineer III](https://spacejobs.now/jobs/jpl/microdevices-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $137,592–$180,856/yr | Dec 1 |
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $138,466–$182,416/yr | Nov 20 |
 | **Lockheed Martin** | [Circuit Design Engineer V, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v-avionics?utm_source=github&utm_medium=intl-list) | Littleton, CO | $166,900–$309,900/yr | Nov 18 |
 | **Lockheed Martin** | [Circuit Design Engineering Senior Manager](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-senior-manager?utm_source=github&utm_medium=intl-list) | Littleton, CO | $205,300–$381,300/yr | Nov 16 |
 | **Lockheed Martin** | [Hardware Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-e2?utm_source=github&utm_medium=intl-list) | Littleton, CO and 2 more | $79,300–$163,700/yr | Nov 16 |
 | **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Nov 12 |
+| **Rocketdyne** | [Electrical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Mason, OH |  | Nov 12 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-ii-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |
@@ -47,10 +57,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II](https://spacejobs.now/jobs/jpl/electronics-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Electronics Engineer I](https://spacejobs.now/jobs/jpl/power-electronics-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Oct 19 |
 | **Kepler Communications** | [FPGA Digital Design Engineer](https://spacejobs.now/jobs/kepler/fpga-digital-design-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States, Canada) |  | Oct 16 |
+| **ATI** | [Summer 2027 Intern - Electrical Engineer](https://spacejobs.now/jobs/ati/summer-2027-intern-electrical-engineer?utm_source=github&utm_medium=intl-list) | Brackenridge, PA and 1 more |  | Oct 15 |
+| **ATI** | [Summer 2027 Intern - Process Controls and Automation](https://spacejobs.now/jobs/ati/summer-2027-intern-process-controls-and-automation?utm_source=github&utm_medium=intl-list) | Brackenridge, PA and 4 more |  | Oct 15 |
 | **Lockheed Martin** | [Electronics Engineer 5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-5?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 3 more | $116,100–$215,700/yr | Oct 14 |
-| **Observable Space** | [Sr. Electrical Engineer, Photonics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-photonics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA and 1 more |  | Oct 6 |
-| **Observable Space** | [Sr. Electrical Engineer, Avionics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-avionics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Oct 6 |
-| **Observable Space** | [Sr. Electrical Engineer, Lasercom](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-lasercom?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Oct 6 |
+| **Observable Space** | [Sr. Electrical Engineer, Photonics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-photonics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA and 1 more | $140,000–$190,000/yr • Offers Equity | Oct 6 |
+| **Observable Space** | [Sr. Electrical Engineer, Avionics](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-avionics?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $160,000–$200,000/yr • Offers Equity | Oct 6 |
+| **Observable Space** | [Sr. Electrical Engineer, Lasercom](https://spacejobs.now/jobs/observable-space/sr-electrical-engineer-lasercom?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $150,000–$190,000/yr • Offers Equity | Oct 6 |
 | **Lockheed Martin** | [Electronics Engineer IV, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-responsible-engineer?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $104,900–$194,700/yr | Oct 1 |
 | **Virginia Space** | [Electrical Engineer Intern](https://spacejobs.now/jobs/virginia-space/electrical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Lockheed Martin** | [Electronics Engineer III, Digital Circuit Design](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-digital-circuit-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,300–$204,900/yr | Sep 30 |
@@ -59,7 +71,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Inflection Space Systems** | [Electrical Engineer](https://spacejobs.now/jobs/inflection-space-systems/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 20 |
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA and 2 more |  | Sep 17 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
-| **Observable Space** | [Electrical Engineer](https://spacejobs.now/jobs/observable-space/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 11 |
+| **Observable Space** | [Electrical Engineer](https://spacejobs.now/jobs/observable-space/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $130,000–$150,000/yr • Offers Equity | Sep 11 |
+| **Rocketdyne** | [Analog Design Engineer (Electrical Engineering)](https://spacejobs.now/jobs/rocketdyne/analog-design-engineer-electrical-engineering?utm_source=github&utm_medium=intl-list) | Mason, OH |  | Sep 10 |
 | **Lockheed Martin** | [Electronics Engineer III, Orion, Ground Support Equipment (GSE)](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-orion-ground-support-equipment-gse?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Sep 9 |
 | **Lockheed Martin** | [Circuit Design Engineer IV-CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $135,700–$251,900/yr | Aug 31 |
 | **Lockheed Martin** | [Electronics Engineer IV, Responsible Product Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-responsible-product-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Aug 26 |

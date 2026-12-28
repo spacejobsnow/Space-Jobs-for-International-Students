@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "202 open space roles in Texas (AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "221 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**202 open at 9 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Firefly Aerospace, The Exploration Company. Updated 27 Dec 2026.**
+**221 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 28 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,8 +13,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=intl-list) | San Antonio, TX |  | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list) | Houston, TX | $99,000–$225,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Mid](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list) | Houston, TX | $61,900–$141,000/yr | Dec 27 |
+| **Oceaneering** | [Electrical Engineer I](https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 27 |
+| **BAE Systems** | [Contracts Intern III, Summer 2027 - Austin, TX](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=intl-list) | Austin, TX | $44,724–$60,326/yr | Dec 26 |
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
@@ -27,16 +30,22 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **Lockheed Martin** | [Classified Cyber Security Intern- Grand Prairie, TX](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-grand-prairie-tx?utm_source=github&utm_medium=intl-list) | Grand Prairie, TX | $20.14–$28.15/hr | Dec 14 |
 | **Lockheed Martin** | [Finance Summer Intern](https://spacejobs.now/jobs/lockheed-martin/finance-summer-intern?utm_source=github&utm_medium=intl-list) | Troy, AL and 1 more | $20.14–$28.15/hr | Dec 10 |
+| **Oceaneering** | [Soft Goods Designer II](https://spacejobs.now/jobs/oceaneering/soft-goods-designer-ii?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 10 |
 | **Lockheed Martin** | [IT Health Digital Solutions / AI Intern](https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=intl-list) | Fort Worth, TX and 6 more | $20.14–$28.15/hr | Dec 9 |
 | **E-Space** | [Employment Counsel](https://spacejobs.now/jobs/e-space/employment-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Maintenance HVAC Technician](https://spacejobs.now/jobs/e-space/maintenance-hvac-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Maintenance Technician](https://spacejobs.now/jobs/e-space/maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Electronics Maintenance Technician](https://spacejobs.now/jobs/e-space/electronics-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
+| **Oceaneering** | [VP, Supply Chain](https://spacejobs.now/jobs/oceaneering/vp-supply-chain?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
+| **BAE Systems** | [Eclipse RF Business and Site Operations Intern/Co-op (Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/eclipse-rf-business-and-site-operations-intern-co-op-spring-2027?utm_source=github&utm_medium=intl-list) | Dallas, TX | $38,500–$52,000/yr | Dec 3 |
 | **Lockheed Martin** | [Director, Deputy Orion Program Manager](https://spacejobs.now/jobs/lockheed-martin/director-deputy-orion-program-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $195,000–$350,000/yr | Dec 3 |
+| **Oceaneering** | [Design Engineering Intern](https://spacejobs.now/jobs/oceaneering/design-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 3 |
+| **Oceaneering** | [Installations Engineering Intern](https://spacejobs.now/jobs/oceaneering/installations-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 3 |
 | **AST SpaceMobile** | [Production Control Associate, 3rd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-3rd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **AST SpaceMobile** | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-2nd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **AST SpaceMobile** | [Vice President, IT](https://spacejobs.now/jobs/ast-spacemobile/vice-president-it?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 2 |
+| **Oceaneering** | [Systems and Reliability Engineering Intern](https://spacejobs.now/jobs/oceaneering/systems-and-reliability-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 2 |
 | **AST SpaceMobile** | [Production Supervisor- PLM Solar Panel- Shift 2](https://spacejobs.now/jobs/ast-spacemobile/production-supervisor-plm-solar-panel-shift-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Dec 1 |
 | **AST SpaceMobile** | [Manager, Network Engineering](https://spacejobs.now/jobs/ast-spacemobile/manager-network-engineering?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 1 |
 | **AST SpaceMobile** | [Senior Director, Facilities & Maintenance](https://spacejobs.now/jobs/ast-spacemobile/senior-director-facilities-maintenance?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 30 |
@@ -68,6 +77,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Bastion Technologies** | [General Applicant Submission](https://spacejobs.now/jobs/bastion-technologies/general-applicant-submission?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 9 |
 | **Aerodyne Industries** | [Program Finance Specialist - COSMOS COS-00320-024](https://spacejobs.now/jobs/aerodyne-industries/program-finance-specialist-cosmos-cos-00320-024?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$95,484/yr | Nov 9 |
 | **The Exploration Company** | [Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Nov 7 |
+| **Oceaneering** | [Historical Research Specialist - Summer Intern](https://spacejobs.now/jobs/oceaneering/historical-research-specialist-summer-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 5 |
 | **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 3 |
 | **AST SpaceMobile** | [Material Handler, 1st shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-1st-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 3 |
@@ -82,6 +92,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal Gateway Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-gateway-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal RF Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-rf-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
+| **Oceaneering** | [IMR System Design Engineering Intern](https://spacejobs.now/jobs/oceaneering/imr-system-design-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 28 |
 | **AST SpaceMobile** | [Driver, 2nd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/driver-2nd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $20.00/hr | Oct 26 |
 | **AST SpaceMobile** | [CNC Machinist - 5 Axis 3rd shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-5-axis-3rd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 26 |
 | **AST SpaceMobile** | [CNC Machinist - 5 Axis 2nd shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-5-axis-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 26 |
@@ -110,6 +121,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 1](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-1?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
+| **Oceaneering** | [SCM Intern, Global Planning](https://spacejobs.now/jobs/oceaneering/scm-intern-global-planning?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 15 |
 | **AST SpaceMobile** | [Maintenance Technician, 2nd Shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/maintenance-technician-2nd-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas | up to $42.00/hr | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician II 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-3rd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Maintenance Technician, 2nd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/maintenance-technician-2nd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | up to $42.00/hr | Oct 14 |
@@ -119,6 +131,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Material Handler/Cycle Counter/Kitting, 3rd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-cycle-counter-kitting-3rd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Material Handler, 2nd shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-2nd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 14 |
 | **E-Space** | [Senior Mechanical Systems Designer](https://spacejobs.now/jobs/e-space/senior-mechanical-systems-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Oct 14 |
+| **Oceaneering** | [C++ Robotics Algorithm Developer Intern](https://spacejobs.now/jobs/oceaneering/c-robotics-algorithm-developer-intern?utm_source=github&utm_medium=intl-list) | Austin, TX |  | Oct 14 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics, 4th shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics-4th-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 13 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics, 2nd shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics-2nd-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 13 |
 | **AST SpaceMobile** | [Driver, 3rd Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/driver-3rd-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $20.00/hr | Oct 13 |
@@ -128,7 +141,12 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [5-Axis CNC Programmer 1st shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/5-axis-cnc-programmer-1st-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas | $45.00–$55.00/hr | Oct 13 |
 | **Trinzic** | [Test Engineer - Spaceflight Hardware](https://spacejobs.now/jobs/trinzic/test-engineer-spaceflight-hardware?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 8 |
 | **AST SpaceMobile** | [Talent Acquisition Specialist](https://spacejobs.now/jobs/ast-spacemobile/talent-acquisition-specialist?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 7 |
+| **Oceaneering** | [Project Management Intern](https://spacejobs.now/jobs/oceaneering/project-management-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 7 |
+| **Oceaneering** | [IT SCM Business Analyst Intern](https://spacejobs.now/jobs/oceaneering/it-scm-business-analyst-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 6 |
 | **AST SpaceMobile** | [Technical Project Manager](https://spacejobs.now/jobs/ast-spacemobile/technical-project-manager?utm_source=github&utm_medium=intl-list) | Hyderabad, Telangana, India and 3 more |  | Oct 5 |
+| **Oceaneering** | [IT/OT CyberSecurity Intern](https://spacejobs.now/jobs/oceaneering/it-ot-cybersecurity-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 1 |
+| **Oceaneering** | [IT Security Architecture Intern](https://spacejobs.now/jobs/oceaneering/it-security-architecture-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 30 |
+| **Oceaneering** | [CyberSecurity SOC Intern](https://spacejobs.now/jobs/oceaneering/cybersecurity-soc-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 29 |
 | **E-Space** | [Supply Chain Coordinator](https://spacejobs.now/jobs/e-space/supply-chain-coordinator?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Sep 28 |
 | **AST SpaceMobile** | [Controls Engineer](https://spacejobs.now/jobs/ast-spacemobile/controls-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 28 |
 | **AST SpaceMobile** | [ATE RF Engineer](https://spacejobs.now/jobs/ast-spacemobile/ate-rf-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 27 |
@@ -137,6 +155,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Manufacturing Production Scheduler, 1st shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/manufacturing-production-scheduler-1st-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 24 |
 | **AST SpaceMobile** | [Associate Test Engineer- 2nd Shift](https://spacejobs.now/jobs/ast-spacemobile/associate-test-engineer-2nd-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 24 |
 | **AST SpaceMobile** | [Manufacturing Test & Debug Engineer BSD Midband Austin Flex](https://spacejobs.now/jobs/ast-spacemobile/manufacturing-test-debug-engineer-bsd-midband-austin-flex?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 23 |
+| **Oceaneering** | [C++ Software Intern](https://spacejobs.now/jobs/oceaneering/c-software-intern?utm_source=github&utm_medium=intl-list) | Austin, TX and 1 more |  | Sep 23 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
 | **AST SpaceMobile** | [Associate Test Engineer (Electrical)](https://spacejobs.now/jobs/ast-spacemobile/associate-test-engineer-electrical?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 16 |
 | **E-Space** | [E-Space 2027 Summer Internship, Arlington TX](https://spacejobs.now/jobs/e-space/e-space-2027-summer-internship-arlington-tx?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Sep 11 |

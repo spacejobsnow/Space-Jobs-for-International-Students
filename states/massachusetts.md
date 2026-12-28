@@ -5,7 +5,7 @@ description: "17 open space roles in Massachusetts (Enjet Aero, Tomorrow.io, MIT
 
 # Space jobs in Massachusetts open to international students
 
-**17 open at 5 companies, most at Enjet Aero, Tomorrow.io, MIT Lincoln Laboratory, Center for Astrophysics, Harvard & Smithsonian, Viasat. Updated 27 Dec 2026.**
+**17 open at 5 companies, most at Enjet Aero, Tomorrow.io, MIT Lincoln Laboratory, Center for Astrophysics, Harvard & Smithsonian, Viasat. Updated 28 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/massachusetts?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -24,9 +24,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [Senior Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/senior-manufacturing-process-engineer?utm_source=github&utm_medium=intl-list) | Malden, MA |  | Dec 7 |
 | **Enjet Aero** | [Welding Inspector](https://spacejobs.now/jobs/enjet-aero/welding-inspector?utm_source=github&utm_medium=intl-list) | Malden, MA |  | Nov 18 |
 | **Enjet Aero** | [Press Operator](https://spacejobs.now/jobs/enjet-aero/press-operator?utm_source=github&utm_medium=intl-list) | Malden, MA and 1 more |  | Nov 18 |
-| **Tomorrow.io** | [Business Development Representative](https://spacejobs.now/jobs/tomorrow-io/business-development-representative?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts |  | Nov 16 |
+| **Tomorrow.io** | [Business Development Representative](https://spacejobs.now/jobs/tomorrow-io/business-development-representative?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts | $60,000–$65,000/yr | Nov 16 |
 | **Enjet Aero** | [Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer?utm_source=github&utm_medium=intl-list) | Malden, MA and 1 more |  | Nov 16 |
-| **Tomorrow.io** | [Enterprise Account Manager](https://spacejobs.now/jobs/tomorrow-io/enterprise-account-manager?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts |  | Nov 12 |
-| **Tomorrow.io** | [Enterprise Customer Success Manager](https://spacejobs.now/jobs/tomorrow-io/enterprise-customer-success-manager?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts |  | Nov 12 |
+| **Tomorrow.io** | [Enterprise Account Manager](https://spacejobs.now/jobs/tomorrow-io/enterprise-account-manager?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts | $100,000–$135,000/yr | Nov 12 |
+| **Tomorrow.io** | [Enterprise Customer Success Manager](https://spacejobs.now/jobs/tomorrow-io/enterprise-customer-success-manager?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts | $100,000–$125,000/yr | Nov 12 |
 | **Viasat** | [Senior Full Stack Software Engineer](https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Boston, MA | $165,000–$260,500/yr | Oct 30 |
 | **Tomorrow.io** | [Enterprise Account Executive](https://spacejobs.now/jobs/tomorrow-io/enterprise-account-executive?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts |  | Jun 25 |
