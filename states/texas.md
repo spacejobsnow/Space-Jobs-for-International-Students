@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "221 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "220 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**221 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 29 Dec 2026.**
+**220 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,10 +13,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=intl-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | Dec 28 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=intl-list) | San Antonio, TX |  | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list) | Houston, TX | $99,000–$225,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Mid](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list) | Houston, TX | $61,900–$141,000/yr | Dec 27 |
-| **Oceaneering** | [Electrical Engineer I](https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 27 |
 | **BAE Systems** | [Contracts Intern III, Summer 2027 - Austin, TX](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=intl-list) | Austin, TX | $44,724–$60,326/yr | Dec 26 |
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
@@ -37,7 +37,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Maintenance HVAC Technician](https://spacejobs.now/jobs/e-space/maintenance-hvac-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Maintenance Technician](https://spacejobs.now/jobs/e-space/maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **E-Space** | [Electronics Maintenance Technician](https://spacejobs.now/jobs/e-space/electronics-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
-| **Oceaneering** | [VP, Supply Chain](https://spacejobs.now/jobs/oceaneering/vp-supply-chain?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
 | **BAE Systems** | [Eclipse RF Business and Site Operations Intern/Co-op (Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/eclipse-rf-business-and-site-operations-intern-co-op-spring-2027?utm_source=github&utm_medium=intl-list) | Dallas, TX | $38,500–$52,000/yr | Dec 3 |
 | **Lockheed Martin** | [Director, Deputy Orion Program Manager](https://spacejobs.now/jobs/lockheed-martin/director-deputy-orion-program-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $195,000–$350,000/yr | Dec 3 |
 | **Oceaneering** | [Design Engineering Intern](https://spacejobs.now/jobs/oceaneering/design-engineering-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 3 |

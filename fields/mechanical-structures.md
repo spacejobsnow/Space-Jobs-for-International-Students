@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "80 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "79 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**80 open at 26 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Lockheed Martin. Updated 29 Dec 2026.**
+**79 open at 25 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Lockheed Martin. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -76,7 +76,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/virginia-space/mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Structural Systems Engineer II](https://spacejobs.now/jobs/jpl/structural-systems-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $114,608–$139,880/yr | Sep 25 |
 | **ATI** | [Summer 2027 Research and Development Intern](https://spacejobs.now/jobs/ati/summer-2027-research-and-development-intern?utm_source=github&utm_medium=intl-list) | Monroe, NC |  | Sep 23 |
-| **Inflection Space Systems** | [Spacecraft Analyst](https://spacejobs.now/jobs/inflection-space-systems/spacecraft-analyst?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 20 |
 | **Observable Space** | [Mechanical Engineer - Structural Analyst](https://spacejobs.now/jobs/observable-space/mechanical-engineer-structural-analyst?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $100,000–$140,000/yr • Offers Equity | Sep 17 |
 | **Observable Space** | [Mechanical Engineer](https://spacejobs.now/jobs/observable-space/mechanical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $100,000–$140,000/yr • Offers Equity | Sep 16 |
 | **Infleqtion** | [Staff Mechanical Engineer (QSS)](https://spacejobs.now/jobs/infleqtion/staff-mechanical-engineer-qss?utm_source=github&utm_medium=intl-list) | Louisville, Colorado |  | Sep 4 |

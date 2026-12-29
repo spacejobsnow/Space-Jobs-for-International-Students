@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "241 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "241 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**241 open at 50 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat. Updated 29 Dec 2026.**
+**241 open at 49 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Mid-Continent Instruments and Avionics** | [Product Strategy Manager](https://spacejobs.now/jobs/mid-continent-instruments/product-strategy-manager?utm_source=github&utm_medium=intl-list) | Wichita, KS | $110,000–$150,000/yr | Dec 28 |
 | **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 27 |
 | **Southwest Research Institute** | [Administrative Coordinator - Sr. Administrative Coordinator - Space Science Support - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/administrative-coordinator-sr-administrative-coordinator-space-science-support-boulder-co?utm_source=github&utm_medium=intl-list) | Boulder, CO |  | Dec 27 |
 | **BAE Systems** | [Electronic Systems Finance Intern III, Summer 2027 (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/electronic-systems-finance-intern-iii-summer-2027-hybrid?utm_source=github&utm_medium=intl-list) | Endicott, NY and 1 more | $36,593–$54,841/yr | Dec 26 |
@@ -158,6 +159,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Integrated Program Planner Sr - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-sr-sda-programs?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $81,500–$151,300/yr | Nov 5 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - SDA Programs](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-sda-programs?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $55,700–$103,400/yr | Nov 5 |
 | **Lockheed Martin** | [Financial Management Asc](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc?utm_source=github&utm_medium=intl-list) | Englewood, CO | $55,700–$103,400/yr | Nov 5 |
+| **Astrolab** | [Business Development Specialist](https://spacejobs.now/jobs/astrolab/business-development-specialist?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$120,000/yr | Nov 4 |
 | **Lockheed Martin** | [Financial Management Stf - E4](https://spacejobs.now/jobs/lockheed-martin/financial-management-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 6 more | $80,200–$186,200/yr | Nov 4 |
 | **Lockheed Martin** | [Technical Trainer](https://spacejobs.now/jobs/lockheed-martin/technical-trainer?utm_source=github&utm_medium=intl-list) | MS and 3 more | $59,900–$139,100/yr | Nov 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist III](https://spacejobs.now/jobs/jpl/communications-specialist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $108,888–$133,016/yr | Nov 3 |
@@ -235,10 +237,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Contracts Manager](https://spacejobs.now/jobs/rocketdyne/contracts-manager?utm_source=github&utm_medium=intl-list) | Redmond, WA | $79,000–$147,000/yr | Aug 4 |
 | **Matter Intelligence** | [Chief of Staff](https://spacejobs.now/jobs/matter-intelligence/chief-of-staff?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
 | **Matter Intelligence** | [Head of Commercial Business](https://spacejobs.now/jobs/matter-intelligence/head-of-commercial-business?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
-| **Planet** | [Senior Director, Global Talent Acquisition](https://spacejobs.now/jobs/planet/senior-director-global-talent-acquisition?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $231,500–$289,400/yr | Jul 29 |
 | **E-Space** | [Senior Project Manager, Bus Systems](https://spacejobs.now/jobs/e-space/senior-project-manager-bus-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jul 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist II](https://spacejobs.now/jobs/jpl/communications-specialist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,360–$107,432/yr | Jul 27 |
-| **Airbus U.S. Space & Defense** | [Manager (Operational Excellence)](https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-operational-excellence?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Jul 14 |
 | **Amazon Leo** | [Sales Operations Lead - Aviation](https://spacejobs.now/jobs/amazon-leo/sales-operations-lead-aviation?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $133,900–$181,200/yr | Jul 8 |
 | **Tomorrow.io** | [Enterprise Account Executive](https://spacejobs.now/jobs/tomorrow-io/enterprise-account-executive?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts |  | Jun 25 |
 | **Amazon Leo** | [Sr. Regulatory Affairs Specialist , Medical Devices Operational Compliance Center (MD-OCC)](https://spacejobs.now/jobs/amazon-leo/sr-regulatory-affairs-specialist-medical-devices-operational-compliance-center-md-occ?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $171,000–$231,400/yr | Jun 12 |

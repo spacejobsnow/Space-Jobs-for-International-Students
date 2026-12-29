@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "70 open space roles in Florida (Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Airbus U.S. Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "69 open space roles in Florida (Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, ASRC Federal), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**70 open at 11 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Airbus U.S. Space & Defense. Updated 29 Dec 2026.**
+**69 open at 11 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, ASRC Federal. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -22,6 +22,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Financial Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list) | virtual two, Colombia and 10 more |  | Dec 22 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **Lockheed Martin** | [AI Factory Apps team-Intern](https://spacejobs.now/jobs/lockheed-martin/ai-factory-apps-team-intern?utm_source=github&utm_medium=intl-list) | GA and 4 more | $20.14–$28.15/hr | Dec 21 |
+| **Republic Space** | [Software Testing Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/software-testing-engineer?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 21 |
 | **Rocketdyne** | [Associate Materials and Process Engineer](https://spacejobs.now/jobs/rocketdyne/associate-materials-and-process-engineer?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $60,000–$90,000/yr | Dec 19 |
 | **Lockheed Martin** | [Project Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/project-engineering-sr-mgr-l6?utm_source=github&utm_medium=intl-list) | Titusville, FL and 1 more | $158,700–$368,400/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
@@ -66,8 +67,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **CACI** | [Manufacturing Electrical Test Engineer](https://spacejobs.now/jobs/caci/manufacturing-electrical-test-engineer?utm_source=github&utm_medium=intl-list) | Orlando, FL | $85,800–$180,200/yr | Sep 1 |
 | **Lockheed Martin** | [Program Material Manager](https://spacejobs.now/jobs/lockheed-martin/program-material-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Aug 31 |
 | **Rocketdyne** | [Lead, Instrumentation & Controls Engineer](https://spacejobs.now/jobs/rocketdyne/lead-instrumentation-controls-engineer?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $110,500–$210,500/yr | Aug 4 |
-| **Airbus U.S. Space & Defense** | [Controls and Automation Engineer III](https://spacejobs.now/jobs/airbus-us-space-and-defense/controls-and-automation-engineer-iii?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Jul 21 |
-| **Airbus U.S. Space & Defense** | [Manager (Operational Excellence)](https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-operational-excellence?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Jul 14 |
 | **AST SpaceMobile** | [Mechanisms Launch Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-launch-engineer?utm_source=github&utm_medium=intl-list) | Titusville, Florida |  | Jul 13 |
 | **AST SpaceMobile** | [Battery Production & Test Supervisor](https://spacejobs.now/jobs/ast-spacemobile/battery-production-test-supervisor?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Apr 20 |
 | **Telesat** | [Customer Solutions Engineer - LATAM](https://spacejobs.now/jobs/telesat/customer-solutions-engineer-latam?utm_source=github&utm_medium=intl-list) | Florida and 1 more |  | Mar 18 |

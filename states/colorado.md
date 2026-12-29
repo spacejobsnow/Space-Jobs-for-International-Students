@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "172 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "170 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**172 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 29 Dec 2026.**
+**170 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -33,7 +33,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Contracts Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/contracts-management-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO | $81,500–$151,300/yr | Dec 22 |
 | **Blue Canyon Technologies** | [Director of Accounting & Reporting](https://spacejobs.now/jobs/blue-canyon-technologies/director-of-accounting-reporting?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $150,000–$175,000/yr | Dec 22 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
-| **Agile Space Industries** | [AI Integrations and Automations Engineer](https://spacejobs.now/jobs/agile-space-industries/ai-integrations-and-automations-engineer?utm_source=github&utm_medium=intl-list) | Durango, CO | $124,000–$170,000/yr | Dec 21 |
 | **Loft Orbital** | [Backend Engineer - Execution & Insights](https://spacejobs.now/jobs/loft-orbital/backend-engineer-execution-insights?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Dec 21 |
 | **Agile Space Industries** | [Senior Quality Engineer II](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $130,000–$165,000/yr | Dec 21 |
 | **Lockheed Martin** | [Global Supply Chain - Intern](https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 1 more | $20.14–$28.15/hr | Dec 21 |
@@ -129,7 +128,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **EnduroSat** | [Senior Thermal Engineer, Spacecraft](https://spacejobs.now/jobs/endurosat/senior-thermal-engineer-spacecraft?utm_source=github&utm_medium=intl-list) | Denver, CO | $110,000–$160,000/yr | Nov 2 |
 | **Lockheed Martin** | [Electronics Engineer V, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v-responsible-engineer?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $161,300–$299,500/yr | Oct 31 |
 | **Lockheed Martin** | [Procurement Planning & Control Stf - E4](https://spacejobs.now/jobs/lockheed-martin/procurement-planning-control-stf-e4?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO | $100,200–$186,200/yr | Oct 31 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $135,700–$280,000/yr | Oct 31 |
 | **Blue Canyon Technologies** | [Sr. Subcontract Administrator](https://spacejobs.now/jobs/blue-canyon-technologies/sr-subcontract-administrator?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $90,000–$135,000/yr | Oct 30 |
 | **Lockheed Martin** | [Circuit Design Engineer III - CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $91,200–$204,900/yr | Oct 30 |
 | **Lockheed Martin** | [Systems Engineer-IT - E2](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-e2?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $70,500–$130,900/yr | Oct 30 |

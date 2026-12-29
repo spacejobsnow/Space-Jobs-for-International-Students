@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "82 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Rocketdyne), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "80 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**82 open at 24 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Rocketdyne. Updated 29 Dec 2026.**
+**80 open at 22 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, Observable Space. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Oceaneering** | [Electrical Engineer I](https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 27 |
 | **BAE Systems** | [High School - Electrical Engineering Intern (C4ISR) - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/high-school-electrical-engineering-intern-c4isr-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $31,050–$41,940/yr | Dec 21 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=intl-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | Dec 17 |
@@ -68,7 +67,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Electronics Engineer III, Digital Circuit Design](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-digital-circuit-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,300–$204,900/yr | Sep 30 |
 | **AST SpaceMobile** | [Controls Engineer](https://spacejobs.now/jobs/ast-spacemobile/controls-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 28 |
 | **Lockheed Martin** | [Electro-Optical Engineer Staff IV](https://spacejobs.now/jobs/lockheed-martin/electro-optical-engineer-staff-iv?utm_source=github&utm_medium=intl-list) | Louisville, CO | $135,700–$251,900/yr | Sep 21 |
-| **Inflection Space Systems** | [Electrical Engineer](https://spacejobs.now/jobs/inflection-space-systems/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA |  | Sep 20 |
 | **Rocket Lab** | [Electrical Engineering Intern Summer 2027](https://spacejobs.now/jobs/rocket-lab/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA and 2 more |  | Sep 17 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
 | **Observable Space** | [Electrical Engineer](https://spacejobs.now/jobs/observable-space/electrical-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $130,000–$150,000/yr • Offers Equity | Sep 11 |

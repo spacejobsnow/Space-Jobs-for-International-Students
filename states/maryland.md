@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Maryland open to international students"
-description: "34 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Telesat, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "35 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Trinzic, Telesat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Maryland open to international students
 
-**34 open at 5 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Telesat, Johns Hopkins APL. Updated 29 Dec 2026.**
+**35 open at 6 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Trinzic, Telesat. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=intl-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | Dec 28 |
 | **AST SpaceMobile** | [GNC Lead](https://spacejobs.now/jobs/ast-spacemobile/gnc-lead?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
 | **ASRC Federal** | [Senior Program Manager](https://spacejobs.now/jobs/asrc-federal/senior-program-manager?utm_source=github&utm_medium=intl-list) | Suitland-Silver Hill, MD |  | Dec 21 |

@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "125 open software and it roles at US space companies (Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "124 open software and it roles at US space companies (Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**125 open at 27 companies, most at Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, Amazon Leo. Updated 29 Dec 2026.**
+**124 open at 28 companies, most at Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,17 +13,15 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=intl-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | Dec 28 |
 | **Parsons** | [Jr. Cloud Operations Engineer](https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $74,800–$130,900/yr | Dec 27 |
 | **NSF National Center for Atmospheric Research (NCAR)** | [Scientific Computing and HPC Intern (SIParCS), Summer 2027](https://spacejobs.now/jobs/nsf-ncar/scientific-computing-and-hpc-intern-siparcs-summer-2027?utm_source=github&utm_medium=intl-list) | Boulder, CO | $23.41–$28.32/hr | Dec 25 |
 | **Blue Canyon Technologies** | [Software Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/software-engineer-ii?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $90,000–$130,000/yr | Dec 24 |
 | **PlanetiQ** | [Software Engineer, Weather Forecast Verification](https://spacejobs.now/jobs/planetiq/software-engineer-weather-forecast-verification?utm_source=github&utm_medium=intl-list) | Golden, CO | $120,000–$160,000/yr | Dec 23 |
-| **CACI** | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://spacejobs.now/jobs/caci/configuration-control-data-management-co-op-spring-summer-2027?utm_source=github&utm_medium=intl-list) | Danbury, CT | $45,900–$91,900/yr | Dec 23 |
 | **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |
 | **Infleqtion** | [Summer 2027 Internship - Quantum Software (QSW)](https://spacejobs.now/jobs/infleqtion/summer-2027-internship-quantum-software-qsw?utm_source=github&utm_medium=intl-list) | Chicago, Illinois |  | Dec 22 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
-| **Agile Space Industries** | [AI Integrations and Automations Engineer](https://spacejobs.now/jobs/agile-space-industries/ai-integrations-and-automations-engineer?utm_source=github&utm_medium=intl-list) | Durango, CO | $124,000–$170,000/yr | Dec 21 |
 | **Loft Orbital** | [Backend Engineer - Execution & Insights](https://spacejobs.now/jobs/loft-orbital/backend-engineer-execution-insights?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Dec 21 |
-| **Amazon Leo** | [Front End Engineer, Amazon Leo - Deployment & Release Engineering](https://spacejobs.now/jobs/amazon-leo/front-end-engineer-amazon-leo-deployment-release-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 21 |
 | **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | Dec 18 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **Amazon Leo** | [Senior Manager, Ground Software Development, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ground-software-development-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
@@ -63,6 +61,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Sr EBS Developer – Integrations and Reports](https://spacejobs.now/jobs/viasat/sr-ebs-developer-integrations-and-reports?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Viasat** | [SR EBS DEVELOPER – Code and Triggers](https://spacejobs.now/jobs/viasat/sr-ebs-developer-code-and-triggers?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Loft Orbital** | [Backend Engineer - Mission Experiences](https://spacejobs.now/jobs/loft-orbital/backend-engineer-mission-experiences?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 2 more |  | Nov 24 |
+| **Planet** | [Senior Security Engineer](https://spacejobs.now/jobs/planet/senior-security-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) | $153,000–$191,300/yr | Nov 21 |
 | **Viasat** | [Senior Software Engineer](https://spacejobs.now/jobs/viasat/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $140,500–$221,500/yr | Nov 20 |
 | **Lawrence Livermore National Laboratory** | [Computing Graduate Student Intern - Spring 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-graduate-student-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $10,215/mo | Nov 20 |
 | **Lawrence Livermore National Laboratory** | [Computing Graduate Student Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-graduate-student-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $10,215/mo | Nov 20 |
@@ -109,13 +108,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Oceaneering** | [IT/OT CyberSecurity Intern](https://spacejobs.now/jobs/oceaneering/it-ot-cybersecurity-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Oct 1 |
 | **Virginia Space** | [IT Intern](https://spacejobs.now/jobs/virginia-space/it-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
+| **Oceaneering** | [IT Security Architecture Intern](https://spacejobs.now/jobs/oceaneering/it-security-architecture-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 30 |
 | **Oceaneering** | [CyberSecurity SOC Intern](https://spacejobs.now/jobs/oceaneering/cybersecurity-soc-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 29 |
 | **Lawrence Livermore National Laboratory** | [Data Science Institute Graduate Student Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/data-science-institute-graduate-student-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $10,215/mo | Sep 28 |
 | **Oceaneering** | [C++ Software Intern](https://spacejobs.now/jobs/oceaneering/c-software-intern?utm_source=github&utm_medium=intl-list) | Austin, TX and 1 more |  | Sep 23 |
 | **Loft Orbital** | [IT Administrator](https://spacejobs.now/jobs/loft-orbital/it-administrator?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$140,000/yr | Sep 22 |
 | **E-Space** | [SIM Management, 5G Core Engineer](https://spacejobs.now/jobs/e-space/sim-management-5g-core-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $170,000–$200,000/yr | Sep 16 |
 | **Lawrence Livermore National Laboratory** | [Data Science Institute Undergraduate Student Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/data-science-institute-undergraduate-student-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Sep 16 |
-| **Amazon Leo** | [Support Engineer, Amazon Leo Enterprise Customer Support](https://spacejobs.now/jobs/amazon-leo/support-engineer-amazon-leo-enterprise-customer-support?utm_source=github&utm_medium=intl-list) | Arlington, Virginia and 1 more |  | Sep 14 |
 | **Loft Orbital** | [Full Stack Engineer - Marketplace](https://spacejobs.now/jobs/loft-orbital/full-stack-engineer-marketplace?utm_source=github&utm_medium=intl-list) | Golden, CO and 2 more |  | Sep 7 |
 | **Lawrence Livermore National Laboratory** | [Computing Community College Student Intern - Technical Internship Program Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-community-college-student-intern-technical-internship-program-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California |  | Sep 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Lead Software Engineer- Uplink Systems](https://spacejobs.now/jobs/jpl/lead-software-engineer-uplink-systems?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,872–$215,384/yr | Sep 1 |

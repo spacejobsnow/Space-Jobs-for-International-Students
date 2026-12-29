@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "72 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "71 open space roles in Virginia (Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**72 open at 15 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Amazon Leo. Updated 29 Dec 2026.**
+**71 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -84,4 +84,3 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Logistics Support Intern](https://spacejobs.now/jobs/virginia-space/logistics-support-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
 | **Virginia Space** | [Graduate Management Summer Associate](https://spacejobs.now/jobs/virginia-space/graduate-management-summer-associate?utm_source=github&utm_medium=intl-list) | Norfolk, VA | $26/hr | Sep 30 |
 | **Virginia Space** | [Financial Analyst Intern](https://spacejobs.now/jobs/virginia-space/financial-analyst-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $22/hr | Sep 30 |
-| **Amazon Leo** | [Support Engineer, Amazon Leo Enterprise Customer Support](https://spacejobs.now/jobs/amazon-leo/support-engineer-amazon-leo-enterprise-customer-support?utm_source=github&utm_medium=intl-list) | Arlington, Virginia and 1 more |  | Sep 14 |

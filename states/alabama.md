@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "33 open space roles in Alabama (Lockheed Martin, Stellar Solutions, Beyond Gravity, TriVector Services, ALL.SPACE), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "33 open space roles in Alabama (Lockheed Martin, Stellar Solutions, ALL.SPACE, TriVector Services, Beyond Gravity), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**33 open at 7 companies, most at Lockheed Martin, Stellar Solutions, Beyond Gravity, TriVector Services, ALL.SPACE. Updated 29 Dec 2026.**
+**33 open at 8 companies, most at Lockheed Martin, Stellar Solutions, ALL.SPACE, TriVector Services, Beyond Gravity. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $53,130–$79,695/yr | Dec 28 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **TriVector Services** | [HLS Propulsion Design Engineer](https://spacejobs.now/jobs/trivector-services/hls-propulsion-design-engineer?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Dec 22 |
 | **Lockheed Martin** | [Financial Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list) | virtual two, Colombia and 10 more |  | Dec 22 |
@@ -41,7 +42,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Technical Trainer](https://spacejobs.now/jobs/lockheed-martin/technical-trainer?utm_source=github&utm_medium=intl-list) | MS and 3 more | $59,900–$139,100/yr | Nov 3 |
 | **Lockheed Martin** | [Manufacturing Support Team Member Asc - E1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-e1?utm_source=github&utm_medium=intl-list) | Silverdale, WA and 1 more | $49,500–$103,400/yr | Nov 3 |
 | **Lockheed Martin** | [Systems Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 10 more | $104,900–$243,500/yr | Nov 3 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=intl-list) | Huntsville, AL and 2 more | $135,700–$280,000/yr | Oct 31 |
 | **ALL.SPACE** | [Supplier Quality Manager](https://spacejobs.now/jobs/all-space/supplier-quality-manager?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 29 |
 | **ALL.SPACE** | [Product Manager - Hydra Core Terminal](https://spacejobs.now/jobs/all-space/product-manager-hydra-core-terminal?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 19 |
 | **Lockheed Martin** | [Electronics Engineer 5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-5?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 3 more | $116,100–$215,700/yr | Oct 14 |

@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "63 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "64 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, PlanetiQ), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**63 open at 18 companies, most at NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, PlanetiQ. Updated 29 Dec 2026.**
+**64 open at 19 companies, most at NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, PlanetiQ. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $53,130–$79,695/yr | Dec 28 |
 | **Southwest Research Institute** | [Lead Engineer - Principal Engineer - Laser Development Engineer - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/lead-engineer-principal-engineer-laser-development-engineer-boulder-co?utm_source=github&utm_medium=intl-list) | Boulder, CO |  | Dec 27 |
 | **MIT Lincoln Laboratory** | [Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24](https://spacejobs.now/jobs/mit-lincoln-laboratory/human-health-and-performance-systems-co-op-january-august-2027-group-02-24?utm_source=github&utm_medium=intl-list) | Lexington, MA | $25–$32/hr | Dec 26 |
 | **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL | $6,000 for 10 weeks | Dec 25 |

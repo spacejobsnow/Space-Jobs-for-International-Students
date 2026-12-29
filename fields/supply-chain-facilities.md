@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "105 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Enjet Aero), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "104 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**105 open at 22 companies, most at AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Enjet Aero. Updated 29 Dec 2026.**
+**104 open at 22 companies, most at AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, NASA Jet Propulsion Laboratory (JPL). Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -40,7 +40,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Facilities Development Lead](https://spacejobs.now/jobs/e-space/facilities-development-lead?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **Agile Space Industries** | [Work-in-progress (WIP) Coordinator I](https://spacejobs.now/jobs/agile-space-industries/work-in-progress-wip-coordinator-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $19–$24/hr | Dec 4 |
 | **Rocket Lab** | [Senior Inventory Coordinator I](https://spacejobs.now/jobs/rocket-lab/senior-inventory-coordinator-i?utm_source=github&utm_medium=intl-list) | Long Beach, CA and 1 more |  | Dec 4 |
-| **Oceaneering** | [VP, Supply Chain](https://spacejobs.now/jobs/oceaneering/vp-supply-chain?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Dec 4 |
 | **AST SpaceMobile** | [Production Control Associate, 3rd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-3rd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **AST SpaceMobile** | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly, batteries & test, PHA)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-2nd-shift-site-4-micron-sub-assembly-batteries-test-pha?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Dec 2 |
 | **Amazon Leo** | [ASIC Supply Chain Manager, New Product Ramp](https://spacejobs.now/jobs/amazon-leo/asic-supply-chain-manager-new-product-ramp?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 2 |
