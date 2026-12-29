@@ -29,6 +29,7 @@ CONFIG = {
         "- Internships open to non-US citizens: the table below",
         f"- Companies whose postings offer visa sponsorship: [space companies that sponsor H-1B visas]({link('/space-companies-that-sponsor-h1b')})",
         "- All open US space internships (citizenship rules vary): [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)",
+        "- Engineers and technicians with experience: [Aerospace and Defense Engineering Jobs, 2027](https://github.com/founden-bot/2027-Aerospace-Defense-Engineering-Jobs), by specialty, with pay and who may apply",
         "- New graduates: [New-Grad-Space-Jobs](https://github.com/spacejobsnow/New-Grad-Space-Jobs)",
         f"- Why most space jobs need US person status: [ITAR and security clearances explained]({link('/learn/itar-security-clearance-space-jobs')})",
         "- The same list as data: [data/jobs.json](data/jobs.json) (CC BY 4.0)",
@@ -40,11 +41,11 @@ CONFIG = {
     "tag_pages": [],
     "tag_heading": "",
     "readme_tables": [
-        (lambda n: f"Internships and co-ops open to non-US citizens ({n})", lambda j: "internships" in j["tags"], 400),
-        (lambda n: f"Newest roles open to non-US citizens (latest 150 of {n})", lambda j: "internships" not in j["tags"], 150),
+        ("Internships and co-ops open to non-US citizens", lambda j: "internships" in j["tags"]),
+        ("Jobs open to non-US citizens", lambda j: "internships" not in j["tags"]),
     ],
     "extra_lists": [
-        (lambda n: f"Postings that offer visa sponsorship ({n})", "visa-pages", 120),
+        ("Postings that offer visa sponsorship", "visa-pages"),
     ],
 }
 # ---------------------------------------------------------------------------------------------------------------------
@@ -138,6 +139,24 @@ def rows(jobs, extra=None):
     return out
 
 
+# GitHub shows the first 512,000 bytes of a README: a longer table is cut in the middle of a row.
+SHOWN_BYTES = 500_000
+
+
+def fill(tables, room):
+    """The rows of each table that fit in the room, one more to each in turn, so a long table never crowds out a short one."""
+    taken = [0] * len(tables)
+    moving = True
+    while moving:
+        moving = False
+        for i, own in enumerate(tables):
+            if taken[i] < len(own) and len(own[taken[i]].encode()) + 1 <= room:
+                room -= len(own[taken[i]].encode()) + 1
+                taken[i] += 1
+                moving = True
+    return [own[:n] for own, n in zip(tables, taken)]
+
+
 def page(path, title, description, lines):
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -218,15 +237,15 @@ def main():
         head += [f"- [{label}](levels/{key}.md) ({sum(1 for j in us if key in j['tags'])})" for key, label, _, _ in CONFIG["tag_pages"] if any(key in j["tags"] for j in us)]
     head += ["", "## By state", ""]
     head.append(", ".join(f"[{STATES[c]}](states/{slug_of(c)}.md) ({len(v)})" for c, v in sorted(by_state.items(), key=lambda x: -len(x[1])) if len(v) >= 5))
-    for section_title, picker, limit in CONFIG["readme_tables"]:
-        picked = [j for j in us if picker(j)][:limit]
-        if picked:
-            head += ["", f"## {section_title(len([j for j in us if picker(j)]))}", ""] + rows(picked, CONFIG.get("extra"))
-    for extra_title, store, limit in CONFIG.get("extra_lists", []):
+    tables = [(name, [j for j in us if picker(j)], CONFIG.get("extra")) for name, picker in CONFIG["readme_tables"]]
+    for name, store in CONFIG.get("extra_lists", []):
         _, ej = read_list(store)
-        ej = [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)][:limit]
-        if ej:
-            head += ["", f"## {extra_title(len(ej))}", ""] + rows(ej)
+        tables.append((name, [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)], None))
+    tables = [t for t in tables if t[1]]
+    shown = fill([rows(tj, extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - sum(len(line.encode()) + 1 for line in head) - 200 * len(tables) - 500)
+    for (name, tj, extra), own in zip(tables, shown):
+        many = f"({len(tj):,})" if len(own) == len(tj) else f"(newest {len(own):,} of {len(tj):,})"
+        head += ["", f"## {name} {many}", ""] + rows([], extra) + own
     foot = ["", "## Missing a company?", "", "Open an issue with the company's careers page and we look at adding it to the nightly read.", "",
             "The list is free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", ""]
     with open(os.path.join(ROOT, "README.md"), "w") as f:
