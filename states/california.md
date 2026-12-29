@@ -1,17 +1,17 @@
 ---
 title: "Space jobs in California open to international students"
-description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students
 
-**405 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 29 Dec 2026.**
+**405 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 1 to 359 of 405. Part 1, [2](california-2.md)
+Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -373,4 +373,3 @@ Jobs 1 to 359 of 405. Part 1, [2](california-2.md)
 | **Matter Intelligence** | [Head of Commercial Business](https://spacejobs.now/jobs/matter-intelligence/head-of-commercial-business?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
 | **E-Space** | [Senior Project Manager, Bus Systems](https://spacejobs.now/jobs/e-space/senior-project-manager-bus-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jul 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist II](https://spacejobs.now/jobs/jpl/communications-specialist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,360–$107,432/yr | Jul 27 |
-| **Loft Orbital** | [Site Reliability Engineer (Network)](https://spacejobs.now/jobs/loft-orbital/site-reliability-engineer-network?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 1 more |  | Jul 21 |

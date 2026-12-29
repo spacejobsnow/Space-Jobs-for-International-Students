@@ -36,7 +36,7 @@ A role is added when the company posts it and taken off when the company takes i
 
 [California](states/california.md) (405), [Texas](states/texas.md) (220), [Colorado](states/colorado.md) (170), [Washington](states/washington.md) (107), [Virginia](states/virginia.md) (72), [Florida](states/florida.md) (71), [Ohio](states/ohio.md) (51), [Pennsylvania](states/pennsylvania.md) (39), [Maryland](states/maryland.md) (35), [Alabama](states/alabama.md) (33), [Washington, DC](states/district-of-columbia.md) (23), [Massachusetts](states/massachusetts.md) (17), [New Mexico](states/new-mexico.md) (17), [Arizona](states/arizona.md) (16), [New York](states/new-york.md) (12), [Georgia](states/georgia.md) (7)
 
-## Internships and co-ops open to non-US citizens (150 of 172, each company's newest first)
+## Internships and co-ops open to non-US citizens (145 of 172, each company's newest first)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -185,13 +185,8 @@ A role is added when the company posts it and taken off when the company takes i
 | **ATI** | [Summer 2027 Intern - Process Controls and Automation](https://spacejobs.now/jobs/ati/summer-2027-intern-process-controls-and-automation?utm_source=github&utm_medium=intl-list) | Brackenridge, PA and 4 more |  | Oct 15 |
 | **Oceaneering** | [CyberSecurity SOC Intern](https://spacejobs.now/jobs/oceaneering/cybersecurity-soc-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Sep 29 |
 | **BAE Systems** | [Electrical Engineering Intern (C4ISR) - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electrical-engineering-intern-c4isr-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $39,510–$53,370/yr | Dec 2 |
-| **Smithsonian National Air and Space Museum** | [Collections Intern, Garber Move Team, Summer 2027](https://spacejobs.now/jobs/national-air-and-space-museum/collections-intern-garber-move-team-summer-2027?utm_source=github&utm_medium=intl-list) | Washington, DC | $8,000 for 10 weeks | Dec 1 |
-| **Lawrence Livermore National Laboratory** | [Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-undergraduate-student-intern-devops-internship-program-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Nov 20 |
-| **Oceaneering** | [C++ Software Intern](https://spacejobs.now/jobs/oceaneering/c-software-intern?utm_source=github&utm_medium=intl-list) | Austin, TX and 1 more |  | Sep 23 |
-| **ATI** | [Summer 2027 Research and Development Intern](https://spacejobs.now/jobs/ati/summer-2027-research-and-development-intern?utm_source=github&utm_medium=intl-list) | Monroe, NC |  | Sep 23 |
-| **BAE Systems** | [Electrical Engineering Intern - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $41,792–$56,449/yr | Dec 2 |
 
-## Jobs open to non-US citizens (150 of 1,101, each company's newest first)
+## Jobs open to non-US citizens (144 of 1,101, each company's newest first)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -339,12 +334,6 @@ A role is added when the company posts it and taken off when the company takes i
 | **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $140,000–$190,000/yr | Nov 20 |
 | **MMA Design** | [Quality Engineer](https://spacejobs.now/jobs/mma-design/quality-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $75,000–$125,000/yr | Nov 13 |
 | **Tomorrow.io** | [Enterprise Customer Success Manager](https://spacejobs.now/jobs/tomorrow-io/enterprise-customer-success-manager?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts | $100,000–$125,000/yr | Nov 12 |
-| **Peraton** | [Spacecraft Communications RF Equipment Technician](https://spacejobs.now/jobs/peraton/spacecraft-communications-rf-equipment-technician?utm_source=github&utm_medium=intl-list) | Fort Irwin, CA |  | Nov 12 |
-| **Stellar Solutions** | [Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/systems-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$155,000/yr | Nov 9 |
-| **Aerodyne Industries** | [Program Finance Specialist - COSMOS COS-00320-024](https://spacejobs.now/jobs/aerodyne-industries/program-finance-specialist-cosmos-cos-00320-024?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$95,484/yr | Nov 9 |
-| **SES** | [Media Service Architect, Network Planning 1](https://spacejobs.now/jobs/ses/media-service-architect-network-planning-1?utm_source=github&utm_medium=intl-list) | McLean, VA | $105,200–$167,300/yr | Nov 8 |
-| **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list) | Cedar Park, TX |  | Oct 20 |
-| **Solestial** | [Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Oct 14 |
 
 ## Postings that offer visa sponsorship (61)
 

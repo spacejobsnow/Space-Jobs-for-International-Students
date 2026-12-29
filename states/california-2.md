@@ -1,16 +1,17 @@
 ---
 title: "Space jobs in California open to international students, part 2"
-description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 360 to 405 of 405. Part [1](california.md), 2
+Jobs 359 to 405 of 405. Part [1](california.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Loft Orbital** | [Site Reliability Engineer (Network)](https://spacejobs.now/jobs/loft-orbital/site-reliability-engineer-network?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 1 more |  | Jul 21 |
 | **E-Space** | [Linux Kernel Developer (Mid-to-Senior Level)](https://spacejobs.now/jobs/e-space/linux-kernel-developer-mid-to-senior-level?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$225,000/yr | Jul 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Jul 2 |
 | **E-Space** | [5G Core System Engineering Lead](https://spacejobs.now/jobs/e-space/5g-core-system-engineering-lead?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $180,000–$220,000/yr | Jun 25 |

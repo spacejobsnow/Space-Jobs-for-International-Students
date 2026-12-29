@@ -8,6 +8,7 @@ Run: python3 scripts/update.py
 import datetime as dt
 import json
 import os
+import re
 import urllib.request
 import urllib.error
 
@@ -141,7 +142,14 @@ def rows(jobs, extra=None):
 
 # The longest any page here may be. An assistant that opens a page for someone reads its first 100,000 characters, and a
 # front page of 499,000 bytes was left out of the page GitHub sends altogether (29 Dec 2026). A longer list goes on in parts.
+# What it reads is GitHub's page around ours, about 9,000 characters, with every link of ours written out in full (size).
 SHOWN_BYTES = 88_000
+
+
+def size(lines):
+    """How long lines are once GitHub has written each link to a page of this list out in full."""
+    full = len(f"https://github.com/spacejobsnow/{REPO}/blob/main/")
+    return sum(len(line.encode()) + 1 + full * len(re.findall(r"\]\((?!http|#)", line)) for line in lines)
 
 
 def in_turn(jobs):
@@ -179,7 +187,6 @@ def job_page(path, title, description, lines, jobs, extra=None):
     """A page of jobs in as many parts as it takes to keep each short enough to be read whole. Returns the parts' names."""
     table = rows(jobs, extra)
     head, own = table[:2], table[2:]
-    size = lambda some: sum(len(line.encode()) + 1 for line in some)
     parts, room = [[]], SHOWN_BYTES - size(lines) - size(head) - 1500
     for line in own:
         if size(parts[-1]) + len(line.encode()) + 1 > room:
@@ -271,7 +278,7 @@ def main():
         _, ej = read_list(store)
         tables.append((name, [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)], None))
     tables = [t for t in tables if t[1]]
-    shown = fill([rows(in_turn(tj), extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - sum(len(line.encode()) + 1 for line in head) - 200 * len(tables) - 500)
+    shown = fill([rows(in_turn(tj), extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - size(head) - 200 * len(tables) - 500)
     for (name, tj, extra), own in zip(tables, shown):
         many = f"({len(tj):,})" if len(own) == len(tj) else f"({len(own):,} of {len(tj):,}, each company's newest first)"
         head += ["", f"## {name} {many}", ""] + rows([], extra) + own
