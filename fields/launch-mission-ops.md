@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "23 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Loft Orbital, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "23 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Starcloud, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**23 open at 11 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Loft Orbital, Lockheed Martin. Updated 29 Dec 2026.**
+**23 open at 11 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Starcloud, Astrolab. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

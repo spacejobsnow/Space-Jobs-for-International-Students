@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in New York open to international students"
-description: "12 open space roles in New York (BAE Systems, GE Aerospace, Lockheed Martin, Skylo, ATI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "12 open space roles in New York (BAE Systems, GE Aerospace, CACI, ATI, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in New York open to international students
 
-**12 open at 6 companies, most at BAE Systems, GE Aerospace, Lockheed Martin, Skylo, ATI. Updated 29 Dec 2026.**
+**12 open at 6 companies, most at BAE Systems, GE Aerospace, CACI, ATI, Lockheed Martin. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/new-york?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
