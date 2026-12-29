@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "124 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "127 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**124 open at 28 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 29 Dec 2026.**
+**127 open at 29 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -45,6 +45,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Manager, Endpoint Engineering & Architecture](https://spacejobs.now/jobs/viasat/manager-endpoint-engineering-architecture?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $144,000–$227,500/yr | Dec 9 |
 | **CACI** | [Oracle Fusion Supply Chain Management Intern - Summer 2027](https://spacejobs.now/jobs/caci/oracle-fusion-supply-chain-management-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Stafford, VA and 1 more | $39,900–$79,900/yr | Dec 9 |
 | **E-Space** | [Senior DevOps Engineer](https://spacejobs.now/jobs/e-space/senior-devops-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $160,000–$210,000/yr | Dec 8 |
+| **Starcloud** | [Head of IT Infrastructure](https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $160,000–$200,000/yr | Dec 8 |
 | **Agile Space Industries** | [Enterprise Technology Leader](https://spacejobs.now/jobs/agile-space-industries/enterprise-technology-leader?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$215,000/yr | Dec 4 |
 | **Amazon Leo** | [System Development Engineer II, Sustaining Engineering](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-ii-sustaining-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $129,200–$174,800/yr | Dec 4 |
 | **AST SpaceMobile** | [Vice President, IT](https://spacejobs.now/jobs/ast-spacemobile/vice-president-it?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 2 |
@@ -103,6 +104,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Application Software Engineer - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/application-software-engineer-ts-sci-with-poly-required?utm_source=github&utm_medium=intl-list) | Herndon, VA | $91,200–$169,400/yr | Oct 13 |
 | **Loft Orbital** | [Information Systems Data Engineer](https://spacejobs.now/jobs/loft-orbital/information-systems-data-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $90,000–$130,000/yr | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | Oct 8 |
+| **Trinzic** | [Data Processing Systems Engineer Intern](https://spacejobs.now/jobs/trinzic/data-processing-systems-engineer-intern?utm_source=github&utm_medium=intl-list) | Sioux Falls, SD |  | Oct 8 |
+| **Trinzic** | [Image Processing Software Engineer Intern](https://spacejobs.now/jobs/trinzic/image-processing-software-engineer-intern?utm_source=github&utm_medium=intl-list) | Sioux Falls, SD |  | Oct 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Teamcenter Developer IV](https://spacejobs.now/jobs/jpl/teamcenter-developer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $172,432–$221,936/yr | Oct 5 |
 | **E-Space** | [Core Software Engineer](https://spacejobs.now/jobs/e-space/core-software-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $160,000–$200,000/yr | Oct 2 |
 | **Oceaneering** | [IT/OT CyberSecurity Intern](https://spacejobs.now/jobs/oceaneering/it-ot-cybersecurity-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Oct 1 |

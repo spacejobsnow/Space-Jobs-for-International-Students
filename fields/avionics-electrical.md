@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical space jobs open to international students (US)"
-description: "80 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "81 open avionics and electrical roles at US space companies (Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Avionics and electrical space jobs open to international students (US)
 
-**80 open at 22 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, AST SpaceMobile. Updated 29 Dec 2026.**
+**81 open at 23 companies, most at Lockheed Martin, E-Space, NASA Jet Propulsion Laboratory (JPL), Astrolab, AST SpaceMobile. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/avionics-electrical?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -75,6 +75,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Circuit Design Engineer IV-CCA Design](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-cca-design?utm_source=github&utm_medium=intl-list) | Littleton, CO | $135,700–$251,900/yr | Aug 31 |
 | **Lockheed Martin** | [Electronics Engineer IV, Responsible Product Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-responsible-product-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $118,000–$219,100/yr | Aug 26 |
 | **Mid-Continent Instruments and Avionics** | [Electrical Design Engineer (Li-ion Battery Management Systems)](https://spacejobs.now/jobs/mid-continent-instruments/electrical-design-engineer-li-ion-battery-management-systems?utm_source=github&utm_medium=intl-list) | Wichita, KS | $90,000–$130,000/yr | Aug 26 |
+| **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$160,000/yr | Aug 21 |
 | **Loft Orbital** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-electrical-systems-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$200,000/yr | Jul 13 |
 | **Loft Orbital** | [Senior Electrical Engineer](https://spacejobs.now/jobs/loft-orbital/senior-electrical-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$200,000/yr | Jul 13 |
 | **E-Space** | [Senior Opto/Electrical Harness Engineer — Antenna Systems](https://spacejobs.now/jobs/e-space/senior-opto-electrical-harness-engineer-antenna-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$190,000/yr | Jun 22 |

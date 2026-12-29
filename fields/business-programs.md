@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "241 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "240 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**241 open at 49 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat. Updated 29 Dec 2026.**
+**240 open at 49 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -20,7 +20,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **BAE Systems** | [Contracts Intern, Summer 2027 (Cedar Rapids, IA)](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-cedar-rapids-ia?utm_source=github&utm_medium=intl-list) | Cedar Rapids, IA | $40,658–$54,841/yr | Dec 26 |
 | **BAE Systems** | [Contracts Intern, Summer 2027 - Fort Wayne, IN](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-fort-wayne-in?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $36,593–$49,357/yr | Dec 26 |
 | **BAE Systems** | [Contracts Intern, Summer 2027 - Greenlawn, NY (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-greenlawn-ny-hybrid?utm_source=github&utm_medium=intl-list) | Greenlawn, NY | $48,790–$65,809/yr | Dec 26 |
-| **BAE Systems** | [Contracts Intern, Summer 2027 - Wayne, NJ](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-wayne-nj?utm_source=github&utm_medium=intl-list) | Wayne Township, NJ | $48,790–$65,809/yr | Dec 26 |
 | **BAE Systems** | [Contracts Intern III, Summer 2027 - Austin, TX](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=intl-list) | Austin, TX | $44,724–$60,326/yr | Dec 26 |
 | **BAE Systems** | [Contracts Intern, Summer 2027 - Endicott, NY (Hybrid)](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-endicott-ny-hybrid?utm_source=github&utm_medium=intl-list) | Endicott, NY | $40,658–$54,841/yr | Dec 26 |
 | **SES** | [Senior Manager, Product Management](https://spacejobs.now/jobs/ses/senior-manager-product-management?utm_source=github&utm_medium=intl-list) | Chicago, IL |  | Dec 23 |

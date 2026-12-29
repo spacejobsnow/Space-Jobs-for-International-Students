@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "103 open space roles in Washington (Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "107 open space roles in Washington (Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**103 open at 6 companies, most at Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense. Updated 29 Dec 2026.**
+**107 open at 7 companies, most at Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -47,6 +47,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Integration Specialist Lab Engineer I, Final Integration](https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $39.47–$69.09/hr | Dec 9 |
 | **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 9 |
 | **Rocketdyne** | [Communication Specialist - In-Space Propulsion](https://spacejobs.now/jobs/rocketdyne/communication-specialist-in-space-propulsion?utm_source=github&utm_medium=intl-list) | Redmond, WA | $77,000–$130,000/yr | Dec 8 |
+| **Starcloud** | [Head of IT Infrastructure](https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $160,000–$200,000/yr | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $184,900–$250,200/yr | Dec 8 |
 | **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
 | **Agile Space Industries** | [Enterprise Technology Leader](https://spacejobs.now/jobs/agile-space-industries/enterprise-technology-leader?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$215,000/yr | Dec 4 |
@@ -65,6 +66,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Global Trade Compliance Specialist , Global Trade Compliance Assurance Team](https://spacejobs.now/jobs/amazon-leo/global-trade-compliance-specialist-global-trade-compliance-assurance-team?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $102,000–$178,400/yr | Nov 25 |
 | **Amazon Leo** | [Production Manager, Leo Solar Value Stream](https://spacejobs.now/jobs/amazon-leo/production-manager-leo-solar-value-stream?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $137,300–$185,700/yr | Nov 21 |
 | **Amazon Leo** | [Senior Maintenance Technician](https://spacejobs.now/jobs/amazon-leo/senior-maintenance-technician?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $37.64–$65.91/hr | Nov 21 |
+| **Starcloud** | [Satellite Test Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$170,000/yr | Nov 20 |
+| **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $140,000–$190,000/yr | Nov 20 |
 | **Amazon Leo** | [Sr Interactive Art Director](https://spacejobs.now/jobs/amazon-leo/sr-interactive-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 20 |
 | **Karman Space & Defense** | [Manager, Data Architect](https://spacejobs.now/jobs/karman-space-defense/manager-data-architect?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $164,000–$246,000/yr | Nov 19 |
 | **Amazon Leo** | [Senior Media Manager, B2B, Global Media](https://spacejobs.now/jobs/amazon-leo/senior-media-manager-b2b-global-media?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $125,400–$169,600/yr | Nov 18 |
@@ -101,6 +104,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Program Management Specialist](https://spacejobs.now/jobs/rocketdyne/program-management-specialist?utm_source=github&utm_medium=intl-list) | Redmond, WA | $110,000–$135,000/yr | Sep 15 |
 | **Rocketdyne** | [Senior Program Finance Specialist](https://spacejobs.now/jobs/rocketdyne/senior-program-finance-specialist?utm_source=github&utm_medium=intl-list) | Redmond, WA | $90,000–$120,000/yr | Sep 11 |
 | **Amazon Leo** | [Sr Logistics Program Manager, AMZ Leo Global Logistics](https://spacejobs.now/jobs/amazon-leo/sr-logistics-program-manager-amz-leo-global-logistics?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $147,900–$200,100/yr | Sep 7 |
+| **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$160,000/yr | Aug 21 |
 | **Rocketdyne** | [Associate Manager Quality Engineering](https://spacejobs.now/jobs/rocketdyne/associate-manager-quality-engineering?utm_source=github&utm_medium=intl-list) | Redmond, WA | $84,000–$156,000/yr | Aug 20 |
 | **Amazon Leo** | [Finance Transformation Mgr, Leo Accounting PMO](https://spacejobs.now/jobs/amazon-leo/finance-transformation-mgr-leo-accounting-pmo?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $95,400–$163,200/yr | Aug 12 |
 | **Rocketdyne** | [Senior Associate, Production Planning](https://spacejobs.now/jobs/rocketdyne/senior-associate-production-planning?utm_source=github&utm_medium=intl-list) | Redmond, WA | $60,000–$112,000/yr | Aug 4 |

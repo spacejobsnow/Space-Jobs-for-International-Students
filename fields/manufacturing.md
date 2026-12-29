@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing space jobs open to international students (US)"
-description: "246 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "247 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Manufacturing space jobs open to international students (US)
 
-**246 open at 25 companies, most at AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space. Updated 29 Dec 2026.**
+**247 open at 26 companies, most at AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/manufacturing?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -21,6 +21,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Lead Manufacturing Engineer](https://spacejobs.now/jobs/rocketdyne/lead-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA |  | Dec 23 |
 | **Rocketdyne** | [Manufacturing Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Redmond, WA | $28–$40.25/hr | Dec 23 |
 | **BAE Systems** | [Manufacturing / Industrial Engineering Intern - Summer 2027](https://spacejobs.now/jobs/bae-systems-space/manufacturing-industrial-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Fort Wayne, IN | $41,792–$56,449/yr | Dec 21 |
+| **Republic Space** | [Manager (Operational Excellence)](https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-operational-excellence?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 21 |
 | **Enjet Aero** | [CNC Machinist - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-shift?utm_source=github&utm_medium=intl-list) | Sullivan, MO |  | Dec 21 |
 | **Enjet Aero** | [CNC Machinist - Weekend Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Sullivan, MO |  | Dec 21 |
 | **Enjet Aero** | [CNC Machine Operator](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator?utm_source=github&utm_medium=intl-list) | Huber Heights, OH and 1 more |  | Dec 21 |

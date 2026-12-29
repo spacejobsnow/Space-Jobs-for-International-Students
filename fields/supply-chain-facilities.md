@@ -1,11 +1,11 @@
 ---
 title: "Supply chain and facilities space jobs open to international students (US)"
-description: "104 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "105 open supply chain and facilities roles at US space companies (AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Sierra Lobo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Supply chain and facilities space jobs open to international students (US)
 
-**104 open at 22 companies, most at AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Sierra Lobo. Updated 29 Dec 2026.**
+**105 open at 23 companies, most at AST SpaceMobile, Lockheed Martin, Rocketdyne, E-Space, Sierra Lobo. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/supply-chain-facilities?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,6 +17,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [Construction Project Management Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/construction-project-management-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 23 |
 | **EnduroSat** | [Construction Project Manager](https://spacejobs.now/jobs/endurosat/construction-project-manager?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $185,000–$210,000/yr | Dec 23 |
 | **EnduroSat** | [Project Field Engineer](https://spacejobs.now/jobs/endurosat/project-field-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $135,000–$170,000/yr | Dec 23 |
+| **Republic Space** | [Supply Chain Manager - Software (Contract)](https://spacejobs.now/jobs/airbus-us-space-and-defense/supply-chain-manager-software-contract?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 22 |
 | **CACI** | [Senior Supply Chain Manager (Aerospace & Defense)](https://spacejobs.now/jobs/caci/senior-supply-chain-manager-aerospace-defense?utm_source=github&utm_medium=intl-list) | Danbury, CT | $98,800–$217,500/yr | Dec 22 |
 | **Enjet Aero** | [Supply Chain Intern](https://spacejobs.now/jobs/enjet-aero/supply-chain-intern?utm_source=github&utm_medium=intl-list) | Bloomfield, CT | $800–$1,000/wk | Dec 21 |
 | **Lockheed Martin** | [Global Supply Chain - Intern](https://spacejobs.now/jobs/lockheed-martin/global-supply-chain-intern?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 1 more | $20.14–$28.15/hr | Dec 21 |

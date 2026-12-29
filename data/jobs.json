@@ -369,22 +369,6 @@
   },
   {
    "company": "BAE Systems",
-   "title": "Contracts Intern, Summer 2027 - Wayne, NJ",
-   "location": "Wayne Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$48,790\u2013$65,809/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt",
-    "internships"
-   ],
-   "posted": "2026-12-26",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/contracts-intern-summer-2027-wayne-nj?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "BAE Systems",
    "title": "Contracts Intern III, Summer 2027 - Austin, TX",
    "location": "Austin, TX",
    "states": [
@@ -1127,6 +1111,21 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Republic Space",
+   "title": "Supply Chain Manager - Software (Contract)",
+   "location": "Merritt Island, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "field": "supply-chain-facilities",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://spacejobs.now/jobs/airbus-us-space-and-defense/supply-chain-manager-software-contract?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Astrolab",
    "title": "Sr Supplier Development Engineer",
    "location": "Hawthorne, CA",
@@ -1350,6 +1349,21 @@
    ],
    "posted": "2026-12-21",
    "url": "https://spacejobs.now/jobs/airbus-us-space-and-defense/software-testing-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Republic Space",
+   "title": "Manager (Operational Excellence)",
+   "location": "Merritt Island, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "field": "manufacturing",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://spacejobs.now/jobs/airbus-us-space-and-defense/manager-operational-excellence?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Enjet Aero",
@@ -4605,6 +4619,21 @@
    "url": "https://spacejobs.now/jobs/e-space/electronics-maintenance-technician?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Starcloud",
+   "title": "Head of IT Infrastructure",
+   "location": "Woodinville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$160,000\u2013$200,000/yr",
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-08",
+   "url": "https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "JPL Postdoctoral Fellow - Quantum Communications and Sensing",
    "location": "Pasadena, CA",
@@ -7538,6 +7567,36 @@
    "url": "https://spacejobs.now/jobs/lawrence-livermore/physics-division-graduate-internship-summer-2027?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "Starcloud",
+   "title": "Satellite Test Engineer (All Levels)",
+   "location": "Woodinville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$130,000\u2013$170,000/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-20",
+   "url": "https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Starcloud",
+   "title": "Spacecraft Operations Engineer/Flight Controller",
+   "location": "Woodinville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$140,000\u2013$190,000/yr",
+   "field": "launch-mission-ops",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-11-20",
+   "url": "https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Hardware Quality Assurance Engineer IV",
    "location": "Pasadena, CA",
@@ -7973,6 +8032,22 @@
    ],
    "posted": "2026-11-18",
    "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v-avionics?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Defense & Intel (D&I) - Radar Research Internship",
+   "location": "Chantilly, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "field": "rf-communications",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/trinzic/defense-intel-d-i-radar-research-internship?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -12702,21 +12777,6 @@
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Robotics Systems Engineer I",
-   "location": "Pasadena, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$102,232\u2013$123,136/yr",
-   "field": "systems-test",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-22",
-   "url": "https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Electrical Safety Engineer III",
    "location": "Pasadena, CA",
    "states": [
@@ -12759,6 +12819,21 @@
    ],
    "posted": "2026-10-22",
    "url": "https://spacejobs.now/jobs/jpl/postdoc-mars-process-geomorphology-geology?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "Robotics Systems Engineer I",
+   "location": "Pasadena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$102,232\u2013$123,136/yr",
+   "field": "systems-test",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-22",
+   "url": "https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -14064,6 +14139,38 @@
    ],
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-first-piece-inspector?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Data Processing Systems Engineer Intern",
+   "location": "Sioux Falls, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": null,
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/data-processing-systems-engineer-intern?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Trinzic",
+   "title": "Image Processing Software Engineer Intern",
+   "location": "Sioux Falls, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": null,
+   "field": "ground-software",
+   "tags": [
+    "f-1-opt-cpt",
+    "internships"
+   ],
+   "posted": "2026-10-08",
+   "url": "https://spacejobs.now/jobs/trinzic/image-processing-software-engineer-intern?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Trinzic",
@@ -16209,6 +16316,21 @@
    ],
    "posted": "2026-08-21",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/automation-developer-service-enablement?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Starcloud",
+   "title": "Senior Harness Engineer",
+   "location": "Woodinville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$130,000\u2013$160,000/yr",
+   "field": "avionics-electrical",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-08-21",
+   "url": "https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Rocketdyne",

@@ -1,11 +1,11 @@
 ---
 title: "RF, communications and payloads space jobs open to international students (US)"
-description: "36 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "37 open rf, communications and payloads roles at US space companies (NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, National Radio Astronomy Observatory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**36 open at 11 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat. Updated 29 Dec 2026.**
+**37 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, National Radio Astronomy Observatory. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -23,6 +23,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **National Radio Astronomy Observatory** | [Electronics Engineer II-III, UPDATED](https://spacejobs.now/jobs/national-radio-astronomy-observatory/electronics-engineer-ii-iii-updated?utm_source=github&utm_medium=intl-list) | Albuquerque, NM | $87,000–$121,000/yr | Nov 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Flight Telecom Systems Engineer III](https://spacejobs.now/jobs/jpl/flight-telecom-systems-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $139,360–$167,128/yr | Nov 19 |
 | **HawkEye 360** | [Senior Electronic Warfare (EW) Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-electronic-warfare-ew-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 18 |
+| **Trinzic** | [Defense & Intel (D&I) - Radar Research Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-radar-research-internship?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Nov 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electromagnetic Engineer I](https://spacejobs.now/jobs/jpl/electromagnetic-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 18 |
 | **AST SpaceMobile** | [RF Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-systems-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 10 |
 | **E-Space** | [Director, Payload Electronics, Space Communications Systems](https://spacejobs.now/jobs/e-space/director-payload-electronics-space-communications-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $200,000–$290,000/yr | Nov 10 |

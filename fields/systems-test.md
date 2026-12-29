@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "106 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "107 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**106 open at 30 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL). Updated 29 Dec 2026.**
+**107 open at 31 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -43,6 +43,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Systems Integration/Test Engineering Dir - L7](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-dir-l7?utm_source=github&utm_medium=intl-list) | FL | $180,000–$325,000/yr | Nov 24 |
 | **E-Space** | [Communications Systems Test Engineer](https://spacejobs.now/jobs/e-space/communications-systems-test-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$180,000/yr | Nov 20 |
 | **AST SpaceMobile** | [Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/device-validation-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 20 |
+| **Starcloud** | [Satellite Test Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$170,000/yr | Nov 20 |
 | **EnduroSat** | [Systems Engineer](https://spacejobs.now/jobs/endurosat/systems-engineer?utm_source=github&utm_medium=intl-list) | Toulouse, France and 1 more |  | Nov 20 |
 | **Agile Space Industries** | [Senior Staff Systems Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-systems-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) | $160,000–$200,000/yr | Nov 18 |
 | **Astrolab** | [Laboratory Test Engineer](https://spacejobs.now/jobs/astrolab/laboratory-test-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$110,000/yr | Nov 17 |

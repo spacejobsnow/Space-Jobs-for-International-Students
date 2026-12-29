@@ -139,8 +139,18 @@ def rows(jobs, extra=None):
     return out
 
 
-# GitHub shows the first 512,000 bytes of a README: a longer table is cut in the middle of a row.
-SHOWN_BYTES = 500_000
+# The longest any page here may be. An assistant that opens a page for someone reads its first 100,000 characters, and a
+# front page of 499,000 bytes was left out of the page GitHub sends altogether (29 Dec 2026). A longer list goes on in parts.
+SHOWN_BYTES = 88_000
+
+
+def in_turn(jobs):
+    """The same jobs with every company's newest before anyone's second, for a table too short to hold them all."""
+    met, turn = {}, []
+    for j in jobs:
+        met[j["company"]] = met.get(j["company"], 0) + 1
+        turn.append(met[j["company"]])
+    return [j for _, j in sorted(zip(turn, jobs), key=lambda x: x[0])]
 
 
 def fill(tables, room):
@@ -163,6 +173,28 @@ def page(path, title, description, lines):
     front = ["---", f"title: \"{title}\"", f"description: \"{description}\"", "---", ""]
     with open(full, "w") as f:
         f.write("\n".join(front + lines + [""]))
+
+
+def job_page(path, title, description, lines, jobs, extra=None):
+    """A page of jobs in as many parts as it takes to keep each short enough to be read whole. Returns the parts' names."""
+    table = rows(jobs, extra)
+    head, own = table[:2], table[2:]
+    size = lambda some: sum(len(line.encode()) + 1 for line in some)
+    parts, room = [[]], SHOWN_BYTES - size(lines) - size(head) - 1500
+    for line in own:
+        if size(parts[-1]) + len(line.encode()) + 1 > room:
+            parts.append([])
+            room = SHOWN_BYTES - size(head) - 2500
+        parts[-1].append(line)
+    name = lambda i: path if i == 0 else f"{path}-{i + 1}"
+    for i, some in enumerate(parts):
+        way = []
+        if len(parts) > 1:
+            first = sum(map(len, parts[:i])) + 1
+            way = [f"Jobs {first:,} to {first + len(some) - 1:,} of {len(jobs):,}. Part " + ", ".join(str(n + 1) if n == i else f"[{n + 1}]({name(n).split('/')[-1]}.md)" for n in range(len(parts))), ""]
+        named = title if i == 0 else f"{title}, part {i + 1}"
+        page(name(i) + ".md", named, description, (lines if i == 0 else [f"# {named}", "", CONFIG["nav"], ""]) + way + head + some)
+    return [name(i) for i in range(len(parts))]
 
 
 def most(jobs, n=5):
@@ -188,13 +220,12 @@ def main():
             continue
         cs, t = most(fj)
         title = CONFIG["field_title"](label)
-        page(f"fields/{slug}.md", title, f"{len(fj):,} open {label.lower()} roles at US space companies ({t}), {CONFIG['what_short']}, updated daily.", [
+        written += job_page(f"fields/{slug}", title, f"{len(fj):,} open {label.lower()} roles at US space companies ({t}), {CONFIG['what_short']}, updated daily.", [
             f"# {title}", "",
             f"**{len(fj):,} open at {len(cs)} companies, most at {t}. Updated {today}.**", "",
             CONFIG["field_intro"](link(CONFIG["site_list"] + "/" + slug)), "",
             nav, "",
-        ] + rows(fj, CONFIG.get("extra")))
-        written.append(f"fields/{slug}")
+        ], fj, CONFIG.get("extra"))
 
     by_state = {code: [j for j in us if code in (j.get("states") or [])] for code in STATES}
     for code, sj in by_state.items():
@@ -202,13 +233,12 @@ def main():
             continue
         cs, t = most(sj)
         title = CONFIG["state_title"](STATES[code])
-        page(f"states/{slug_of(code)}.md", title, f"{len(sj):,} open space roles in {STATES[code]} ({t}), {CONFIG['what_short']}, updated daily.", [
+        written += job_page(f"states/{slug_of(code)}", title, f"{len(sj):,} open space roles in {STATES[code]} ({t}), {CONFIG['what_short']}, updated daily.", [
             f"# {title}", "",
             f"**{len(sj):,} open at {len(cs)} companies, most at {t}. Updated {today}.**", "",
             CONFIG["field_intro"](link(CONFIG["site_list"] + "/" + slug_of(code))), "",
             nav, "",
-        ] + rows(sj, CONFIG.get("extra")))
-        written.append(f"states/{slug_of(code)}")
+        ], sj, CONFIG.get("extra"))
 
     for key, label, site_path, intro in CONFIG.get("tag_pages", []):
         tj = [j for j in us if key in j["tags"]]
@@ -216,13 +246,12 @@ def main():
             continue
         cs, t = most(tj)
         title = CONFIG["tag_title"](label)
-        page(f"levels/{key}.md", title, f"{len(tj):,} open {label} roles at US space companies ({t}), updated daily.", [
+        written += job_page(f"levels/{key}", title, f"{len(tj):,} open {label} roles at US space companies ({t}), updated daily.", [
             f"# {title}", "",
             f"**{len(tj):,} open at {len(cs)} companies, most at {t}. Updated {today}.**", "",
             intro + f" The same list with pay and filters: [{label} space jobs on SpaceJobs.Now]({link(site_path)}).", "",
             nav, "",
-        ] + rows(tj, CONFIG.get("extra")))
-        written.append(f"levels/{key}")
+        ], tj, CONFIG.get("extra"))
 
     head = [f"# {CONFIG['title']}", ""] + CONFIG["intro"](link(CONFIG["site_list"])) + [
         "",
@@ -242,15 +271,19 @@ def main():
         _, ej = read_list(store)
         tables.append((name, [j for j in sorted(ej, key=lambda j: j.get("postedAt") or "", reverse=True) if in_us(j)], None))
     tables = [t for t in tables if t[1]]
-    shown = fill([rows(tj, extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - sum(len(line.encode()) + 1 for line in head) - 200 * len(tables) - 500)
+    shown = fill([rows(in_turn(tj), extra)[2:] for _, tj, extra in tables], SHOWN_BYTES - sum(len(line.encode()) + 1 for line in head) - 200 * len(tables) - 500)
     for (name, tj, extra), own in zip(tables, shown):
-        many = f"({len(tj):,})" if len(own) == len(tj) else f"(newest {len(own):,} of {len(tj):,})"
+        many = f"({len(tj):,})" if len(own) == len(tj) else f"({len(own):,} of {len(tj):,}, each company's newest first)"
         head += ["", f"## {name} {many}", ""] + rows([], extra) + own
     foot = ["", "## Missing a company?", "", "Open an issue with the company's careers page and we look at adding it to the nightly read.", "",
             "The list is free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", ""]
     with open(os.path.join(ROOT, "README.md"), "w") as f:
         f.write("\n".join(head + foot))
 
+    for folder in ("fields", "states", "levels"):  # a page or part whose jobs are gone goes too
+        for old in os.listdir(os.path.join(ROOT, folder)) if os.path.isdir(os.path.join(ROOT, folder)) else []:
+            if f"{folder}/{old[:-3]}" not in written:
+                os.remove(os.path.join(ROOT, folder, old))
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     data = [{"company": j["company"], "title": j["title"], "location": j.get("place"), "states": j.get("states") or [], "pay": j.get("pay"),
              "field": j.get("kind"), "tags": sorted(j["tags"]), "posted": (j.get("postedAt") or "")[:10], "url": link(j["path"])} for j in us]

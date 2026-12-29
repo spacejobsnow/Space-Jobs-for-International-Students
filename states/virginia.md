@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "71 open space roles in Virginia (Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "72 open space roles in Virginia (Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**71 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 29 Dec 2026.**
+**72 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -52,6 +52,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **National Radio Astronomy Observatory** | [Embedded Software FPGA Design Engineer (Electronics Engineer)](https://spacejobs.now/jobs/national-radio-astronomy-observatory/embedded-software-fpga-design-engineer-electronics-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $138,466–$182,416/yr | Nov 20 |
 | **National Radio Astronomy Observatory** | [Administrative Assistant II](https://spacejobs.now/jobs/national-radio-astronomy-observatory/administrative-assistant-ii?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $18.96–$24.65/hr | Nov 20 |
 | **HawkEye 360** | [Senior Electronic Warfare (EW) Signals Analyst/Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-electronic-warfare-ew-signals-analyst-engineer?utm_source=github&utm_medium=intl-list) | Herndon, VA | $130,000–$170,000/yr | Nov 18 |
+| **Trinzic** | [Defense & Intel (D&I) - Radar Research Internship](https://spacejobs.now/jobs/trinzic/defense-intel-d-i-radar-research-internship?utm_source=github&utm_medium=intl-list) | Chantilly, VA |  | Nov 18 |
 | **Iridium** | [Senior Systems Design Engineer](https://spacejobs.now/jobs/iridium/senior-systems-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Nov 17 |
 | **Amazon Leo** | [SAP Procure to Pay Functional , ALEET Procure to Pay](https://spacejobs.now/jobs/amazon-leo/sap-procure-to-pay-functional-aleet-procure-to-pay?utm_source=github&utm_medium=intl-list) | Arlington, Virginia | $153,600–$207,800/yr | Nov 16 |
 | **Iridium** | [Senior Software Design Engineer](https://spacejobs.now/jobs/iridium/senior-software-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$165,000/yr | Nov 14 |
