@@ -5,7 +5,7 @@ description: "221 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneeri
 
 # Space jobs in Texas open to international students
 
-**221 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 28 Dec 2026.**
+**221 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

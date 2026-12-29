@@ -5,7 +5,7 @@ description: "172 open space roles in Colorado (Lockheed Martin, Loft Orbital, B
 
 # Space jobs in Colorado open to international students
 
-**172 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 28 Dec 2026.**
+**172 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

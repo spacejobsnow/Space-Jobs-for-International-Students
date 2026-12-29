@@ -5,7 +5,7 @@ description: "17 open space roles in New Mexico (National Radio Astronomy Observ
 
 # Space jobs in New Mexico open to international students
 
-**17 open at 3 companies, most at National Radio Astronomy Observatory, Sierra Lobo, Los Alamos National Laboratory. Updated 28 Dec 2026.**
+**17 open at 3 companies, most at National Radio Astronomy Observatory, Sierra Lobo, Los Alamos National Laboratory. Updated 29 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/new-mexico?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
