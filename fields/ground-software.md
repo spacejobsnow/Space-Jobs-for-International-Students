@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "127 open software and it roles at US space companies (Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "127 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**127 open at 29 companies, most at Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile. Updated 29 Dec 2026.**
+**127 open at 29 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "170 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, MMA Design), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "170 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**170 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, MMA Design. Updated 29 Dec 2026.**
+**170 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

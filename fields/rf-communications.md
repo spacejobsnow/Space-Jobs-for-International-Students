@@ -5,7 +5,7 @@ description: "37 open rf, communications and payloads roles at US space companie
 
 # RF, communications and payloads space jobs open to international students (US)
 
-**37 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat. Updated 29 Dec 2026.**
+**37 open at 12 companies, most at NASA Jet Propulsion Laboratory (JPL), AST SpaceMobile, E-Space, Amazon Leo, Viasat. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/rf-communications?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
