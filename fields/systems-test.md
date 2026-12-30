@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "107 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "106 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**107 open at 31 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 30 Dec 2026.**
+**106 open at 31 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [ASIC Characterization Engineer, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon-operations?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 29 |
 | **Leonardo DRS** | [Systems Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/systems-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $47,163–$61,312/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list) | Houston, TX | $99,000–$225,000/yr | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Mid](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list) | Houston, TX | $61,900–$141,000/yr | Dec 27 |
@@ -75,7 +76,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **EnduroSat** | [Integration Manager](https://spacejobs.now/jobs/endurosat/integration-manager?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $210,000–$230,000/yr | Oct 29 |
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 28 |
 | **Loft Orbital** | [Test Engineer](https://spacejobs.now/jobs/loft-orbital/test-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO | $110,000–$155,000/yr | Oct 27 |
-| **AST SpaceMobile** | [Senior Director, Device Validation](https://spacejobs.now/jobs/ast-spacemobile/senior-director-device-validation?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
 | **Viasat** | [Senior Staff Satellite Assembly, Integration, and Test (AI&T) Lead](https://spacejobs.now/jobs/viasat/senior-staff-satellite-assembly-integration-and-test-ai-t-lead?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 22 |
 | **E-Space** | [Mechanical Test Engineer, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/mechanical-test-engineer-deployable-antenna-structures?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
 | **E-Space** | [Electrical Test Engineer, EGSE & Instrumentation](https://spacejobs.now/jobs/e-space/electrical-test-engineer-egse-instrumentation?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
@@ -116,7 +116,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Senior RF Testing and Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-rf-testing-and-integration-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Mar 11 |
 | **AST SpaceMobile** | [RF System Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-system-integration-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Feb 27 |
 | **Telesat** | [Senior Test Engineering Specialist](https://spacejobs.now/jobs/telesat/senior-test-engineering-specialist?utm_source=github&utm_medium=intl-list) | Bethesda, MD |  | Feb 23 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jan 20 |
 | **E-Space** | [Staff Electrical Engineer – Test Systems](https://spacejobs.now/jobs/e-space/staff-electrical-engineer-test-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA |  | Sep 8 |
 | **AST SpaceMobile** | [Environmental Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-engineer?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 5 |
 | **E-Space** | [Principal RF System & Test Engineer](https://spacejobs.now/jobs/e-space/principal-rf-system-test-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $190,000–$230,000/yr | Jul 23 |

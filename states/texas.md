@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "220 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "218 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**220 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 30 Dec 2026.**
+**218 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **E-Space** | [Day Porter](https://spacejobs.now/jobs/e-space/day-porter?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 29 |
 | **Trinzic** | [Software Application Developer Intern for GOES-R Series Satellites](https://spacejobs.now/jobs/trinzic/software-application-developer-intern-for-goes-r-series-satellites?utm_source=github&utm_medium=intl-list) | Silver Spring, MD and 2 more | $19.86–$29.81/hr | Dec 28 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=intl-list) | San Antonio, TX |  | Dec 27 |
 | **Booz Allen Hamilton** | [Space Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/space-systems-engineer-lead?utm_source=github&utm_medium=intl-list) | Houston, TX | $99,000–$225,000/yr | Dec 27 |
@@ -77,7 +78,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Aerodyne Industries** | [Program Finance Specialist - COSMOS COS-00320-024](https://spacejobs.now/jobs/aerodyne-industries/program-finance-specialist-cosmos-cos-00320-024?utm_source=github&utm_medium=intl-list) | Houston, TX | $64,950–$95,484/yr | Nov 9 |
 | **The Exploration Company** | [Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=intl-list) | Houston, TX and 1 more |  | Nov 7 |
 | **Oceaneering** | [Historical Research Specialist - Summer Intern](https://spacejobs.now/jobs/oceaneering/historical-research-specialist-summer-intern?utm_source=github&utm_medium=intl-list) | Houston, TX |  | Nov 5 |
-| **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Nov 3 |
 | **AST SpaceMobile** | [Material Handler, 1st shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/material-handler-1st-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 3 |
 | **AST SpaceMobile** | [Production Control Associate, 4th Shift, Site 2 (BSAT, CSAT, PLM, Bldgs 8/9/10/12)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-4th-shift-site-2-bsat-csat-plm-bldgs-8-9-10-12?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 3 |
@@ -88,6 +88,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Sr. Principal Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/sr-principal-device-validation-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 30 |
 | **E-Space** | [Buyer](https://spacejobs.now/jobs/e-space/buyer?utm_source=github&utm_medium=intl-list) | Arlington, TX | $100,000–$200,000/yr | Oct 29 |
 | **AST SpaceMobile** | [Principle Systems Engineering- Software](https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 29 |
+| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 29 |
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal Gateway Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-gateway-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
 | **AST SpaceMobile** | [Principal RF Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-rf-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 28 |
@@ -101,8 +102,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [CNC Machinist - 3 Axis 2nd shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-3-axis-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 25 |
 | **AST SpaceMobile** | [CNC Machinist - 3 Axis 3rd shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-3-axis-3rd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 25 |
 | **AST SpaceMobile** | [CNC Machinist - 3 Axis 1st shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-3-axis-1st-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 25 |
-| **AST SpaceMobile** | [Program Manager](https://spacejobs.now/jobs/ast-spacemobile/program-manager?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
-| **AST SpaceMobile** | [Senior Director, Device Validation](https://spacejobs.now/jobs/ast-spacemobile/senior-director-device-validation?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
 | **E-Space** | [Senior Structural Dynamics Analyst, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/senior-structural-dynamics-analyst-deployable-antenna-structures?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
 | **E-Space** | [Mechanical Test Engineer, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/mechanical-test-engineer-deployable-antenna-structures?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
 | **E-Space** | [Electrical Test Engineer, EGSE & Instrumentation](https://spacejobs.now/jobs/e-space/electrical-test-engineer-egse-instrumentation?utm_source=github&utm_medium=intl-list) | Arlington, TX | $140,000–$210,000/yr | Oct 22 |
@@ -115,7 +114,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Mechanisms Technician 1st shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-1st-shift?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 20 |
 | **Firefly Aerospace** | [Technical Project Manager II-GSE](https://spacejobs.now/jobs/firefly-aerospace/technical-project-manager-ii-gse?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=intl-list) | Cedar Park, TX |  | Oct 20 |
-| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th Shift, Site 3](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-3?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |
 | **AST SpaceMobile** | [Front Desk Security, 4th shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/front-desk-security-4th-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas | $22.00/hr | Oct 19 |

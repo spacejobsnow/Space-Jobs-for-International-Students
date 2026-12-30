@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "74 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Rocketdyne, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "75 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**74 open at 23 companies, most at AST SpaceMobile, Enjet Aero, Rocketdyne, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin. Updated 30 Dec 2026.**
+**75 open at 23 companies, most at AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 29 |
 | **Leonardo DRS** | [Supplier Quality Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/supplier-quality-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **Rocketdyne** | [Associate Quality Analyst (Documentation)](https://spacejobs.now/jobs/rocketdyne/associate-quality-analyst-documentation?utm_source=github&utm_medium=intl-list) | Redmond, WA | $70,000–$95,000/yr | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | Dec 23 |

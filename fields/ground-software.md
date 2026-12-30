@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "127 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "124 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**127 open at 29 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 30 Dec 2026.**
+**124 open at 29 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -29,7 +29,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Software Development Manager, Regulatory, Compliance, and Security, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-regulatory-compliance-and-security-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Signalling, Interconnect, and MNO Integration, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-signalling-interconnect-and-mno-integration-amazon?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Lockheed Martin** | [Data Engineer- Intern](https://spacejobs.now/jobs/lockheed-martin/data-engineer-intern?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 2 more | $22.66–$31.67/hr | Dec 15 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
 | **Infleqtion** | [Summer 2027 Embedded Systems Intern - Distributed Online Decoders](https://spacejobs.now/jobs/infleqtion/summer-2027-embedded-systems-intern-distributed-online-decoders?utm_source=github&utm_medium=intl-list) | Louisville, Illinois | $35/hr | Dec 15 |
 | **Infleqtion** | [Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC](https://spacejobs.now/jobs/infleqtion/summer-2027-embedded-systems-intern-hardware-acceleration-for-qec?utm_source=github&utm_medium=intl-list) | Louisville, Illinois | $35/hr | Dec 15 |
 | **Infleqtion** | [Summer 2027 Software Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-software-engineering-intern?utm_source=github&utm_medium=intl-list) | Boulder, Colorado | $25–$35/hr | Dec 15 |
@@ -39,7 +38,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Blue Canyon Technologies** | [Operations Analytics Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/operations-analytics-engineer-ii?utm_source=github&utm_medium=intl-list) | Boulder, CO | $90,000–$125,000/yr | Dec 12 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $87,000–$106,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Mgmt Info Systems - BI Developer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/mgmt-info-systems-bi-developer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more | $87,390–$105,788/yr year | Dec 11 |
-| **Lockheed Martin** | [Database Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/database-engineer-asc-early-career?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $65,500–$121,700/yr | Dec 10 |
 | **Lockheed Martin** | [Classified Cyber Security Intern- Orlando, FL](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-orlando-fl?utm_source=github&utm_medium=intl-list) | Orlando, FL | $20.14–$28.15/hr | Dec 10 |
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | Dec 10 |
 | **Viasat** | [Manager, Endpoint Engineering & Architecture](https://spacejobs.now/jobs/viasat/manager-endpoint-engineering-architecture?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $144,000–$227,500/yr | Dec 9 |
@@ -62,7 +60,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Sr EBS Developer – Integrations and Reports](https://spacejobs.now/jobs/viasat/sr-ebs-developer-integrations-and-reports?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Viasat** | [SR EBS DEVELOPER – Code and Triggers](https://spacejobs.now/jobs/viasat/sr-ebs-developer-code-and-triggers?utm_source=github&utm_medium=intl-list) | RI) and 1 more | $90,500–$143,000/yr | Nov 24 |
 | **Loft Orbital** | [Backend Engineer - Mission Experiences](https://spacejobs.now/jobs/loft-orbital/backend-engineer-mission-experiences?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 2 more |  | Nov 24 |
-| **Planet** | [Senior Security Engineer](https://spacejobs.now/jobs/planet/senior-security-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) | $153,000–$191,300/yr | Nov 21 |
 | **Viasat** | [Senior Software Engineer](https://spacejobs.now/jobs/viasat/senior-software-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $140,500–$221,500/yr | Nov 20 |
 | **Lawrence Livermore National Laboratory** | [Computing Graduate Student Intern - Spring 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-graduate-student-intern-spring-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $10,215/mo | Nov 20 |
 | **Lawrence Livermore National Laboratory** | [Computing Graduate Student Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/computing-graduate-student-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $10,215/mo | Nov 20 |

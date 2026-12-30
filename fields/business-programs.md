@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "240 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "243 open business and programs roles at US space companies (Lockheed Martin, Amazon Leo, NASA Jet Propulsion Laboratory (JPL), Viasat, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**240 open at 49 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, AST SpaceMobile, Viasat. Updated 30 Dec 2026.**
+**243 open at 51 companies, most at Lockheed Martin, Amazon Leo, NASA Jet Propulsion Laboratory (JPL), Viasat, AST SpaceMobile. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Republic Space** | [Sr. Executive Administrative Assistant](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-executive-administrative-assistant?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 29 |
+| **Karman Space & Defense** | [Director, Talent Management & Organizational Effectiveness](https://spacejobs.now/jobs/karman-space-defense/director-talent-management-organizational-effectiveness?utm_source=github&utm_medium=intl-list) | Remote (United States) | $130,000–$190,000/yr | Dec 29 |
+| **BAE Systems** | [Accounting Internship Winter 2027](https://spacejobs.now/jobs/bae-systems-space/accounting-internship-winter-2027?utm_source=github&utm_medium=intl-list) | Kingsport, TN | $37,710–$50,940/yr | Dec 29 |
 | **Mid-Continent Instruments and Avionics** | [Product Strategy Manager](https://spacejobs.now/jobs/mid-continent-instruments/product-strategy-manager?utm_source=github&utm_medium=intl-list) | Wichita, KS | $110,000–$150,000/yr | Dec 28 |
 | **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 27 |
 | **Southwest Research Institute** | [Administrative Coordinator - Sr. Administrative Coordinator - Space Science Support - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/administrative-coordinator-sr-administrative-coordinator-space-science-support-boulder-co?utm_source=github&utm_medium=intl-list) | Boulder, CO |  | Dec 27 |
@@ -147,6 +150,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Summer Camp Administrator](https://spacejobs.now/jobs/virginia-space/summer-camp-administrator?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $96,385–$125,760/yr | Nov 10 |
 | **Amazon Leo** | [Sr. Compensation Consultant, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/sr-compensation-consultant-amazon-leo?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $135,100–$182,700/yr | Nov 10 |
 | **Beyond Gravity** | [Technical Project Manager](https://spacejobs.now/jobs/beyond-gravity/technical-project-manager?utm_source=github&utm_medium=intl-list) | Trinity, AL |  | Nov 9 |
+| **Agile Space Industries** | [Senior Project Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-project-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $112,000–$175,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 2 more | $156,000–$210,000/yr | Nov 9 |
 | **Stellar Solutions** | [Senior Systems Engineer/Cost Account Manager](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer-cost-account-manager?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
 | **Stellar Solutions** | [Senior Systems Engineer/Project Manager](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer-project-manager?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
@@ -179,10 +183,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Skylo** | [Solutions Engineer (IoT)](https://spacejobs.now/jobs/skylo/solutions-engineer-iot?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $155,000–$174,000/yr | Oct 30 |
 | **Viasat** | [Director, Strategy and Integration, Space Infrastructure](https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $180,500–$285,000/yr | Oct 30 |
 | **Mid-Continent Instruments and Avionics** | [Account Manager (Defense - Aviation Programs)](https://spacejobs.now/jobs/mid-continent-instruments/account-manager-defense-aviation-programs?utm_source=github&utm_medium=intl-list) | Wichita, KS | $80,000–$150,000/yr | Oct 29 |
+| **ICEYE** | [State and Local Strategic Account Manager](https://spacejobs.now/jobs/iceye/state-and-local-strategic-account-manager?utm_source=github&utm_medium=intl-list) | Remote (United States) |  | Oct 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Business Administrator Academic Part Time (APX)](https://spacejobs.now/jobs/jpl/business-administrator-academic-part-time-apx?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21–$26.50/hr | Oct 28 |
 | **Viasat** | [Senior Director, LEO Programs](https://spacejobs.now/jobs/viasat/senior-director-leo-programs?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $225,500–$356,500/yr | Oct 26 |
 | **Planet** | [Data Analyst - Cloud Financial Operations](https://spacejobs.now/jobs/planet/data-analyst-cloud-financial-operations?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $114,200–$142,700/yr | Oct 26 |
-| **AST SpaceMobile** | [Program Manager](https://spacejobs.now/jobs/ast-spacemobile/program-manager?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Oct 23 |
 | **Planet** | [Senior Product Manager, Disaster & Wildfire](https://spacejobs.now/jobs/planet/senior-product-manager-disaster-wildfire?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $162,600–$203,200/yr | Oct 23 |
 | **Rocketdyne** | [Senior Specialist, Configuration Management](https://spacejobs.now/jobs/rocketdyne/senior-specialist-configuration-management?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $100,000–$120,000/yr | Oct 23 |
 | **ATI** | [Summer 2027 Intern - Finance (Financial Planning & Analysis)](https://spacejobs.now/jobs/ati/summer-2027-intern-finance-financial-planning-analysis?utm_source=github&utm_medium=intl-list) | Natrona Heights, PA |  | Oct 23 |
@@ -190,8 +194,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Technical Program Mgr, Leo Customer Terminals](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-mgr-leo-customer-terminals?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $148,700–$201,200/yr | Oct 21 |
 | **Lockheed Martin** | [Control Account Manager-Project Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/control-account-manager-project-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Englewood, CO | $118,000–$219,100/yr | Oct 20 |
 | **Firefly Aerospace** | [Technical Project Manager II-GSE](https://spacejobs.now/jobs/firefly-aerospace/technical-project-manager-ii-gse?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Oct 20 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin I](https://spacejobs.now/jobs/jpl/business-admin-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $64,584–$94,952/yr | Oct 19 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin II](https://spacejobs.now/jobs/jpl/business-admin-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $85,176–$122,616/yr | Oct 19 |
 | **ALL.SPACE** | [Product Manager - Hydra Core Terminal](https://spacejobs.now/jobs/all-space/product-manager-hydra-core-terminal?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 19 |
 | **EnduroSat** | [Federal Contracts Lawyer](https://spacejobs.now/jobs/endurosat/federal-contracts-lawyer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $180,000–$240,000/yr | Oct 15 |
 | **Amazon Leo** | [Marketing Operations Manager](https://spacejobs.now/jobs/amazon-leo/marketing-operations-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $109,100–$160,000/yr | Oct 15 |
@@ -243,13 +245,14 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Sr. Regulatory Affairs Specialist , Medical Devices Operational Compliance Center (MD-OCC)](https://spacejobs.now/jobs/amazon-leo/sr-regulatory-affairs-specialist-medical-devices-operational-compliance-center-md-occ?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $171,000–$231,400/yr | Jun 12 |
 | **Amazon Leo** | [Tax Manager](https://spacejobs.now/jobs/amazon-leo/tax-manager?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $98,900–$172,900/yr | Jun 10 |
 | **E-Space** | [Technical Recruiter](https://spacejobs.now/jobs/e-space/technical-recruiter?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $90,000–$110,000/yr | May 26 |
+| **Tomorrow.io** | [Director, People & Culture Business Partner](https://spacejobs.now/jobs/tomorrow-io/director-people-culture-business-partner?utm_source=github&utm_medium=intl-list) | Golden, Colorado | $160,000–$180,000/yr | May 15 |
 | **Kepler Communications** | [Director of Product - Platform, Payload & Services](https://spacejobs.now/jobs/kepler/director-of-product-platform-payload-services?utm_source=github&utm_medium=intl-list) | Remote (United States and 3 other countries) |  | May 1 |
 | **AST SpaceMobile** | [Product Manager – Spacecraft Systems (LEO Satellites)](https://spacejobs.now/jobs/ast-spacemobile/product-manager-spacecraft-systems-leo-satellites?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Apr 14 |
 | **E-Space** | [Configuration Manager](https://spacejobs.now/jobs/e-space/configuration-manager?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Mar 26 |
 | **E-Space** | [Senior Technical Recruiter](https://spacejobs.now/jobs/e-space/senior-technical-recruiter?utm_source=github&utm_medium=intl-list) | Arlington, TX | $90,000–$110,000/yr | Mar 26 |
-| **Telesat** | [Customer Solutions Engineer - LATAM](https://spacejobs.now/jobs/telesat/customer-solutions-engineer-latam?utm_source=github&utm_medium=intl-list) | Florida and 1 more |  | Mar 18 |
 | **AST SpaceMobile** | [Partner Success Center Agent](https://spacejobs.now/jobs/ast-spacemobile/partner-success-center-agent?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Feb 28 |
 | **AST SpaceMobile** | [Process Engineer - SAT Ops](https://spacejobs.now/jobs/ast-spacemobile/process-engineer-sat-ops?utm_source=github&utm_medium=intl-list) | Dallas, Texas and 1 more |  | Feb 21 |
+| **Telesat** | [User Terminal Product Manager](https://spacejobs.now/jobs/telesat/user-terminal-product-manager?utm_source=github&utm_medium=intl-list) | Ottawa, Canada and 1 more |  | Jan 15 |
 | **E-Space** | [Configuration Management Engineer](https://spacejobs.now/jobs/e-space/configuration-management-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Oct 22 |
 | **E-Space** | [Senior Commercial Counsel](https://spacejobs.now/jobs/e-space/senior-commercial-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Apr 14 |
 | **Mid-Continent Instruments and Avionics** | [Account Manager - OEM Aviation Program Sales](https://spacejobs.now/jobs/mid-continent-instruments/account-manager-oem-aviation-program-sales?utm_source=github&utm_medium=intl-list) | Wichita, KS | $80,000–$150,000/yr | Apr 3 |

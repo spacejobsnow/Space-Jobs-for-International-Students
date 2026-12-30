@@ -1,20 +1,24 @@
 ---
 title: "Space jobs in California open to international students"
-description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "404 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students
 
-**405 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 30 Dec 2026.**
+**404 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
+Jobs 1 to 357 of 404. Part 1, [2](california-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Senior Inventory Coordinator I](https://spacejobs.now/jobs/rocket-lab/senior-inventory-coordinator-i?utm_source=github&utm_medium=intl-list) | Toronto, CAN, Canada and 1 more |  | Dec 29 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Property Administration Analyst III](https://spacejobs.now/jobs/jpl/property-administration-analyst-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $104,104–$116,792/yr | Dec 29 |
+| **Amazon Leo** | [ASIC Characterization Engineer, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon-operations?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 29 |
+| **Amazon Leo** | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Dec 29 |
 | **Leonardo DRS** | [Systems Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/systems-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $47,163–$61,312/yr | Dec 27 |
 | **Leonardo DRS** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $48,436–$62,967/yr | Dec 27 |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/embedded-software-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $62,967/yr | Dec 27 |
@@ -74,7 +78,6 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **Karman Space & Defense** | [Shipping & Receiving Clerk](https://spacejobs.now/jobs/karman-space-defense/shipping-receiving-clerk?utm_source=github&utm_medium=intl-list) | Santa Ana, California | $21–$26/hr | Dec 15 |
 | **Karman Space & Defense** | [Deburr - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $24–$34/hr | Dec 15 |
 | **E-Space** | [People Operations Support Specialist - US Payroll & Benefits](https://spacejobs.now/jobs/e-space/people-operations-support-specialist-us-payroll-benefits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $80,000–$110,000/yr | Dec 15 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Traffic Administrator III](https://spacejobs.now/jobs/jpl/traffic-administrator-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $89,752–$113,256/yr | Dec 15 |
 | **EnduroSat** | [Quality Inspector](https://spacejobs.now/jobs/endurosat/quality-inspector?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $75,000–$95,000/yr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III (Support Equipment Hardware)](https://spacejobs.now/jobs/jpl/systems-engineer-iii-support-equipment-hardware?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Dec 14 |
@@ -90,7 +93,7 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **Skylo** | [Principal Product Manager, Platform Services](https://spacejobs.now/jobs/skylo/principal-product-manager-platform-services?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $225,000–$240,000/yr | Dec 9 |
 | **Viasat** | [Manager, Endpoint Engineering & Architecture](https://spacejobs.now/jobs/viasat/manager-endpoint-engineering-architecture?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $144,000–$227,500/yr | Dec 9 |
 | **Astrolab** | [Sr. Social Media Manager](https://spacejobs.now/jobs/astrolab/sr-social-media-manager?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$140,000/yr | Dec 9 |
-| **Karman Space & Defense** | [Machine Shop Helper - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/machine-shop-helper-2nd-shift-weekend?utm_source=github&utm_medium=intl-list) | Corona, California | $19–$24/hr | Dec 9 |
+| **Karman Space & Defense** | [Machine Shop Assistant - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/machine-shop-assistant-2nd-shift-weekend?utm_source=github&utm_medium=intl-list) | Corona, California | $19–$24/hr | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 9 |
 | **E-Space** | [Senior Embedded Software Engineer — GNC Flight Software](https://spacejobs.now/jobs/e-space/senior-embedded-software-engineer-gnc-flight-software?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Dec 8 |
 | **E-Space** | [Senior DevOps Engineer](https://spacejobs.now/jobs/e-space/senior-devops-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $160,000–$210,000/yr | Dec 8 |
@@ -101,7 +104,6 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **Astrolab** | [Executive Assistant, Finance and People & Culture](https://spacejobs.now/jobs/astrolab/executive-assistant-finance-and-people-culture?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$130,000/yr | Dec 5 |
 | **Viasat** | [Senior Workday Analyst, Total Rewards](https://spacejobs.now/jobs/viasat/senior-workday-analyst-total-rewards?utm_source=github&utm_medium=intl-list) | Carlsbad, CA and 1 more | $121,000–$191,500/yr | Dec 5 |
 | **Peraton** | [Project Coordinator](https://spacejobs.now/jobs/peraton/project-coordinator?utm_source=github&utm_medium=intl-list) | Fort Irwin, CA |  | Dec 4 |
-| **Rocket Lab** | [Senior Inventory Coordinator I](https://spacejobs.now/jobs/rocket-lab/senior-inventory-coordinator-i?utm_source=github&utm_medium=intl-list) | Long Beach, CA and 1 more |  | Dec 4 |
 | **Karman Space & Defense** | [CNC Machine Maintenance Technician](https://spacejobs.now/jobs/karman-space-defense/cnc-machine-maintenance-technician?utm_source=github&utm_medium=intl-list) | Corona, California | $35–$40/hr | Dec 4 |
 | **Karman Space & Defense** | [CNC 5 Axis Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-5-axis-machinist-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California and 1 more | $30–$45/hr | Dec 4 |
 | **Karman Space & Defense** | [CNC Machinist - Weekend 1st Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-weekend-1st-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $30–$45/hr | Dec 4 |
@@ -130,7 +132,7 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Research Technologist III](https://spacejobs.now/jobs/jpl/research-technologist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $130,936–$171,808/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
-| **Karman Space & Defense** | [Machine Shop Helper](https://spacejobs.now/jobs/karman-space-defense/machine-shop-helper?utm_source=github&utm_medium=intl-list) | South El Monte, California | $19–$22/hr | Nov 30 |
+| **Karman Space & Defense** | [Machine Shop Assistant](https://spacejobs.now/jobs/karman-space-defense/machine-shop-assistant?utm_source=github&utm_medium=intl-list) | South El Monte, California | $19–$22/hr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer III](https://spacejobs.now/jobs/jpl/systems-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $143,208–$180,336/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Navigation Engineer III](https://spacejobs.now/jobs/jpl/navigation-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $145,808–$182,728/yr | Nov 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Schedule Analyst IV](https://spacejobs.now/jobs/jpl/project-schedule-analyst-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $131,456–$159,432/yr | Nov 25 |
@@ -232,8 +234,8 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Computer Vision Engineer II](https://spacejobs.now/jobs/jpl/computer-vision-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $122,408–$150,384/yr | Nov 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist III](https://spacejobs.now/jobs/jpl/communications-specialist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $108,888–$133,016/yr | Nov 3 |
 | **Skylo** | [Director, Technical Program Management (Network Integration)](https://spacejobs.now/jobs/skylo/director-technical-program-management-network-integration?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $215,000–$230,000/yr | Nov 2 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Satellite-based urban CO2 and air pollutant emissions](https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Engineering Applications Software Engineer l](https://spacejobs.now/jobs/jpl/engineering-applications-software-engineer-l?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $93,080–$112,112/yr | Nov 2 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Satellite-based urban CO2 and air pollutant emissions](https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Nov 2 |
 | **Amazon Leo** | [ASIC NPI Planning Manager](https://spacejobs.now/jobs/amazon-leo/asic-npi-planning-manager?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Nov 2 |
 | **Lockheed Martin** | [Electronics Engineer V, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v-responsible-engineer?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $161,300–$299,500/yr | Oct 31 |
 | **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
@@ -287,8 +289,6 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Data Scientist II](https://spacejobs.now/jobs/jpl/data-scientist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $127,504–$138,008/yr | Oct 20 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Parts Engineer II](https://spacejobs.now/jobs/jpl/parts-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $109,512–$130,416/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Signal Analysis Engineer III](https://spacejobs.now/jobs/jpl/signal-analysis-engineer-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $142,792–$175,760/yr | Oct 19 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin I](https://spacejobs.now/jobs/jpl/business-admin-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $64,584–$94,952/yr | Oct 19 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Business Admin II](https://spacejobs.now/jobs/jpl/business-admin-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $85,176–$122,616/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II](https://spacejobs.now/jobs/jpl/electronics-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $115,544–$138,008/yr | Oct 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Electronics Engineer I](https://spacejobs.now/jobs/jpl/power-electronics-engineer-i?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $97,656–$114,192/yr | Oct 19 |
 | **Lawrence Livermore National Laboratory** | [Computing Undergraduate Student Intern: HPC Cluster Engineer Academy Internship Program](https://spacejobs.now/jobs/lawrence-livermore/computing-undergraduate-student-intern-hpc-cluster-engineer-academy-internship-program?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Oct 15 |
@@ -372,4 +372,3 @@ Jobs 1 to 358 of 405. Part 1, [2](california-2.md)
 | **Matter Intelligence** | [Chief of Staff](https://spacejobs.now/jobs/matter-intelligence/chief-of-staff?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
 | **Matter Intelligence** | [Head of Commercial Business](https://spacejobs.now/jobs/matter-intelligence/head-of-commercial-business?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
 | **E-Space** | [Senior Project Manager, Bus Systems](https://spacejobs.now/jobs/e-space/senior-project-manager-bus-systems?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jul 29 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist II](https://spacejobs.now/jobs/jpl/communications-specialist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,360–$107,432/yr | Jul 27 |

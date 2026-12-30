@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "107 open space roles in Washington (Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "106 open space roles in Washington (Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**107 open at 7 companies, most at Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense. Updated 30 Dec 2026.**
+**106 open at 7 companies, most at Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -39,7 +39,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Software Development Manager Manager, Bus Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-manager-bus-software-satellite-software-amazon-leo?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 14 |
 | **Amazon Leo** | [Software Development Manager, Leo Payload Core Team](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-payload-core-team?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 14 |
 | **Amazon Leo** | [Senior Software Development Engineer, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $168,100–$227,400/yr | Dec 14 |
-| **Amazon Leo** | [MFG Engineering Manager](https://spacejobs.now/jobs/amazon-leo/mfg-engineering-manager?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $151,000–$204,300/yr | Dec 12 |
 | **Amazon Leo** | [SSL Functional Tech II](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Amazon Leo** | [SSL Functional Tech II, Amazon Leo, SSL](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Rocketdyne** | [Sr Associate Mechanical Engineer](https://spacejobs.now/jobs/rocketdyne/sr-associate-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $95,000–$115,000/yr | Dec 10 |

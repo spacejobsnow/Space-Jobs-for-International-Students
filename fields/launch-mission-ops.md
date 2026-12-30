@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations space jobs open to international students (US)"
-description: "23 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Lockheed Martin, Starcloud), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "22 open launch and mission operations roles at US space companies (AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Astrolab, National Radio Astronomy Observatory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Launch and mission operations space jobs open to international students (US)
 
-**23 open at 11 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Lockheed Martin, Starcloud. Updated 30 Dec 2026.**
+**22 open at 11 companies, most at AST SpaceMobile, NASA Jet Propulsion Laboratory (JPL), Iridium, Astrolab, National Radio Astronomy Observatory. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/launch-mission-ops?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -24,7 +24,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
 | **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $140,000–$190,000/yr | Nov 20 |
 | **EnduroSat** | [Flight Operations Engineer](https://spacejobs.now/jobs/endurosat/flight-operations-engineer?utm_source=github&utm_medium=intl-list) | Sofia, Bulgaria and 1 more |  | Nov 6 |
-| **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 4 |
 | **Astrolab** | [Mission Operations Engineer](https://spacejobs.now/jobs/astrolab/mission-operations-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $145,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Operations Engineer I](https://spacejobs.now/jobs/iridium/network-operations-engineer-i?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $65,000–$80,000/yr | Oct 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Maintenance and Operations Engineer II](https://spacejobs.now/jobs/jpl/maintenance-and-operations-engineer-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $99,424–$121,784/yr | Oct 5 |

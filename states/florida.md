@@ -5,7 +5,7 @@ description: "71 open space roles in Florida (Lockheed Martin, AST SpaceMobile, 
 
 # Space jobs in Florida open to international students
 
-**71 open at 11 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 30 Dec 2026.**
+**71 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Republic Space** | [Sr. Executive Administrative Assistant](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-executive-administrative-assistant?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 29 |
 | **Leonardo DRS** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **Leonardo DRS** | [Supplier Quality Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/supplier-quality-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL | $6,000 for 10 weeks | Dec 25 |
@@ -71,7 +72,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Lead, Instrumentation & Controls Engineer](https://spacejobs.now/jobs/rocketdyne/lead-instrumentation-controls-engineer?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $110,500–$210,500/yr | Aug 4 |
 | **AST SpaceMobile** | [Mechanisms Launch Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-launch-engineer?utm_source=github&utm_medium=intl-list) | Titusville, Florida |  | Jul 13 |
 | **AST SpaceMobile** | [Battery Production & Test Supervisor](https://spacejobs.now/jobs/ast-spacemobile/battery-production-test-supervisor?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Apr 20 |
-| **Telesat** | [Customer Solutions Engineer - LATAM](https://spacejobs.now/jobs/telesat/customer-solutions-engineer-latam?utm_source=github&utm_medium=intl-list) | Florida and 1 more |  | Mar 18 |
 | **AST SpaceMobile** | [Launch Operations Mechanical Engineer Lead](https://spacejobs.now/jobs/ast-spacemobile/launch-operations-mechanical-engineer-lead?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Feb 12 |
 | **AST SpaceMobile** | [Quality Engineer - CIC](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-cic?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |
 | **AST SpaceMobile** | [Quality Engineer – Thruster and Electric Propulsion Production Line](https://spacejobs.now/jobs/ast-spacemobile/quality-engineer-thruster-and-electric-propulsion-production-line?utm_source=github&utm_medium=intl-list) | Homestead, Florida |  | Sep 9 |

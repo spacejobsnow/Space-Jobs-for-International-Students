@@ -1,16 +1,17 @@
 ---
 title: "Space jobs in California open to international students, part 2"
-description: "405 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "404 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 359 to 405 of 405. Part [1](california.md), 2
+Jobs 358 to 404 of 404. Part [1](california.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Communications Specialist II](https://spacejobs.now/jobs/jpl/communications-specialist-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,360–$107,432/yr | Jul 27 |
 | **Loft Orbital** | [Site Reliability Engineer (Network)](https://spacejobs.now/jobs/loft-orbital/site-reliability-engineer-network?utm_source=github&utm_medium=intl-list) | Toulouse, Occitanie, France and 1 more |  | Jul 21 |
 | **E-Space** | [Linux Kernel Developer (Mid-to-Senior Level)](https://spacejobs.now/jobs/e-space/linux-kernel-developer-mid-to-senior-level?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$225,000/yr | Jul 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Jul 2 |
@@ -43,7 +44,6 @@ Jobs 359 to 405 of 405. Part [1](california.md), 2
 | **Skylo** | [Director, System Test](https://spacejobs.now/jobs/skylo/director-system-test?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $203,000–$225,000/yr | Mar 30 |
 | **E-Space** | [Staff Harness & Interconnect Engineer](https://spacejobs.now/jobs/e-space/staff-harness-interconnect-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | Mar 18 |
 | **Observable Space** | [Staff Embedded Software Engineer](https://spacejobs.now/jobs/observable-space/staff-embedded-software-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $180,000–$230,000/yr • Offers Equity | Mar 10 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $140,000–$210,000/yr | Jan 20 |
 | **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$200,000/yr | Jan 20 |
 | **Matter Intelligence** | [Subject Matter Expert (SME)](https://spacejobs.now/jobs/matter-intelligence/subject-matter-expert-sme?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more |  | Jan 7 |
 | **Observable Space** | [Sr. Full Stack Software Engineer](https://spacejobs.now/jobs/observable-space/sr-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $140,000–$180,000/yr | Oct 20 |

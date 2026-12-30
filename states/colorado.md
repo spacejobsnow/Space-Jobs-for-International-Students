@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Colorado open to international students"
-description: "170 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "172 open space roles in Colorado (Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Colorado open to international students
 
-**170 open at 15 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 30 Dec 2026.**
+**172 open at 16 companies, most at Lockheed Martin, Loft Orbital, Blue Canyon Technologies, Agile Space Industries, Infleqtion. Updated 30 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/colorado?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -108,6 +108,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Agile Space Industries** | [Senior Materials & Process Engineer I/II – Welding](https://spacejobs.now/jobs/agile-space-industries/senior-materials-process-engineer-i-ii-welding?utm_source=github&utm_medium=intl-list) | Durango, CO | $116,000–$192,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
 | **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Nov 9 |
+| **Agile Space Industries** | [Senior Project Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-project-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $112,000–$175,000/yr | Nov 9 |
 | **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 2 more | $156,000–$210,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/systems-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$155,000/yr | Nov 9 |
 | **Stellar Solutions** | [RF Communications Engineer](https://spacejobs.now/jobs/stellar-solutions/rf-communications-engineer?utm_source=github&utm_medium=intl-list) | Denver, CO | $110,000–$170,000/yr | Nov 9 |
@@ -182,4 +183,5 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **MMA Design** | [RF Engineer](https://spacejobs.now/jobs/mma-design/rf-engineer?utm_source=github&utm_medium=intl-list) | Broomfield, CO | $160,000–$200,000/yr | Jun 15 |
 | **Loft Orbital** | [Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/product-systems-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more | $125,000–$195,000/yr | Jun 9 |
 | **Loft Orbital** | [Senior Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-product-systems-engineer?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $160,000–$230,000/yr | Jun 5 |
+| **Tomorrow.io** | [Director, People & Culture Business Partner](https://spacejobs.now/jobs/tomorrow-io/director-people-culture-business-partner?utm_source=github&utm_medium=intl-list) | Golden, Colorado | $160,000–$180,000/yr | May 15 |
 | **Loft Orbital** | [Senior Cloud Infrastructure Engineer](https://spacejobs.now/jobs/loft-orbital/senior-cloud-infrastructure-engineer?utm_source=github&utm_medium=intl-list) | Golden, CO and 1 more | $180,000–$240,000/yr | May 6 |
