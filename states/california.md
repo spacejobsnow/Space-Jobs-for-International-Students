@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in California open to international students"
-description: "404 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "404 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students
 
-**404 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin. Updated 30 Dec 2026.**
+**404 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lockheed Martin, Lawrence Livermore National Laboratory. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

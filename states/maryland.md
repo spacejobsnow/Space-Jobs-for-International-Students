@@ -5,7 +5,7 @@ description: "35 open space roles in Maryland (AST SpaceMobile, Lockheed Martin,
 
 # Space jobs in Maryland open to international students
 
-**35 open at 6 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat. Updated 30 Dec 2026.**
+**35 open at 6 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
