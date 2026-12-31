@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data space jobs open to international students (US)"
-description: "64 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "63 open science, imaging and earth data roles at US space companies (NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, PlanetiQ, CACI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Science, imaging and Earth data space jobs open to international students (US)
 
-**64 open at 19 companies, most at NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, AST SpaceMobile, Lockheed Martin. Updated 31 Dec 2026.**
+**63 open at 19 companies, most at NASA Jet Propulsion Laboratory (JPL), Lawrence Livermore National Laboratory, Smithsonian National Air and Space Museum, PlanetiQ, CACI. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/science-imaging?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -71,7 +71,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientist III](https://spacejobs.now/jobs/jpl/scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Oct 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Earth Action](https://spacejobs.now/jobs/jpl/postdoc-earth-action?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Sep 10 |
 | **Observable Space** | [Computer Vision Engineer](https://spacejobs.now/jobs/observable-space/computer-vision-engineer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $190,000–$230,000/yr • Offers Equity | Aug 26 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 25 |
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Millimeter-Wave Radar Systems, Remote Sensing, and Machine Learning](https://spacejobs.now/jobs/jpl/postdoc-millimeter-wave-radar-systems-remote-sensing-and-machine-learning?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Aug 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $144,664–$180,752/yr | Jul 2 |

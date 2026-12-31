@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Maryland open to international students"
-description: "35 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "34 open space roles in Maryland (AST SpaceMobile, Lockheed Martin, ASRC Federal, Telesat, Johns Hopkins APL), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Maryland open to international students
 
-**35 open at 6 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Johns Hopkins APL, Telesat. Updated 31 Dec 2026.**
+**34 open at 6 companies, most at AST SpaceMobile, Lockheed Martin, ASRC Federal, Telesat, Johns Hopkins APL. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/maryland?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -32,7 +32,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [GW Antenna Engineer](https://spacejobs.now/jobs/ast-spacemobile/gw-antenna-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Sep 21 |
 | **AST SpaceMobile** | [Manager, Change and Configuration Management](https://spacejobs.now/jobs/ast-spacemobile/manager-change-and-configuration-management?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Sep 21 |
 | **AST SpaceMobile** | [Associate Electrical Engineer](https://spacejobs.now/jobs/ast-spacemobile/associate-electrical-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas and 1 more |  | Sep 16 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 25 |
 | **AST SpaceMobile** | [Principal FSW Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-fsw-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 24 |
 | **AST SpaceMobile** | [Senior NTN Service Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-ntn-service-validation-engineer?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 21 |
 | **AST SpaceMobile** | [Automation Developer - Service Enablement](https://spacejobs.now/jobs/ast-spacemobile/automation-developer-service-enablement?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Aug 21 |

@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "33 open space roles in Alabama (Lockheed Martin, Stellar Solutions, ALL.SPACE, Beyond Gravity, TriVector Services), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "32 open space roles in Alabama (Lockheed Martin, Stellar Solutions, ALL.SPACE, TriVector Services, Beyond Gravity), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**33 open at 8 companies, most at Lockheed Martin, Stellar Solutions, ALL.SPACE, Beyond Gravity, TriVector Services. Updated 31 Dec 2026.**
+**32 open at 7 companies, most at Lockheed Martin, Stellar Solutions, ALL.SPACE, TriVector Services, Beyond Gravity. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -28,7 +28,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **TriVector Services** | [Jira Analyst](https://spacejobs.now/jobs/trivector-services/jira-analyst?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Dec 2 |
 | **Lockheed Martin** | [Manufacturing Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Littleton, CO and 1 more | $85,300–$178,100/yr | Nov 24 |
 | **Lockheed Martin** | [Shipping & Receiving Assistant Spec](https://spacejobs.now/jobs/lockheed-martin/shipping-receiving-assistant-spec?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $42,700–$79,300/yr | Nov 23 |
-| **Karman Space & Defense** | [Manufacturing Data Analyst – Enterprise](https://spacejobs.now/jobs/karman-space-defense/manufacturing-data-analyst-enterprise?utm_source=github&utm_medium=intl-list) | Albany, Oregon and 13 more | $132,000–$198,000/yr | Nov 16 |
 | **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $70,000–$80,000/yr | Nov 13 |
 | **Lockheed Martin** | [Sr Supplier Quality Engineer (E3)](https://spacejobs.now/jobs/lockheed-martin/sr-supplier-quality-engineer-e3?utm_source=github&utm_medium=intl-list) | Courtland, AL | $85,300–$158,300/yr | Nov 12 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-stf-e5?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $185,400–$344,400/yr | Nov 12 |

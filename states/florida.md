@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Florida open to international students"
-description: "71 open space roles in Florida (Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "70 open space roles in Florida (Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Florida open to international students
 
-**71 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 31 Dec 2026.**
+**70 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -17,7 +17,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Leonardo DRS** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **Leonardo DRS** | [Supplier Quality Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/supplier-quality-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **University of Florida** | [Astrophysics Research Intern, Summer 2027](https://spacejobs.now/jobs/university-of-florida/astrophysics-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Gainesville, FL | $6,000 for 10 weeks | Dec 25 |
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |
 | **Lockheed Martin** | [Financial Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list) | virtual two, Colombia and 10 more |  | Dec 22 |

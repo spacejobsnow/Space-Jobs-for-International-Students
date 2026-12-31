@@ -1,11 +1,11 @@
 ---
 title: "Business and programs space jobs open to international students (US)"
-description: "243 open business and programs roles at US space companies (Lockheed Martin, Amazon Leo, NASA Jet Propulsion Laboratory (JPL), Viasat, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "235 open business and programs roles at US space companies (Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Business and programs space jobs open to international students (US)
 
-**243 open at 51 companies, most at Lockheed Martin, Amazon Leo, NASA Jet Propulsion Laboratory (JPL), Viasat, AST SpaceMobile. Updated 31 Dec 2026.**
+**235 open at 49 companies, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Viasat, AST SpaceMobile. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/business-programs?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,9 +13,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **General Atomics** | [Legal Intern (Year-Round)](https://spacejobs.now/jobs/general-atomics/legal-intern-year-round?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 31 |
+| **Lockheed Martin** | [Aerospace/Project Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/aerospace-project-engineer-intern?utm_source=github&utm_medium=intl-list) | Stratford, CT | $22.66–$31.67/hr | Dec 30 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [University Recruiter II](https://spacejobs.now/jobs/jpl/university-recruiter-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,984–$107,536/yr | Dec 30 |
 | **Republic Space** | [Sr. Executive Administrative Assistant](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-executive-administrative-assistant?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 29 |
-| **Karman Space & Defense** | [Director, Talent Management & Organizational Effectiveness](https://spacejobs.now/jobs/karman-space-defense/director-talent-management-organizational-effectiveness?utm_source=github&utm_medium=intl-list) | Remote (United States) | $130,000–$190,000/yr | Dec 29 |
-| **BAE Systems** | [Accounting Internship Winter 2027](https://spacejobs.now/jobs/bae-systems-space/accounting-internship-winter-2027?utm_source=github&utm_medium=intl-list) | Kingsport, TN | $37,710–$50,940/yr | Dec 29 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Section Staff Assistant](https://spacejobs.now/jobs/jpl/section-staff-assistant?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $78,312–$102,024/yr | Dec 29 |
 | **Mid-Continent Instruments and Avionics** | [Product Strategy Manager](https://spacejobs.now/jobs/mid-continent-instruments/product-strategy-manager?utm_source=github&utm_medium=intl-list) | Wichita, KS | $110,000–$150,000/yr | Dec 28 |
 | **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 27 |
 | **Southwest Research Institute** | [Administrative Coordinator - Sr. Administrative Coordinator - Space Science Support - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/administrative-coordinator-sr-administrative-coordinator-space-science-support-boulder-co?utm_source=github&utm_medium=intl-list) | Boulder, CO |  | Dec 27 |
@@ -42,7 +44,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ASRC Federal** | [Senior Program Manager](https://spacejobs.now/jobs/asrc-federal/senior-program-manager?utm_source=github&utm_medium=intl-list) | Suitland-Silver Hill, MD |  | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Financial Strategy, Planning & Analysis Intern](https://spacejobs.now/jobs/jpl/financial-strategy-planning-analysis-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21–$26.50/hr | Dec 21 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Resource Analyst III](https://spacejobs.now/jobs/jpl/project-resource-analyst-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $110,032–$128,128/yr | Dec 21 |
-| **Karman Space & Defense** | [Senior Controller - Space & Launch](https://spacejobs.now/jobs/karman-space-defense/senior-controller-space-launch?utm_source=github&utm_medium=intl-list) | Brea, California and 3 more | $132,000–$198,000/yr | Dec 18 |
 | **National Radio Astronomy Observatory** | [Community Engagement Specialist, Workforce Development](https://spacejobs.now/jobs/national-radio-astronomy-observatory/community-engagement-specialist-workforce-development?utm_source=github&utm_medium=intl-list) | Socorro, NM | $67,000–$81,000/yr | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Business Administrator II](https://spacejobs.now/jobs/jpl/business-administrator-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $85,176–$122,616/yr | Dec 18 |
 | **Lockheed Martin** | [Exploration Program Finance Intern](https://spacejobs.now/jobs/lockheed-martin/exploration-program-finance-intern?utm_source=github&utm_medium=intl-list) | Littleton, CO | $22.66–$31.67/hr | Dec 17 |
@@ -59,8 +60,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Executive Assistant, Office of the CEO](https://spacejobs.now/jobs/viasat/executive-assistant-office-of-the-ceo?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $101,500–$160,000/yr | Dec 15 |
 | **E-Space** | [People Operations Support Specialist - US Payroll & Benefits](https://spacejobs.now/jobs/e-space/people-operations-support-specialist-us-payroll-benefits?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $80,000–$110,000/yr | Dec 15 |
 | **Iridium** | [Partner Account Specialist II](https://spacejobs.now/jobs/iridium/partner-account-specialist-ii?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $70,000–$87,000/yr | Dec 15 |
-| **Agile Space Industries** | [Program Manager - Biprops](https://spacejobs.now/jobs/agile-space-industries/program-manager-biprops?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $160,000–$220,000/yr | Dec 14 |
-| **Agile Space Industries** | [Program Manager - Systems](https://spacejobs.now/jobs/agile-space-industries/program-manager-systems?utm_source=github&utm_medium=intl-list) | Denver, CO | $160,000–$220,000/yr | Dec 14 |
 | **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Project Schedule Analyst III](https://spacejobs.now/jobs/jpl/project-schedule-analyst-iii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $107,016–$128,024/yr | Dec 14 |
 | **Kymeta** | [Senior Marketing Manager](https://spacejobs.now/jobs/kymeta/senior-marketing-manager?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $100,000–$150,000/yr | Dec 14 |
@@ -85,8 +84,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Employment Counsel](https://spacejobs.now/jobs/e-space/employment-counsel?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Task Order Management Intern](https://spacejobs.now/jobs/jpl/task-order-management-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21–$26.50/hr | Dec 8 |
 | **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
-| **Agile Space Industries** | [Senior Project Manager](https://spacejobs.now/jobs/agile-space-industries/senior-project-manager?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$200,000/yr | Dec 7 |
-| **Astrolab** | [Executive Assistant, Finance and People & Culture](https://spacejobs.now/jobs/astrolab/executive-assistant-finance-and-people-culture?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$130,000/yr | Dec 5 |
 | **Blue Canyon Technologies** | [Sr. Business Development Manager](https://spacejobs.now/jobs/blue-canyon-technologies/sr-business-development-manager?utm_source=github&utm_medium=intl-list) | Boulder, CO | $140,000–$200,000/yr | Dec 5 |
 | **Viasat** | [Senior Workday Analyst, Total Rewards](https://spacejobs.now/jobs/viasat/senior-workday-analyst-total-rewards?utm_source=github&utm_medium=intl-list) | Carlsbad, CA and 1 more | $121,000–$191,500/yr | Dec 5 |
 | **Peraton** | [Project Coordinator](https://spacejobs.now/jobs/peraton/project-coordinator?utm_source=github&utm_medium=intl-list) | Fort Irwin, CA |  | Dec 4 |
@@ -131,7 +128,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Skylo** | [Principal People Partner](https://spacejobs.now/jobs/skylo/principal-people-partner?utm_source=github&utm_medium=intl-list) | Mountain View, CA | $185,000–$195,000/yr | Nov 17 |
 | **Lockheed Martin** | [Interactive Media - E2](https://spacejobs.now/jobs/lockheed-martin/interactive-media-e2?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $67,400–$125,200/yr | Nov 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontract Manager II](https://spacejobs.now/jobs/jpl/subcontract-manager-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $88,088–$103,376/yr | Nov 17 |
-| **Karman Space & Defense** | [Manufacturing Data Analyst – Enterprise](https://spacejobs.now/jobs/karman-space-defense/manufacturing-data-analyst-enterprise?utm_source=github&utm_medium=intl-list) | Albany, Oregon and 13 more | $132,000–$198,000/yr | Nov 16 |
 | **Tomorrow.io** | [Business Development Representative](https://spacejobs.now/jobs/tomorrow-io/business-development-representative?utm_source=github&utm_medium=intl-list) | Boston, Massachusetts | $60,000–$65,000/yr | Nov 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Subcontract Manager IV](https://spacejobs.now/jobs/jpl/subcontract-manager-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $136,864–$163,488/yr | Nov 16 |
 | **Amazon Leo** | [Sr. Product Manager - Finance/ Supply Chain Analytics & Data Engineering, Amazon Leo Finance Acceleration (ALFA)](https://spacejobs.now/jobs/amazon-leo/sr-product-manager-finance-supply-chain-analytics-data-engineering-amazon-leo-finance?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $151,200–$204,600/yr | Nov 16 |
@@ -150,8 +146,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Summer Camp Administrator](https://spacejobs.now/jobs/virginia-space/summer-camp-administrator?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $96,385–$125,760/yr | Nov 10 |
 | **Amazon Leo** | [Sr. Compensation Consultant, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/sr-compensation-consultant-amazon-leo?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $135,100–$182,700/yr | Nov 10 |
 | **Beyond Gravity** | [Technical Project Manager](https://spacejobs.now/jobs/beyond-gravity/technical-project-manager?utm_source=github&utm_medium=intl-list) | Trinity, AL |  | Nov 9 |
-| **Agile Space Industries** | [Senior Project Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-project-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $112,000–$175,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 2 more | $156,000–$210,000/yr | Nov 9 |
 | **Stellar Solutions** | [Senior Systems Engineer/Cost Account Manager](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer-cost-account-manager?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
 | **Stellar Solutions** | [Senior Systems Engineer/Project Manager](https://spacejobs.now/jobs/stellar-solutions/senior-systems-engineer-project-manager?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
 | **Sierra Lobo** | [Business Development Specialist, Facilities and Collaboration](https://spacejobs.now/jobs/sierra-lobo/business-development-specialist-facilities-and-collaboration?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
@@ -173,8 +167,8 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Video Editor & Media Manager, Amazon Leo Marketing](https://spacejobs.now/jobs/amazon-leo/video-editor-media-manager-amazon-leo-marketing?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 2 |
 | **CACI** | [CrossBeam Product Line Product Director (Executive Director)](https://spacejobs.now/jobs/caci/crossbeam-product-line-product-director-executive-director?utm_source=github&utm_medium=intl-list) | Orlando, FL | $168,200–$370,000/yr | Oct 30 |
 | **CACI** | [Program Manager Optical Communication Terminal Production](https://spacejobs.now/jobs/caci/program-manager-optical-communication-terminal-production?utm_source=github&utm_medium=intl-list) | Orlando, FL | $78,000–$163,800/yr | Oct 30 |
-| **SES** | [Head of Business Continuity Management](https://spacejobs.now/jobs/ses/head-of-business-continuity-management?utm_source=github&utm_medium=intl-list) | McLean, VA | $135,000–$198,000/yr | Oct 30 |
 | **SES** | [Senior Controller](https://spacejobs.now/jobs/ses/senior-controller?utm_source=github&utm_medium=intl-list) | Bucharest, Romania and 1 more |  | Oct 30 |
+| **SES** | [Head of Business Continuity Management](https://spacejobs.now/jobs/ses/head-of-business-continuity-management?utm_source=github&utm_medium=intl-list) | McLean, VA | $135,000–$198,000/yr | Oct 30 |
 | **Iridium** | [Account Manager, EMEA](https://spacejobs.now/jobs/iridium/account-manager-emea?utm_source=github&utm_medium=intl-list) | McLean, VA |  | Oct 30 |
 | **Iridium** | [Director, North America Sales](https://spacejobs.now/jobs/iridium/director-north-america-sales?utm_source=github&utm_medium=intl-list) | McLean, VA | $180,000–$235,000/yr | Oct 30 |
 | **Iridium** | [Sales Manager, LATAM](https://spacejobs.now/jobs/iridium/sales-manager-latam?utm_source=github&utm_medium=intl-list) | McLean, VA |  | Oct 30 |
@@ -197,7 +191,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **ALL.SPACE** | [Product Manager - Hydra Core Terminal](https://spacejobs.now/jobs/all-space/product-manager-hydra-core-terminal?utm_source=github&utm_medium=intl-list) | Muscle Shoals, Alabama |  | Oct 19 |
 | **EnduroSat** | [Federal Contracts Lawyer](https://spacejobs.now/jobs/endurosat/federal-contracts-lawyer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $180,000–$240,000/yr | Oct 15 |
 | **Amazon Leo** | [Marketing Operations Manager](https://spacejobs.now/jobs/amazon-leo/marketing-operations-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $109,100–$160,000/yr | Oct 15 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Academic Part Time Intern](https://spacejobs.now/jobs/jpl/academic-part-time-intern?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $21–$26.50/hr | Oct 13 |
 | **Loft Orbital** | [Technical Recruiter – Hardware](https://spacejobs.now/jobs/loft-orbital/technical-recruiter-hardware?utm_source=github&utm_medium=intl-list) | San Francisco, CA and 1 more | $120,000–$150,000/yr | Oct 9 |
 | **EnduroSat** | [Program Manager](https://spacejobs.now/jobs/endurosat/program-manager?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $150,000–$210,000/yr | Oct 9 |
 | **AST SpaceMobile** | [Talent Acquisition Specialist](https://spacejobs.now/jobs/ast-spacemobile/talent-acquisition-specialist?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Oct 7 |
@@ -234,7 +227,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Loft Orbital** | [Technical Program Manager](https://spacejobs.now/jobs/loft-orbital/technical-program-manager?utm_source=github&utm_medium=intl-list) | Golden, CO | $150,000–$190,000/yr | Aug 12 |
 | **Amazon Leo** | [Finance Transformation Mgr, Leo Accounting PMO](https://spacejobs.now/jobs/amazon-leo/finance-transformation-mgr-leo-accounting-pmo?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $95,400–$163,200/yr | Aug 12 |
 | **E-Space** | [Senior Government Contracts Manager](https://spacejobs.now/jobs/e-space/senior-government-contracts-manager?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Aug 7 |
-| **Loft Orbital** | [Customer Delivery Manager](https://spacejobs.now/jobs/loft-orbital/customer-delivery-manager?utm_source=github&utm_medium=intl-list) | San Francisco, CA | $150,000–$200,000/yr | Aug 6 |
 | **Rocketdyne** | [Contracts Manager](https://spacejobs.now/jobs/rocketdyne/contracts-manager?utm_source=github&utm_medium=intl-list) | Redmond, WA | $79,000–$147,000/yr | Aug 4 |
 | **Matter Intelligence** | [Chief of Staff](https://spacejobs.now/jobs/matter-intelligence/chief-of-staff?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |
 | **Matter Intelligence** | [Head of Commercial Business](https://spacejobs.now/jobs/matter-intelligence/head-of-commercial-business?utm_source=github&utm_medium=intl-list) | San Francisco, CA |  | Jul 31 |

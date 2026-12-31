@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Washington open to international students"
-description: "106 open space roles in Washington (Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "93 open space roles in Washington (Amazon Leo, Rocketdyne, Lockheed Martin, Starcloud, Kymeta), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Washington open to international students
 
-**106 open at 7 companies, most at Amazon Leo, Rocketdyne, Agile Space Industries, Lockheed Martin, Karman Space & Defense. Updated 31 Dec 2026.**
+**93 open at 5 companies, most at Amazon Leo, Rocketdyne, Lockheed Martin, Starcloud, Kymeta. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/washington?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Software Development Manager, Reliability and Integration Intelligence, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/software-development-manager-reliability-and-integration-intelligence-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 30 |
 | **Amazon Leo** | [Maintenance Planner/Parts Coordinator](https://spacejobs.now/jobs/amazon-leo/maintenance-planner-parts-coordinator?utm_source=github&utm_medium=intl-list) | Kirkland, Washington |  | Dec 24 |
 | **Rocketdyne** | [Manufacturing Engineer III](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineer-iii?utm_source=github&utm_medium=intl-list) | Redmond, WA | $100,000–$120,000/yr | Dec 23 |
 | **Rocketdyne** | [Manufacturing Engineer II](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list) | Redmond, WA | $85,000–$105,000/yr | Dec 23 |
@@ -32,8 +33,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Amazon Leo** | [Senior Software Development Manager, Payload Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-payload-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, Platform Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-platform-software-satellite-software-amazon-leo-d2d?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
 | **Amazon Leo** | [Senior Software Development Manager, RAN Software Amazon Leo, D2D Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 16 |
-| **Agile Space Industries** | [Program Manager - Biprops](https://spacejobs.now/jobs/agile-space-industries/program-manager-biprops?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $160,000–$220,000/yr | Dec 14 |
-| **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
 | **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **Kymeta** | [Senior Marketing Manager](https://spacejobs.now/jobs/kymeta/senior-marketing-manager?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $100,000–$150,000/yr | Dec 14 |
 | **Amazon Leo** | [Senior Software Development Manager Manager, Bus Software, Satellite Software Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-software-development-manager-manager-bus-software-satellite-software-amazon-leo?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $220,100–$297,700/yr | Dec 14 |
@@ -49,13 +48,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Starcloud** | [Head of IT Infrastructure](https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $160,000–$200,000/yr | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $184,900–$250,200/yr | Dec 8 |
 | **Amazon Leo** | [Creative Project Manager](https://spacejobs.now/jobs/amazon-leo/creative-project-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $120,500–$163,000/yr | Dec 8 |
-| **Agile Space Industries** | [Enterprise Technology Leader](https://spacejobs.now/jobs/agile-space-industries/enterprise-technology-leader?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $160,000–$215,000/yr | Dec 4 |
 | **Amazon Leo** | [System Development Engineer II, Sustaining Engineering](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-ii-sustaining-engineering?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $129,200–$174,800/yr | Dec 4 |
 | **Rocketdyne** | [Lead, Quality Engineer - NDT Level III RT/PT](https://spacejobs.now/jobs/rocketdyne/lead-quality-engineer-ndt-level-iii-rt-pt?utm_source=github&utm_medium=intl-list) | Redmond, WA | $130,000–$170,000/yr | Dec 3 |
 | **Rocketdyne** | [Specialist, Tooling Design Engineer](https://spacejobs.now/jobs/rocketdyne/specialist-tooling-design-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $80,000–$137,000/yr | Dec 3 |
 | **Amazon Leo** | [Sr Mgr, Technology Business Development, Amazon Leo DTD](https://spacejobs.now/jobs/amazon-leo/sr-mgr-technology-business-development-amazon-leo-dtd?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $193,700–$262,000/yr | Dec 3 |
 | **Amazon Leo** | [Technical Writer](https://spacejobs.now/jobs/amazon-leo/technical-writer?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $86,300–$151,000/yr | Dec 3 |
-| **Karman Space & Defense** | [Machine Shop Lead](https://spacejobs.now/jobs/karman-space-defense/machine-shop-lead?utm_source=github&utm_medium=intl-list) | Seattle, Washington and 1 more | $30–$45.75/hr | Dec 1 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-for-government?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $143,700–$194,400/yr | Dec 1 |
 | **Lockheed Martin** | [Service Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=intl-list) | Silverdale, WA and 1 more | $27.03–$47.68/hr | Nov 30 |
 | **Rocketdyne** | [Machinist III](https://spacejobs.now/jobs/rocketdyne/machinist-iii?utm_source=github&utm_medium=intl-list) | Redmond, WA | $25–$46/hr | Nov 30 |
@@ -68,21 +65,13 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Starcloud** | [Satellite Test Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$170,000/yr | Nov 20 |
 | **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $140,000–$190,000/yr | Nov 20 |
 | **Amazon Leo** | [Sr Interactive Art Director](https://spacejobs.now/jobs/amazon-leo/sr-interactive-art-director?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $141,000–$190,700/yr | Nov 20 |
-| **Karman Space & Defense** | [Manager, Data Architect](https://spacejobs.now/jobs/karman-space-defense/manager-data-architect?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $164,000–$246,000/yr | Nov 19 |
 | **Amazon Leo** | [Senior Media Manager, B2B, Global Media](https://spacejobs.now/jobs/amazon-leo/senior-media-manager-b2b-global-media?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $125,400–$169,600/yr | Nov 18 |
 | **Lockheed Martin** | [Interactive Media - E2](https://spacejobs.now/jobs/lockheed-martin/interactive-media-e2?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $67,400–$125,200/yr | Nov 17 |
 | **Rocketdyne** | [Senior Quality Engineer](https://spacejobs.now/jobs/rocketdyne/senior-quality-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $120,000–$140,000/yr | Nov 17 |
-| **Karman Space & Defense** | [Manufacturing Data Analyst – Enterprise](https://spacejobs.now/jobs/karman-space-defense/manufacturing-data-analyst-enterprise?utm_source=github&utm_medium=intl-list) | Albany, Oregon and 13 more | $132,000–$198,000/yr | Nov 16 |
 | **Rocketdyne** | [Procurement Specialist (Buyer)](https://spacejobs.now/jobs/rocketdyne/procurement-specialist-buyer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $80,000–$110,000/yr | Nov 16 |
 | **Amazon Leo** | [Sr. Product Manager - Finance/ Supply Chain Analytics & Data Engineering, Amazon Leo Finance Acceleration (ALFA)](https://spacejobs.now/jobs/amazon-leo/sr-product-manager-finance-supply-chain-analytics-data-engineering-amazon-leo-finance?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $151,200–$204,600/yr | Nov 16 |
-| **Karman Space & Defense** | [CNC Machinist III](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-iii?utm_source=github&utm_medium=intl-list) | Arlington, Washington | $45–$55/hr | Nov 12 |
 | **Rocketdyne** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/project-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Redmond, WA | $27–$40/hr | Nov 12 |
-| **Karman Space & Defense** | [Manufacturing Engineer II](https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $110,000–$125,000/yr | Nov 11 |
 | **Amazon Leo** | [Sr. Compensation Consultant, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/sr-compensation-consultant-amazon-leo?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $135,100–$182,700/yr | Nov 10 |
-| **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
-| **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Staff Engineer, Propulsion Systems Product Lead](https://spacejobs.now/jobs/agile-space-industries/senior-staff-engineer-propulsion-systems-product-lead?utm_source=github&utm_medium=intl-list) | Durango, CO and 2 more | $156,000–$210,000/yr | Nov 9 |
 | **Rocketdyne** | [Fabrication D](https://spacejobs.now/jobs/rocketdyne/fabrication-d?utm_source=github&utm_medium=intl-list) | Redmond, WA | $30.05–$56.01/hr | Nov 6 |
 | **Rocketdyne** | [Manufacturing Technician (Production Worker - Second Shift)](https://spacejobs.now/jobs/rocketdyne/manufacturing-technician-production-worker-second-shift?utm_source=github&utm_medium=intl-list) | Redmond, WA | $27.25–$56/hr | Nov 5 |
 | **Rocketdyne** | [Manufacturing Technician (Production Worker - First Shift)](https://spacejobs.now/jobs/rocketdyne/manufacturing-technician-production-worker-first-shift?utm_source=github&utm_medium=intl-list) | Redmond, WA | $25–$51/hr | Nov 5 |
@@ -95,7 +84,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Manager, Material Planning](https://spacejobs.now/jobs/rocketdyne/manager-material-planning?utm_source=github&utm_medium=intl-list) | Redmond, WA | $97,000–$160,000/yr | Oct 26 |
 | **Rocketdyne** | [Supply Chain Specialist](https://spacejobs.now/jobs/rocketdyne/supply-chain-specialist?utm_source=github&utm_medium=intl-list) | Redmond, WA | $75,000–$85,000/yr | Oct 23 |
 | **Amazon Leo** | [Senior Technical Program Mgr, Leo Customer Terminals](https://spacejobs.now/jobs/amazon-leo/senior-technical-program-mgr-leo-customer-terminals?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $148,700–$201,200/yr | Oct 21 |
-| **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=intl-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | Oct 16 |
 | **Amazon Leo** | [Marketing Operations Manager](https://spacejobs.now/jobs/amazon-leo/marketing-operations-manager?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $109,100–$160,000/yr | Oct 15 |
 | **Lockheed Martin** | [Maintenance Trainer - E2](https://spacejobs.now/jobs/lockheed-martin/maintenance-trainer-e2?utm_source=github&utm_medium=intl-list) | Silverdale, WA and 1 more | $59,900–$125,200/yr | Oct 14 |
 | **Lockheed Martin** | [Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-e2?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $79,300–$147,300/yr | Oct 14 |
@@ -111,7 +99,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Lead, Supply Chain Management](https://spacejobs.now/jobs/rocketdyne/lead-supply-chain-management?utm_source=github&utm_medium=intl-list) | Redmond, WA | $100,500–$186,500/yr | Aug 4 |
 | **Rocketdyne** | [Laboratory Equipment Engineer](https://spacejobs.now/jobs/rocketdyne/laboratory-equipment-engineer?utm_source=github&utm_medium=intl-list) | Redmond, WA | $70,500–$130,500/yr | Aug 4 |
 | **Rocketdyne** | [Contracts Manager](https://spacejobs.now/jobs/rocketdyne/contracts-manager?utm_source=github&utm_medium=intl-list) | Redmond, WA | $79,000–$147,000/yr | Aug 4 |
-| **Amazon Leo** | [Propulsion Functional Technician](https://spacejobs.now/jobs/amazon-leo/propulsion-functional-technician?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Jul 24 |
 | **Amazon Leo** | [Equipment Engineer](https://spacejobs.now/jobs/amazon-leo/equipment-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Jul 15 |
 | **Amazon Leo** | [Sales Operations Lead - Aviation](https://spacejobs.now/jobs/amazon-leo/sales-operations-lead-aviation?utm_source=github&utm_medium=intl-list) | Bellevue, Washington | $133,900–$181,200/yr | Jul 8 |
 | **Amazon Leo** | [Electrical Engineer](https://spacejobs.now/jobs/amazon-leo/electrical-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Jun 11 |

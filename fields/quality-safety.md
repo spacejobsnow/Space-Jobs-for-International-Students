@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "75 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Lockheed Martin, Rocketdyne, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "71 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**75 open at 23 companies, most at AST SpaceMobile, Enjet Aero, Lockheed Martin, Rocketdyne, NASA Jet Propulsion Laboratory (JPL). Updated 31 Dec 2026.**
+**71 open at 21 companies, most at AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -18,7 +18,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Rocketdyne** | [Associate Quality Analyst (Documentation)](https://spacejobs.now/jobs/rocketdyne/associate-quality-analyst-documentation?utm_source=github&utm_medium=intl-list) | Redmond, WA | $70,000–$95,000/yr | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=intl-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | Dec 23 |
 | **Astrolab** | [Sr Supplier Development Engineer](https://spacejobs.now/jobs/astrolab/sr-supplier-development-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $160,000–$185,000/yr | Dec 22 |
-| **Agile Space Industries** | [Senior Quality Engineer II](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $130,000–$165,000/yr | Dec 21 |
 | **Enjet Aero** | [Quality Inspector](https://spacejobs.now/jobs/enjet-aero/quality-inspector?utm_source=github&utm_medium=intl-list) | Huber Heights, OH and 1 more |  | Dec 21 |
 | **Enjet Aero** | [Quality Inspector - Night Shift](https://spacejobs.now/jobs/enjet-aero/quality-inspector-night-shift?utm_source=github&utm_medium=intl-list) | Huber Heights, OH and 2 more |  | Dec 21 |
 | **Enjet Aero** | [Quality Inspector - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/quality-inspector-weekend-shift?utm_source=github&utm_medium=intl-list) | Huber Heights, OH and 1 more |  | Dec 21 |
@@ -30,7 +29,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [Director of QMS & Compliance](https://spacejobs.now/jobs/enjet-aero/director-of-qms-compliance?utm_source=github&utm_medium=intl-list) | Terre Haute, IN and 8 more |  | Dec 15 |
 | **Enjet Aero** | [Quality Control Inspector](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector?utm_source=github&utm_medium=intl-list) | Bloomfield, CT and 1 more |  | Dec 15 |
 | **EnduroSat** | [Quality Inspector](https://spacejobs.now/jobs/endurosat/quality-inspector?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $75,000–$95,000/yr | Dec 15 |
-| **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $96,000–$120,000/yr | Dec 14 |
 | **Lockheed Martin** | [Safety Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=intl-list) | Silverdale, WA | $65,500–$121,700/yr | Dec 14 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
 | **Blue Canyon Technologies** | [Quality Inspector II](https://spacejobs.now/jobs/blue-canyon-technologies/quality-inspector-ii?utm_source=github&utm_medium=intl-list) | Lafayette, CO | $25.00–$38.00/hr | Dec 10 |
@@ -50,8 +48,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Viasat** | [Quality Engineering Technician](https://spacejobs.now/jobs/viasat/quality-engineering-technician?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $24.28–$38.46/hr | Nov 12 |
 | **Lockheed Martin** | [Sr Supplier Quality Engineer (E3)](https://spacejobs.now/jobs/lockheed-martin/sr-supplier-quality-engineer-e3?utm_source=github&utm_medium=intl-list) | Courtland, AL | $85,300–$158,300/yr | Nov 12 |
 | **Enjet Aero** | [CMM Programmer - Night Shift](https://spacejobs.now/jobs/enjet-aero/cmm-programmer-night-shift?utm_source=github&utm_medium=intl-list) | Newington, CT |  | Nov 12 |
-| **Karman Space & Defense** | [Environmental Health & Safety Manager](https://spacejobs.now/jobs/karman-space-defense/environmental-health-safety-manager?utm_source=github&utm_medium=intl-list) | Huntington Beach, California | $115,000–$145,000/yr | Nov 12 |
-| **Karman Space & Defense** | [Quality Inspector - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/quality-inspector-2nd-shift?utm_source=github&utm_medium=intl-list) | South El Monte, California | $21–$25/hr | Nov 11 |
 | **AST SpaceMobile** | [Director, Safety and Reliability](https://spacejobs.now/jobs/ast-spacemobile/director-safety-and-reliability?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 10 |
 | **Sierra Lobo** | [Metrology Technician C](https://spacejobs.now/jobs/sierra-lobo/metrology-technician-c?utm_source=github&utm_medium=intl-list) | Las Cruces, NM |  | Nov 9 |
 | **Sierra Lobo** | [Safety & Training Specialist](https://spacejobs.now/jobs/sierra-lobo/safety-training-specialist?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |

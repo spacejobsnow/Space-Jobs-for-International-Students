@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Texas open to international students"
-description: "218 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "219 open space roles in Texas (AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Texas open to international students
 
-**218 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 31 Dec 2026.**
+**219 open at 12 companies, most at AST SpaceMobile, E-Space, Oceaneering, Lockheed Martin, Firefly Aerospace. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/texas?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -21,6 +21,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **BAE Systems** | [Contracts Intern III, Summer 2027 - Austin, TX](https://spacejobs.now/jobs/bae-systems-space/contracts-intern-iii-summer-2027-austin-tx?utm_source=github&utm_medium=intl-list) | Austin, TX | $44,724–$60,326/yr | Dec 26 |
 | **AST SpaceMobile** | [System Engineer](https://spacejobs.now/jobs/ast-spacemobile/system-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Dec 23 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
+| **Firefly Aerospace** | [Supplier Development Engineer – Machined Hardware](https://spacejobs.now/jobs/firefly-aerospace/supplier-development-engineer-machined-hardware?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Dec 17 |
 | **Lockheed Martin** | [Facilities Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/facilities-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Houston, TX and 2 more | $85,300–$178,100/yr | Dec 16 |
 | **Lockheed Martin** | [Software Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/software-engineer-stf-e4?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 10 more |  | Dec 16 |
 | **Firefly Aerospace** | [Supplier Development Engineer – Turbomachinery](https://spacejobs.now/jobs/firefly-aerospace/supplier-development-engineer-turbomachinery?utm_source=github&utm_medium=intl-list) | Briggs, TX |  | Dec 16 |

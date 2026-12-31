@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test space jobs open to international students (US)"
-description: "106 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "103 open systems, integration and test roles at US space companies (AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Systems, integration and test space jobs open to international students (US)
 
-**106 open at 31 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Astrolab. Updated 31 Dec 2026.**
+**103 open at 30 companies, most at AST SpaceMobile, E-Space, Lockheed Martin, Astrolab, NASA Jet Propulsion Laboratory (JPL). Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/systems-test?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -46,7 +46,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/device-validation-engineer?utm_source=github&utm_medium=intl-list) | Dallas, Texas |  | Nov 20 |
 | **Starcloud** | [Satellite Test Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Woodinville, WA | $130,000–$170,000/yr | Nov 20 |
 | **EnduroSat** | [Systems Engineer](https://spacejobs.now/jobs/endurosat/systems-engineer?utm_source=github&utm_medium=intl-list) | Toulouse, France and 1 more |  | Nov 20 |
-| **Agile Space Industries** | [Senior Staff Systems Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-systems-engineer?utm_source=github&utm_medium=intl-list) | Remote (United States) | $160,000–$200,000/yr | Nov 18 |
 | **Astrolab** | [Laboratory Test Engineer](https://spacejobs.now/jobs/astrolab/laboratory-test-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$110,000/yr | Nov 17 |
 | **Astrolab** | [Sr. Integration Technician](https://spacejobs.now/jobs/astrolab/sr-integration-technician?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $35–$51/hr | Nov 17 |
 | **Iridium** | [Senior Systems Design Engineer](https://spacejobs.now/jobs/iridium/senior-systems-design-engineer?utm_source=github&utm_medium=intl-list) | McLean, VA | $120,000–$155,000/yr | Nov 17 |
@@ -54,8 +53,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Solar Panel Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/solar-panel-test-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Nov 13 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf - Test Conductor](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-test-conductor?utm_source=github&utm_medium=intl-list) | FL | $104,900–$194,700/yr | Nov 12 |
 | **Rocketdyne** | [Systems Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/systems-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Mason, OH |  | Nov 12 |
-| **Agile Space Industries** | [Senior LabVIEW Engineer – Test Systems & Automation](https://spacejobs.now/jobs/agile-space-industries/senior-labview-engineer-test-systems-automation?utm_source=github&utm_medium=intl-list) | Tulsa, OK | $92,000–$180,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer](https://spacejobs.now/jobs/stellar-solutions/systems-engineer?utm_source=github&utm_medium=intl-list) | Littleton, CO | $110,000–$155,000/yr | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer - Huntsville, AL](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-huntsville-al?utm_source=github&utm_medium=intl-list) | Huntsville, AL |  | Nov 9 |
 | **Sierra Lobo** | [Senior Project Technical Lead](https://spacejobs.now/jobs/sierra-lobo/senior-project-technical-lead?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 9 |

@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing space jobs open to international students (US)"
-description: "246 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "225 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, Sierra Lobo, E-Space, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Manufacturing space jobs open to international students (US)
 
-**246 open at 26 companies, most at AST SpaceMobile, Enjet Aero, Karman Space & Defense, Sierra Lobo, E-Space. Updated 31 Dec 2026.**
+**225 open at 26 companies, most at AST SpaceMobile, Enjet Aero, Sierra Lobo, E-Space, Lockheed Martin. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/manufacturing?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Comtech** | [Assembly Support II (2nd Shift)](https://spacejobs.now/jobs/comtech/assembly-support-ii-2nd-shift?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Dec 30 |
+| **Voyager Technologies** | [Advanced Manufacturing Engineer – Electronics SMT Lead](https://spacejobs.now/jobs/voyager/advanced-manufacturing-engineer-electronics-smt-lead?utm_source=github&utm_medium=intl-list) | Long Beach, CA | $175,000–$200,000/yr | Dec 29 |
+| **Voyager Technologies** | [Operations Director](https://spacejobs.now/jobs/voyager/operations-director?utm_source=github&utm_medium=intl-list) | Long Beach, CA | $200,000–$250,000/yr | Dec 29 |
 | **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=intl-list) | Danbury, CT | $41,800–$83,500/yr | Dec 29 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Blanket Technician II](https://spacejobs.now/jobs/jpl/blanket-technician-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $75,504–$91,936/yr | Dec 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronic Cable Technician](https://spacejobs.now/jobs/jpl/electronic-cable-technician?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $60,736–$76,648/yr | Dec 24 |
@@ -30,8 +33,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [CNC Machinist 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=intl-list) | Bloomfield, CT | $25–$40/hr | Dec 21 |
 | **Enjet Aero** | [CNC Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-night-shift?utm_source=github&utm_medium=intl-list) | Bloomfield, CT and 2 more |  | Dec 21 |
 | **Enjet Aero** | [CNC Milling Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=intl-list) | Bloomfield, CT and 1 more | $25–$40/hr | Dec 21 |
-| **Trinzic** | [Engineering Technician II](https://spacejobs.now/jobs/trinzic/engineering-technician-ii?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 21 |
-| **Karman Space & Defense** | [CNC Machinist (VTL) - 1st Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-vtl-1st-shift?utm_source=github&utm_medium=intl-list) | South El Monte, California | $30–$45/hr | Dec 17 |
 | **Lockheed Martin** | [Manufacturing Support Team Member - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-e2?utm_source=github&utm_medium=intl-list) | Courtland, AL and 3 more | $59,900–$125,200/yr | Dec 17 |
 | **Astrolab** | [Avionics Development Technician](https://spacejobs.now/jobs/astrolab/avionics-development-technician?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $35–$43/hr | Dec 17 |
 | **Lockheed Martin** | [Cable Fab Sr](https://spacejobs.now/jobs/lockheed-martin/cable-fab-sr?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $26.90–$46.13/hr | Dec 16 |
@@ -41,7 +42,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [OISL Manufacturing Engineer](https://spacejobs.now/jobs/e-space/oisl-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **E-Space** | [GNC Manufacturing Engineer](https://spacejobs.now/jobs/e-space/gnc-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **Lockheed Martin** | [Missile Mechanic Sr](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-sr?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $27.90–$51.61/hr | Dec 15 |
-| **Karman Space & Defense** | [Deburr - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $24–$34/hr | Dec 15 |
 | **Enjet Aero** | [CNC Turning Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist-night-shift?utm_source=github&utm_medium=intl-list) | Manchester, CT | $30–$35/hr | Dec 15 |
 | **Enjet Aero** | [Sheet Metal Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/sheet-metal-operator-night-shift?utm_source=github&utm_medium=intl-list) | Malden, MA |  | Dec 15 |
 | **Enjet Aero** | [EDM Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/edm-operator-night-shift?utm_source=github&utm_medium=intl-list) | Huber Heights, OH |  | Dec 15 |
@@ -52,19 +52,14 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [CNC Turning Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist?utm_source=github&utm_medium=intl-list) | Bloomfield, CT | $25–$40/hr | Dec 15 |
 | **Enjet Aero** | [CNC Milling & Turning Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-turning-machinist?utm_source=github&utm_medium=intl-list) | Newington, CT | $23–$34/hr | Dec 15 |
 | **E-Space** | [Robotics Engineer](https://spacejobs.now/jobs/e-space/robotics-engineer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
-| **Agile Space Industries** | [Senior Additive Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $120,000–$144,000/yr | Dec 14 |
 | **Mid-Continent Instruments and Avionics** | [Assembler](https://spacejobs.now/jobs/mid-continent-instruments/assembler?utm_source=github&utm_medium=intl-list) | Wichita, KS | $18–$23/hr | Dec 14 |
 | **Rocketdyne** | [Manufacturing Engineer (CNC Applications Engineer)](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineer-cnc-applications-engineer?utm_source=github&utm_medium=intl-list) | Daytona Beach, FL | $100,000–$120,000/yr | Dec 12 |
-| **Agile Space Industries** | [Senior Additive Manufacturing Technician](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-technician?utm_source=github&utm_medium=intl-list) | Mount Pleasant, PA | $28.50–$43/hr | Dec 11 |
-| **Karman Space & Defense** | [CNC Machinist (VTL) - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-vtl-2nd-shift?utm_source=github&utm_medium=intl-list) | South El Monte, California | $30–$45/hr | Dec 11 |
-| **Agile Space Industries** | [Additive Manufacturing Technician II](https://spacejobs.now/jobs/agile-space-industries/additive-manufacturing-technician-ii?utm_source=github&utm_medium=intl-list) | Mount Pleasant, PA | $25–$37.50/hr | Dec 11 |
 | **Rocketdyne** | [Senior Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/rocketdyne/senior-specialist-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $84,000–$156,000/yr | Dec 11 |
 | **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $42.48–$70.43/hr | Dec 11 |
 | **CACI** | [Environmental Test Technician](https://spacejobs.now/jobs/caci/environmental-test-technician?utm_source=github&utm_medium=intl-list) | Danbury, CT | $49,900–$100,000/yr | Dec 11 |
 | **Amazon Leo** | [SSL Functional Tech II](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Amazon Leo** | [SSL Functional Tech II, Amazon Leo, SSL](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Sierra Lobo** | [Logistics VIII - Mechanic - Logistics Transportation](https://spacejobs.now/jobs/sierra-lobo/logistics-viii-mechanic-logistics-transportation?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 9 |
-| **Karman Space & Defense** | [Machine Shop Assistant - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/machine-shop-assistant-2nd-shift-weekend?utm_source=github&utm_medium=intl-list) | Corona, California | $19–$24/hr | Dec 9 |
 | **Amazon Leo** | [Integration Specialist Lab Engineer I, Final Integration](https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $39.47–$69.09/hr | Dec 9 |
 | **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 9 |
 | **E-Space** | [Maintenance HVAC Technician](https://spacejobs.now/jobs/e-space/maintenance-hvac-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 8 |
@@ -75,16 +70,9 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [CNC Machine Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-night-shift?utm_source=github&utm_medium=intl-list) | Erie, PA and 1 more |  | Dec 7 |
 | **Enjet Aero** | [Senior Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/senior-manufacturing-process-engineer?utm_source=github&utm_medium=intl-list) | Malden, MA |  | Dec 7 |
 | **Sierra Lobo** | [Research Facility Electrician (SEC)](https://spacejobs.now/jobs/sierra-lobo/research-facility-electrician-sec?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 5 |
-| **Agile Space Industries** | [Senior Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-manufacturing-engineer-i?utm_source=github&utm_medium=intl-list) | Durango, CO | $90,000–$132,000/yr | Dec 4 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=intl-list) | NM | $18.94–$29.00/hr | Dec 4 |
-| **Karman Space & Defense** | [CNC Machine Maintenance Technician](https://spacejobs.now/jobs/karman-space-defense/cnc-machine-maintenance-technician?utm_source=github&utm_medium=intl-list) | Corona, California | $35–$40/hr | Dec 4 |
-| **Karman Space & Defense** | [CNC 5 Axis Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-5-axis-machinist-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California and 1 more | $30–$45/hr | Dec 4 |
-| **Karman Space & Defense** | [CNC Machinist - Weekend 1st Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-weekend-1st-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $30–$45/hr | Dec 4 |
-| **Karman Space & Defense** | [CNC Machinist - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-2nd-shift-weekend?utm_source=github&utm_medium=intl-list) | Corona, California and 1 more | $25–$45/hr | Dec 4 |
 | **Sierra Lobo** | [Research Laboratory Mechanic (SEC)](https://spacejobs.now/jobs/sierra-lobo/research-laboratory-mechanic-sec?utm_source=github&utm_medium=intl-list) | Sandusky, OH |  | Dec 3 |
 | **Observable Space** | [CNC Machinist - Precision Prototyping](https://spacejobs.now/jobs/observable-space/cnc-machinist-precision-prototyping?utm_source=github&utm_medium=intl-list) | Deerfield, MI and 3 more |  | Dec 2 |
-| **Karman Space & Defense** | [Production Supervisor - Weekend Shift](https://spacejobs.now/jobs/karman-space-defense/production-supervisor-weekend-shift?utm_source=github&utm_medium=intl-list) | Huntington Beach, California | $120,000–$140,000/yr | Dec 2 |
-| **Karman Space & Defense** | [Machine Shop Lead](https://spacejobs.now/jobs/karman-space-defense/machine-shop-lead?utm_source=github&utm_medium=intl-list) | Seattle, Washington and 1 more | $30–$45.75/hr | Dec 1 |
 | **Lockheed Martin** | [Vehicle Test Ops Tech Asc C](https://spacejobs.now/jobs/lockheed-martin/vehicle-test-ops-tech-asc-c?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA | $26.90–$46.13/hr | Dec 1 |
 | **AST SpaceMobile** | [Production Supervisor- PLM Solar Panel- Shift 2](https://spacejobs.now/jobs/ast-spacemobile/production-supervisor-plm-solar-panel-shift-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Dec 1 |
 | **Enjet Aero** | [CNC Machine Operator - Weekend Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Erie, PA |  | Dec 1 |
@@ -94,7 +82,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Service Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=intl-list) | Silverdale, WA and 1 more | $27.03–$47.68/hr | Nov 30 |
 | **Rocketdyne** | [Machinist III](https://spacejobs.now/jobs/rocketdyne/machinist-iii?utm_source=github&utm_medium=intl-list) | Redmond, WA | $25–$46/hr | Nov 30 |
 | **Rocketdyne** | [Machinist (Level IV)](https://spacejobs.now/jobs/rocketdyne/machinist-level-iv?utm_source=github&utm_medium=intl-list) | Redmond, WA | $40–$50.50/hr | Nov 30 |
-| **Karman Space & Defense** | [Machine Shop Assistant](https://spacejobs.now/jobs/karman-space-defense/machine-shop-assistant?utm_source=github&utm_medium=intl-list) | South El Monte, California | $19–$22/hr | Nov 30 |
 | **Amazon Leo** | [Senior Industrial Engineer](https://spacejobs.now/jobs/amazon-leo/senior-industrial-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $137,300–$185,700/yr | Nov 27 |
 | **Blue Canyon Technologies** | [Sr. Technician](https://spacejobs.now/jobs/blue-canyon-technologies/sr-technician?utm_source=github&utm_medium=intl-list) | Boulder, CO | $34.00–$42.00/hr | Nov 26 |
 | **Sierra Lobo** | [Journeyman Electronics Technician II](https://spacejobs.now/jobs/sierra-lobo/journeyman-electronics-technician-ii?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Nov 25 |
@@ -121,16 +108,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Enjet Aero** | [Bench Operator](https://spacejobs.now/jobs/enjet-aero/bench-operator?utm_source=github&utm_medium=intl-list) | Huber Heights, OH |  | Nov 16 |
 | **Enjet Aero** | [Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer?utm_source=github&utm_medium=intl-list) | Malden, MA and 1 more |  | Nov 16 |
 | **Astrolab** | [Sr. Structures Manufacturing Engineer](https://spacejobs.now/jobs/astrolab/sr-structures-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $150,000–$200,000/yr | Nov 16 |
-| **Karman Space & Defense** | [Machine Shop Helper - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/machine-shop-helper-2nd-shift?utm_source=github&utm_medium=intl-list) | Corona, California | $19–$22/hr | Nov 12 |
-| **Karman Space & Defense** | [Assembler](https://spacejobs.now/jobs/karman-space-defense/assembler?utm_source=github&utm_medium=intl-list) | Corona, California | $20–$27/hr | Nov 12 |
 | **Peraton** | [Spacecraft Communications RF Equipment Technician](https://spacejobs.now/jobs/peraton/spacecraft-communications-rf-equipment-technician?utm_source=github&utm_medium=intl-list) | Fort Irwin, CA |  | Nov 12 |
-| **Karman Space & Defense** | [CNC Machinist III](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-iii?utm_source=github&utm_medium=intl-list) | Arlington, Washington | $45–$55/hr | Nov 12 |
 | **Rocketdyne** | [Project Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/project-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Redmond, WA | $27–$40/hr | Nov 12 |
 | **Enjet Aero** | [CNC Milling Supervisor](https://spacejobs.now/jobs/enjet-aero/cnc-milling-supervisor?utm_source=github&utm_medium=intl-list) | Bloomfield, CT |  | Nov 12 |
 | **Enjet Aero** | [Bench Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/bench-operator-night-shift?utm_source=github&utm_medium=intl-list) | Huber Heights, OH |  | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer - Supervisor](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer-supervisor?utm_source=github&utm_medium=intl-list) | Huntington Beach, California | $100,000–$135,000/yr | Nov 12 |
-| **Karman Space & Defense** | [Deburr Technician - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-technician-2nd-shift?utm_source=github&utm_medium=intl-list) | South El Monte, California | $24–$34/hr | Nov 12 |
-| **Karman Space & Defense** | [Manufacturing Engineer II](https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list) | Seattle, Washington | $110,000–$125,000/yr | Nov 11 |
 | **Enjet Aero** | [CNC Machine Operator (Lathe)](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-lathe?utm_source=github&utm_medium=intl-list) | Erie, PA |  | Nov 11 |
 | **Enjet Aero** | ["Class A" Sheet Metal Mechanic & Hand Qualifier](https://spacejobs.now/jobs/enjet-aero/class-a-sheet-metal-mechanic-hand-qualifier?utm_source=github&utm_medium=intl-list) | Manchester, CT |  | Nov 11 |
 | **Enjet Aero** | [CNC Set-Up/Programmer](https://spacejobs.now/jobs/enjet-aero/cnc-set-up-programmer?utm_source=github&utm_medium=intl-list) | Manchester, CT | $110,000–$130,000/yr | Nov 11 |
@@ -205,7 +186,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Metal Finishing Technician - level 2](https://spacejobs.now/jobs/lockheed-martin/metal-finishing-technician-level-2?utm_source=github&utm_medium=intl-list) | Littleton, CO | $47,100–$87,500/yr | Oct 1 |
 | **AST SpaceMobile** | [Manufacturing Test & Debug Engineer BSD Midband Austin Flex](https://spacejobs.now/jobs/ast-spacemobile/manufacturing-test-debug-engineer-bsd-midband-austin-flex?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [EMC Test Technician IV](https://spacejobs.now/jobs/jpl/emc-test-technician-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $91,312–$114,088/yr | Sep 22 |
-| **Agile Space Industries** | [Manufacturing Engineer II](https://spacejobs.now/jobs/agile-space-industries/manufacturing-engineer-ii?utm_source=github&utm_medium=intl-list) | Durango, CO | $84,000–$110,000/yr | Sep 15 |
 | **Observable Space** | [Optical Technician](https://spacejobs.now/jobs/observable-space/optical-technician?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $65,000–$90,000/yr • Offers Equity | Sep 10 |
 | **Lockheed Martin** | [Electronic Engineering Ops Support Tech Sr](https://spacejobs.now/jobs/lockheed-martin/electronic-engineering-ops-support-tech-sr?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $29.44–$53.13/hr | Sep 10 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics, 1st shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics-1st-shift-site-4?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Sep 3 |
@@ -215,7 +195,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **AST SpaceMobile** | [Production Supervisor- Shift 4- Weekend Nights](https://spacejobs.now/jobs/ast-spacemobile/production-supervisor-shift-4-weekend-nights?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Aug 14 |
 | **AST SpaceMobile** | [Technical Excellence Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/technical-excellence-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Aug 13 |
 | **AST SpaceMobile** | [Industrialization Project Leader](https://spacejobs.now/jobs/ast-spacemobile/industrialization-project-leader?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Aug 13 |
-| **Amazon Leo** | [Propulsion Functional Technician](https://spacejobs.now/jobs/amazon-leo/propulsion-functional-technician?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Jul 24 |
 | **Amazon Leo** | [Equipment Engineer](https://spacejobs.now/jobs/amazon-leo/equipment-engineer?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $117,300–$160,000/yr | Jul 15 |
 | **E-Space** | [Manufacturing Technician](https://spacejobs.now/jobs/e-space/manufacturing-technician?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Jul 2 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 1 |

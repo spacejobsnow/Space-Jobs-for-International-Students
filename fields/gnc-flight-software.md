@@ -1,11 +1,11 @@
 ---
 title: "Flight software and GNC space jobs open to international students (US)"
-description: "47 open flight software and gnc roles at US space companies (E-Space, NASA Jet Propulsion Laboratory (JPL), Loft Orbital, Observable Space, Amazon Leo), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "48 open flight software and gnc roles at US space companies (E-Space, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Loft Orbital, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Flight software and GNC space jobs open to international students (US)
 
-**47 open at 17 companies, most at E-Space, NASA Jet Propulsion Laboratory (JPL), Loft Orbital, Observable Space, Amazon Leo. Updated 31 Dec 2026.**
+**48 open at 17 companies, most at E-Space, NASA Jet Propulsion Laboratory (JPL), Amazon Leo, Loft Orbital, Observable Space. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/gnc-flight-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Amazon Leo** | [Software Development Manager, Reliability and Integration Intelligence, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/software-development-manager-reliability-and-integration-intelligence-amazon-leo-direct?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $184,900–$250,200/yr | Dec 30 |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/embedded-software-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $62,967/yr | Dec 27 |
 | **Blue Canyon Technologies** | [Guidance Navigation Controls (GNC) Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/guidance-navigation-controls-gnc-engineer-ii?utm_source=github&utm_medium=intl-list) | Boulder, CO | $90,000–$140,000/yr | Dec 24 |
 | **AST SpaceMobile** | [GNC Lead](https://spacejobs.now/jobs/ast-spacemobile/gnc-lead?utm_source=github&utm_medium=intl-list) | Lanham, Maryland |  | Dec 23 |

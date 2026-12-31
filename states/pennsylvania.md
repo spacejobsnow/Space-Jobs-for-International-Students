@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Pennsylvania open to international students"
-description: "38 open space roles in Pennsylvania (Lockheed Martin, ATI, Enjet Aero, Agile Space Industries, CACI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "34 open space roles in Pennsylvania (Lockheed Martin, ATI, Enjet Aero, CACI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Pennsylvania open to international students
 
-**38 open at 6 companies, most at Lockheed Martin, ATI, Enjet Aero, Agile Space Industries, CACI. Updated 31 Dec 2026.**
+**34 open at 4 companies, most at Lockheed Martin, ATI, Enjet Aero, CACI. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/pennsylvania?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,7 +13,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **Lockheed Martin** | [Financial Management Sr - E3](https://spacejobs.now/jobs/lockheed-martin/financial-management-sr-e3?utm_source=github&utm_medium=intl-list) | virtual two, Colombia and 10 more |  | Dec 22 |
 | **Lockheed Martin** | [Software Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/software-engineering-mgr-l5?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 10 more | $148,300–$309,900/yr | Dec 21 |
@@ -22,14 +21,11 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Finance Intern](https://spacejobs.now/jobs/lockheed-martin/finance-intern?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $22.66–$31.67/hr | Dec 15 |
 | **Enjet Aero** | [Director of QMS & Compliance](https://spacejobs.now/jobs/enjet-aero/director-of-qms-compliance?utm_source=github&utm_medium=intl-list) | Terre Haute, IN and 8 more |  | Dec 15 |
 | **Lockheed Martin** | [Subcontract Administration, Sr.](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration-sr?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $81,500–$151,300/yr | Dec 14 |
-| **Agile Space Industries** | [Senior Additive Manufacturing Technician](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-technician?utm_source=github&utm_medium=intl-list) | Mount Pleasant, PA | $28.50–$43/hr | Dec 11 |
-| **Agile Space Industries** | [Additive Manufacturing Technician II](https://spacejobs.now/jobs/agile-space-industries/additive-manufacturing-technician-ii?utm_source=github&utm_medium=intl-list) | Mount Pleasant, PA | $25–$37.50/hr | Dec 11 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-level-3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $85,300–$178,100/yr | Dec 10 |
 | **Enjet Aero** | [CNC Machine Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-night-shift?utm_source=github&utm_medium=intl-list) | Erie, PA and 1 more |  | Dec 7 |
 | **Lockheed Martin** | [Contracts Management Stf (Top Secret Clearnce Required)](https://spacejobs.now/jobs/lockheed-martin/contracts-management-stf-top-secret-clearnce-required?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 2 more | $100,200–$186,200/yr | Dec 2 |
 | **Enjet Aero** | [CNC Machine Operator - Weekend Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-night-shift?utm_source=github&utm_medium=intl-list) | Erie, PA |  | Dec 1 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-sr-e3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 4 more | $110,300–$204,900/yr | Nov 30 |
-| **Karman Space & Defense** | [Manufacturing Data Analyst – Enterprise](https://spacejobs.now/jobs/karman-space-defense/manufacturing-data-analyst-enterprise?utm_source=github&utm_medium=intl-list) | Albany, Oregon and 13 more | $132,000–$198,000/yr | Nov 16 |
 | **Enjet Aero** | [CNC Machine Operator (Lathe)](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-lathe?utm_source=github&utm_medium=intl-list) | Erie, PA |  | Nov 11 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | Nov 10 |
 | **CACI** | [Software Engineering Co-op - Spring 2027](https://spacejobs.now/jobs/caci/software-engineering-co-op-spring-2027?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $43,900–$87,900/yr | Nov 6 |

@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "79 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, Lockheed Martin, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "75 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Infleqtion), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**79 open at 25 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, Lockheed Martin, AST SpaceMobile. Updated 31 Dec 2026.**
+**75 open at 24 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Infleqtion. Updated 31 Dec 2026.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -18,7 +18,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Leonardo DRS** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **Southwest Research Institute** | [Graduate Student-R&D - Computational Materials Integrity](https://spacejobs.now/jobs/southwest-research-institute/graduate-student-r-d-computational-materials-integrity?utm_source=github&utm_medium=intl-list) | San Antonio, TX |  | Dec 27 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Engineer IV](https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $159,952–$190,632/yr | Dec 24 |
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=intl-list) | Denver, CO and 7 more | $70,500–$163,700/yr | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=intl-list) | Denver, CO and 8 more | $85,300–$198,000/yr | Dec 23 |
 | **Rocketdyne** | [Tool Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/tool-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Redmond, WA | $28–$40.25/hr | Dec 23 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $94,400–$198,200/yr | Dec 23 |
@@ -26,7 +25,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=intl-list) | Arlington, TX |  | Dec 15 |
 | **Infleqtion** | [Summer 2027 Mechanical Engineering Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-mechanical-engineering-intern?utm_source=github&utm_medium=intl-list) | Louisville, Colorado | $25–$35/hr | Dec 15 |
 | **Infleqtion** | [Summer 2027 Opto-Mechanical Engineer Intern](https://spacejobs.now/jobs/infleqtion/summer-2027-opto-mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Louisville, Colorado | $25–$35/hr | Dec 15 |
-| **Agile Space Industries** | [Senior Staff Mechanical Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Tulsa, OK and 3 more | $146,000–$210,000/yr | Dec 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Loads and Dynamics Engineer IV](https://spacejobs.now/jobs/jpl/loads-and-dynamics-engineer-iv?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $170,144–$215,800/yr | Dec 14 |
 | **CACI** | [Mechanical Designer](https://spacejobs.now/jobs/caci/mechanical-designer?utm_source=github&utm_medium=intl-list) | Danbury, CT | $78,700–$165,200/yr | Dec 14 |
 | **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $39.68–$109.58/hr | Dec 11 |
@@ -50,8 +48,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [Mechanical Designer](https://spacejobs.now/jobs/sierra-lobo/mechanical-designer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 11 |
 | **ATI** | [R&D Intern - Summer 2027](https://spacejobs.now/jobs/ati/r-d-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Cudahy, WI |  | Nov 10 |
 | **Observable Space** | [Sr. Industrial Designer](https://spacejobs.now/jobs/observable-space/sr-industrial-designer?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $115,000–$175,000/yr • Offers Equity | Nov 9 |
-| **Agile Space Industries** | [Senior Materials & Process Engineer I/II – Welding](https://spacejobs.now/jobs/agile-space-industries/senior-materials-process-engineer-i-ii-welding?utm_source=github&utm_medium=intl-list) | Durango, CO | $116,000–$192,000/yr | Nov 9 |
-| **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=intl-list) | Durango, CO and 1 more | $108,000–$155,000/yr | Nov 9 |
 | **Sierra Lobo** | [Sr. Opto-Mechanical Engineer](https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 9 |
 | **Sierra Lobo** | [Thermal Analyst](https://spacejobs.now/jobs/sierra-lobo/thermal-analyst?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Nov 9 |
 | **National Radio Astronomy Observatory** | [Engineer Group Lead, VLA](https://spacejobs.now/jobs/national-radio-astronomy-observatory/engineer-group-lead-vla?utm_source=github&utm_medium=intl-list) | Socorro, NM and 1 more | $123,000–$153,000/yr | Nov 6 |
