@@ -1,18 +1,16 @@
 ---
 title: "Space jobs in California open to international students, part 2"
-description: "384 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "382 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students, part 2
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 359 to 384 of 384. Part [1](california.md), 2
+Jobs 359 to 382 of 382. Part [1](california.md), 2
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **E-Space** | [Senior DV Engineer](https://spacejobs.now/jobs/e-space/senior-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
-| **E-Space** | [Staff DV Engineer](https://spacejobs.now/jobs/e-space/staff-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
 | **E-Space** | [Principal DV Engineer](https://spacejobs.now/jobs/e-space/principal-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
 | **E-Space** | [Silicon Platform Engineer](https://spacejobs.now/jobs/e-space/silicon-platform-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 1 |
 | **E-Space** | [Silicon Firmware Engineer](https://spacejobs.now/jobs/e-space/silicon-firmware-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $150,000–$220,000/yr | May 1 |

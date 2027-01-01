@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "75 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "74 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, ATI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**75 open at 24 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Astrolab. Updated 1 Jan 2027.**
+**74 open at 23 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, ATI. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -41,7 +41,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lawrence Livermore National Laboratory** | [Materials Engineering Division (MED): Undergraduate Intern - Summer 2027](https://spacejobs.now/jobs/lawrence-livermore/materials-engineering-division-med-undergraduate-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Livermore, California | $23.26–$31.62/hr | Nov 20 |
 | **Rocketdyne** | [Materials Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/rocketdyne/materials-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Jupiter, FL |  | Nov 17 |
 | **Astrolab** | [Sr. CAD Designer](https://spacejobs.now/jobs/astrolab/sr-cad-designer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $70–$85/hr | Nov 14 |
-| **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=intl-list) | Huntsville, AL | $70,000–$80,000/yr | Nov 13 |
 | **Sierra Lobo** | [Structural Systems Engineer](https://spacejobs.now/jobs/sierra-lobo/structural-systems-engineer?utm_source=github&utm_medium=intl-list) | Pasadena, CA |  | Nov 13 |
 | **Observable Space** | [Mechanical Engineer - New Graduate 2027](https://spacejobs.now/jobs/observable-space/mechanical-engineer-new-graduate-2027?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $100,000–$110,000/yr • Offers Equity | Nov 12 |
 | **Observable Space** | [Mechanical Engineer - Lasercom](https://spacejobs.now/jobs/observable-space/mechanical-engineer-lasercom?utm_source=github&utm_medium=intl-list) | Los Angeles, CA | $120,000–$150,000/yr • Offers Equity | Nov 12 |

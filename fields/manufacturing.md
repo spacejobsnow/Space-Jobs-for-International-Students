@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing space jobs open to international students (US)"
-description: "225 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, E-Space, Sierra Lobo, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "224 open manufacturing roles at US space companies (AST SpaceMobile, Enjet Aero, Sierra Lobo, E-Space, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Manufacturing space jobs open to international students (US)
 
-**225 open at 26 companies, most at AST SpaceMobile, Enjet Aero, E-Space, Sierra Lobo, Lockheed Martin. Updated 1 Jan 2027.**
+**224 open at 26 companies, most at AST SpaceMobile, Enjet Aero, Sierra Lobo, E-Space, Lockheed Martin. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/manufacturing?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -58,7 +58,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $42.48–$70.43/hr | Dec 11 |
 | **CACI** | [Environmental Test Technician](https://spacejobs.now/jobs/caci/environmental-test-technician?utm_source=github&utm_medium=intl-list) | Danbury, CT | $49,900–$100,000/yr | Dec 11 |
 | **Amazon Leo** | [SSL Functional Tech II](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
-| **Amazon Leo** | [SSL Functional Tech II, Amazon Leo, SSL](https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 11 |
 | **Sierra Lobo** | [Logistics VIII - Mechanic - Logistics Transportation](https://spacejobs.now/jobs/sierra-lobo/logistics-viii-mechanic-logistics-transportation?utm_source=github&utm_medium=intl-list) | Cleveland, OH |  | Dec 9 |
 | **Amazon Leo** | [Integration Specialist Lab Engineer I, Final Integration](https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=intl-list) | Kirkland, Washington | $39.47–$69.09/hr | Dec 9 |
 | **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=intl-list) | Redmond, Washington | $33.50–$37.50/hr | Dec 9 |

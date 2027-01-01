@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Virginia open to international students"
-description: "70 open space roles in Virginia (Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "70 open space roles in Virginia (Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Virginia open to international students
 
-**70 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 1 Jan 2027.**
+**70 open at 15 companies, most at Iridium, Virginia Space, Lockheed Martin, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -22,10 +22,10 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Iridium** | [Financial Data Analyst II](https://spacejobs.now/jobs/iridium/financial-data-analyst-ii?utm_source=github&utm_medium=intl-list) | McLean, VA | $72,000–$91,000/yr | Dec 16 |
 | **Iridium** | [Pricing Analyst III](https://spacejobs.now/jobs/iridium/pricing-analyst-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $88,000–$114,000/yr | Dec 16 |
 | **CACI** | [Supply Chain Intern - Summer 2027](https://spacejobs.now/jobs/caci/supply-chain-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Florham Park, NJ and 2 more | $39,400–$63,900/yr | Dec 16 |
+| **National Radio Astronomy Observatory** | [Systems Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $130,000–$150,000/yr | Dec 12 |
 | **National Radio Astronomy Observatory** | [Software Engineer II, Build Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-build-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 3 more | $87,000–$106,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=intl-list) | Albuquerque, NM and 3 more | $87,000–$121,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Mgmt Info Systems - BI Developer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/mgmt-info-systems-bi-developer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA and 1 more | $87,390–$105,788/yr year | Dec 11 |
-| **National Radio Astronomy Observatory** | [Systems Engineer](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list) | Charlottesville, VA | $130,000–$150,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [COR - Fiscal - Senior Accountant](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cor-fiscal-senior-accountant?utm_source=github&utm_medium=intl-list) | Dunn Loring, VA and 1 more | $90,000–$110,000/yr | Dec 11 |
 | **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Dec 11 |
 | **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=intl-list) | Wallops Island, VA | $42.48–$70.43/hr | Dec 11 |

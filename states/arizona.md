@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Arizona open to international students"
-description: "17 open space roles in Arizona (Viasat, Solestial, Comtech, Iridium), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "16 open space roles in Arizona (Viasat, Solestial, Iridium, Comtech), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Arizona open to international students
 
-**17 open at 4 companies, most at Viasat, Solestial, Comtech, Iridium. Updated 1 Jan 2027.**
+**16 open at 4 companies, most at Viasat, Solestial, Iridium, Comtech. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/arizona?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -28,5 +28,4 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Solestial** | [PECVD/ PVD Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/pecvd-pvd-process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Oct 22 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Oct 14 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=intl-list) | Tempe, AZ |  | Aug 21 |
-| **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |
 | **Viasat** | [Engineer – Test Data Architecture](https://spacejobs.now/jobs/viasat/engineer-test-data-architecture?utm_source=github&utm_medium=intl-list) | Tempe, AZ | $141,500–$224,000/yr | Jul 21 |

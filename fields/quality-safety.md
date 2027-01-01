@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "71 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Rocketdyne), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "70 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Lockheed Martin, Rocketdyne, NASA Jet Propulsion Laboratory (JPL)), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**71 open at 21 companies, most at AST SpaceMobile, Enjet Aero, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Rocketdyne. Updated 1 Jan 2027.**
+**70 open at 20 companies, most at AST SpaceMobile, Enjet Aero, Lockheed Martin, Rocketdyne, NASA Jet Propulsion Laboratory (JPL). Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -71,7 +71,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Virginia Space** | [Safety and Quality Intern](https://spacejobs.now/jobs/virginia-space/safety-and-quality-intern?utm_source=github&utm_medium=intl-list) | Wallops Island, VA |  | Sep 30 |
 | **Rocketdyne** | [Assembly Inspector (2nd Shift)](https://spacejobs.now/jobs/rocketdyne/assembly-inspector-2nd-shift?utm_source=github&utm_medium=intl-list) | Redmond, WA | $28–$31.25/hr | Sep 29 |
 | **Rocketdyne** | [Associate Manager Quality Engineering](https://spacejobs.now/jobs/rocketdyne/associate-manager-quality-engineering?utm_source=github&utm_medium=intl-list) | Redmond, WA | $84,000–$156,000/yr | Aug 20 |
-| **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list) | Chandler, AZ |  | Aug 11 |
 | **Rocketdyne** | [Dimensional Inspector D](https://spacejobs.now/jobs/rocketdyne/dimensional-inspector-d?utm_source=github&utm_medium=intl-list) | Redmond, WA | $26.20–$56/hr | Aug 4 |
 | **AST SpaceMobile** | [Quality Inspector II, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-ii-2nd-shift-site-2?utm_source=github&utm_medium=intl-list) | Midland, Texas |  | Jul 9 |
 | **Viasat** | [Product Quality Engineer](https://spacejobs.now/jobs/viasat/product-quality-engineer?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $64,500–$101,500/yr | May 28 |

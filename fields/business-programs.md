@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocketdyne** | [HR Business Partner](https://spacejobs.now/jobs/rocketdyne/hr-business-partner?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $140,000–$170,000/yr | Dec 31 |
 | **General Atomics** | [Legal Intern (Year-Round)](https://spacejobs.now/jobs/general-atomics/legal-intern-year-round?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 31 |
 | **Lockheed Martin** | [Aerospace/Project Engineer - Intern](https://spacejobs.now/jobs/lockheed-martin/aerospace-project-engineer-intern?utm_source=github&utm_medium=intl-list) | Stratford, CT | $22.66–$31.67/hr | Dec 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [University Recruiter II](https://spacejobs.now/jobs/jpl/university-recruiter-ii?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $87,984–$107,536/yr | Dec 30 |
@@ -67,7 +68,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Program Management Staff](https://spacejobs.now/jobs/lockheed-martin/program-management-staff?utm_source=github&utm_medium=intl-list) | Louisville, CO | $135,700–$251,900/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [Contracts Specialist, Sr.](https://spacejobs.now/jobs/national-radio-astronomy-observatory/contracts-specialist-sr?utm_source=github&utm_medium=intl-list) | Albuquerque, NM | $87,000–$106,000/yr | Dec 11 |
 | **National Radio Astronomy Observatory** | [COR - Fiscal - Senior Accountant](https://spacejobs.now/jobs/national-radio-astronomy-observatory/cor-fiscal-senior-accountant?utm_source=github&utm_medium=intl-list) | Dunn Loring, VA and 1 more | $90,000–$110,000/yr | Dec 11 |
-| **Aerodyne Industries** | [Ground Systems Support - Scheduler COMET 1126003 (A)](https://spacejobs.now/jobs/aerodyne-industries/ground-systems-support-scheduler-comet-1126003-a?utm_source=github&utm_medium=intl-list) | FL |  | Dec 10 |
 | **Lockheed Martin** | [Project Management & Planning Operations Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-asc-mgr-l4?utm_source=github&utm_medium=intl-list) | Kings Bay Base, GA | $104,900–$194,700/yr | Dec 10 |
 | **Lockheed Martin** | [Subcontract Administration](https://spacejobs.now/jobs/lockheed-martin/subcontract-administration?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 2 more | $67,400–$125,200/yr | Dec 10 |
 | **Lockheed Martin** | [Project Management & Planning Operations Rep Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/project-management-planning-operations-rep-sr-level-3?utm_source=github&utm_medium=intl-list) | King of Prussia, PA and 1 more | $85,300–$178,100/yr | Dec 10 |
@@ -90,7 +90,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Sierra Lobo** | [HR Generalist](https://spacejobs.now/jobs/sierra-lobo/hr-generalist?utm_source=github&utm_medium=intl-list) | Milan, OH |  | Dec 4 |
 | **Infleqtion** | [Director of Program Management Applied Quantum Sensing](https://spacejobs.now/jobs/infleqtion/director-of-program-management-applied-quantum-sensing?utm_source=github&utm_medium=intl-list) | Louisville, Colorado |  | Dec 4 |
 | **BAE Systems** | [Eclipse RF Business and Site Operations Intern/Co-op (Spring 2027)](https://spacejobs.now/jobs/bae-systems-space/eclipse-rf-business-and-site-operations-intern-co-op-spring-2027?utm_source=github&utm_medium=intl-list) | Dallas, TX | $38,500–$52,000/yr | Dec 3 |
-| **Voyager Technologies** | [Senior IT Project Manager](https://spacejobs.now/jobs/voyager/senior-it-project-manager?utm_source=github&utm_medium=intl-list) | Remote (United States) | $125,000–$155,000/yr | Dec 3 |
+| **Voyager Technologies** | [Senior IT Project Manager](https://spacejobs.now/jobs/voyager/senior-it-project-manager?utm_source=github&utm_medium=intl-list) | Remote (United States) | $105,000–$155,000/yr | Dec 3 |
 | **Lockheed Martin** | [Director, Deputy Orion Program Manager](https://spacejobs.now/jobs/lockheed-martin/director-deputy-orion-program-manager?utm_source=github&utm_medium=intl-list) | Highlands Ranch, CO and 1 more | $195,000–$350,000/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner - E2](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-e2?utm_source=github&utm_medium=intl-list) | Titusville, FL and 3 more | $59,900–$139,100/yr | Dec 3 |
 | **Blue Canyon Technologies** | [Business Development Manager II](https://spacejobs.now/jobs/blue-canyon-technologies/business-development-manager-ii?utm_source=github&utm_medium=intl-list) | Boulder, CO | $105,000–$160,000/yr | Dec 3 |

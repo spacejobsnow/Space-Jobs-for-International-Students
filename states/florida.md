@@ -5,7 +5,7 @@ description: "70 open space roles in Florida (Lockheed Martin, AST SpaceMobile, 
 
 # Space jobs in Florida open to international students
 
-**70 open at 10 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 1 Jan 2027.**
+**70 open at 9 companies, most at Lockheed Martin, AST SpaceMobile, Rocketdyne, CACI, Republic Space. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/florida?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -13,6 +13,7 @@ US roles whose posting states no citizenship, export-control or clearance requir
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocketdyne** | [HR Business Partner](https://spacejobs.now/jobs/rocketdyne/hr-business-partner?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $140,000–$170,000/yr | Dec 31 |
 | **Republic Space** | [Sr. Executive Administrative Assistant](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-executive-administrative-assistant?utm_source=github&utm_medium=intl-list) | Merritt Island, FL |  | Dec 29 |
 | **Leonardo DRS** | [Mechanical Engineering Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineering-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
 | **Leonardo DRS** | [Supplier Quality Engineer Intern (Summer 2027)](https://spacejobs.now/jobs/leonardo-drs/supplier-quality-engineer-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Melbourne, FL |  | Dec 27 |
@@ -37,7 +38,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Systems Architect Staff](https://spacejobs.now/jobs/lockheed-martin/systems-architect-staff?utm_source=github&utm_medium=intl-list) | Cape Canaveral, FL | $120,600–$224,000/yr | Dec 11 |
 | **Rocketdyne** | [Senior Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/rocketdyne/senior-specialist-manufacturing-engineer?utm_source=github&utm_medium=intl-list) | Jupiter, FL | $84,000–$156,000/yr | Dec 11 |
 | **ASRC Federal** | [Truck Driver, Light & Transit Control Specialist](https://spacejobs.now/jobs/asrc-federal/truck-driver-light-transit-control-specialist?utm_source=github&utm_medium=intl-list) | Cape Canaveral Space Force Station, FL |  | Dec 11 |
-| **Aerodyne Industries** | [Ground Systems Support - Scheduler COMET 1126003 (A)](https://spacejobs.now/jobs/aerodyne-industries/ground-systems-support-scheduler-comet-1126003-a?utm_source=github&utm_medium=intl-list) | FL |  | Dec 10 |
 | **Lockheed Martin** | [Classified Cyber Security Intern- Orlando, FL](https://spacejobs.now/jobs/lockheed-martin/classified-cyber-security-intern-orlando-fl?utm_source=github&utm_medium=intl-list) | Orlando, FL | $20.14–$28.15/hr | Dec 10 |
 | **Lockheed Martin** | [IT Health Digital Solutions / AI Intern](https://spacejobs.now/jobs/lockheed-martin/it-health-digital-solutions-ai-intern?utm_source=github&utm_medium=intl-list) | Fort Worth, TX and 6 more | $20.14–$28.15/hr | Dec 9 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior - E3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-e3?utm_source=github&utm_medium=intl-list) | FL | $85,300–$158,300/yr | Dec 7 |

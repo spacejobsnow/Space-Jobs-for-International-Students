@@ -1,11 +1,11 @@
 ---
 title: "Software and IT space jobs open to international students (US)"
-description: "123 open software and it roles at US space companies (Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "122 open software and it roles at US space companies (Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Software and IT space jobs open to international students (US)
 
-**123 open at 27 companies, most at Lockheed Martin, Viasat, Lawrence Livermore National Laboratory, Loft Orbital, AST SpaceMobile. Updated 1 Jan 2027.**
+**122 open at 27 companies, most at Lockheed Martin, Viasat, Loft Orbital, Lawrence Livermore National Laboratory, AST SpaceMobile. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/ground-software?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
@@ -85,7 +85,6 @@ US roles whose posting states no citizenship, export-control or clearance requir
 | **Lockheed Martin** | [Scrum Master / Software Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/scrum-master-software-engineer-sr?utm_source=github&utm_medium=intl-list) | King of Prussia, PA | $110,300–$204,900/yr | Nov 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Engineering Applications Software Engineer l](https://spacejobs.now/jobs/jpl/engineering-applications-software-engineer-l?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $93,080–$112,112/yr | Nov 2 |
 | **Lockheed Martin** | [Systems Engineer-IT - E2](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-e2?utm_source=github&utm_medium=intl-list) | Colorado Springs, CO | $70,500–$130,900/yr | Oct 30 |
-| **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
 | **Iridium** | [Network Systems Administrator III](https://spacejobs.now/jobs/iridium/network-systems-administrator-iii?utm_source=github&utm_medium=intl-list) | McLean, VA | $95,000–$125,000/yr | Oct 30 |
 | **Viasat** | [Senior Security Specialist, Vulnerability Management](https://spacejobs.now/jobs/viasat/senior-security-specialist-vulnerability-management?utm_source=github&utm_medium=intl-list) | Carlsbad, CA | $121,000–$191,000/yr | Oct 30 |
 | **Viasat** | [Senior Full Stack Software Engineer](https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list) | Boston, MA | $165,000–$260,500/yr | Oct 30 |

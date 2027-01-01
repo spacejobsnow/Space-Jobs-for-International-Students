@@ -1,17 +1,17 @@
 ---
 title: "Space jobs in California open to international students"
-description: "384 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Observable Space), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "382 open space roles in California (NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in California open to international students
 
-**384 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Observable Space. Updated 1 Jan 2027.**
+**382 open at 28 companies, most at NASA Jet Propulsion Laboratory (JPL), E-Space, Astrolab, Lawrence Livermore National Laboratory, Lockheed Martin. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/california?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
 [All roles](../README.md) · [By field](../README.md#by-field) · [By state](../README.md#by-state)
 
-Jobs 1 to 358 of 384. Part 1, [2](california-2.md)
+Jobs 1 to 358 of 382. Part 1, [2](california-2.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -28,7 +28,6 @@ Jobs 1 to 358 of 384. Part 1, [2](california-2.md)
 | **Leonardo DRS** | [Mechanical Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/mechanical-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $48,436–$62,967/yr | Dec 27 |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://spacejobs.now/jobs/leonardo-drs/embedded-software-engineer-intern?utm_source=github&utm_medium=intl-list) | Goleta, CA | $62,967/yr | Dec 27 |
 | **General Atomics** | [Legal Intern- Summer 2027](https://spacejobs.now/jobs/general-atomics/legal-intern-summer-2027?utm_source=github&utm_medium=intl-list) | San Diego, CA | $39,000–$58,125/yr | Dec 27 |
-| **EnduroSat** | [Senior Systems Engineer](https://spacejobs.now/jobs/endurosat/senior-systems-engineer?utm_source=github&utm_medium=intl-list) | Berlin, Germany and 2 more |  | Dec 27 |
 | **SLAC National Accelerator Laboratory** | [Engineering and Detector Physics Intern (SLAC LCLS), Summer 2027](https://spacejobs.now/jobs/slac-national-accelerator-laboratory/engineering-and-detector-physics-intern-slac-lcls-summer-2027?utm_source=github&utm_medium=intl-list) | Menlo Park, CA |  | Dec 25 |
 | **California Institute of Technology (Caltech)** | [Science and Engineering Research Intern (SURF), Summer 2027](https://spacejobs.now/jobs/caltech/science-and-engineering-research-intern-surf-summer-2027?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $8,354 for 10 weeks | Dec 25 |
 | **Berkeley SETI Research Center, UC Berkeley** | [Radio Astronomy and SETI Research Intern, Summer 2027](https://spacejobs.now/jobs/uc-berkeley-seti/radio-astronomy-and-seti-research-intern-summer-2027?utm_source=github&utm_medium=intl-list) | Berkeley, CA | $13,309 for 10 weeks | Dec 25 |
@@ -220,7 +219,6 @@ Jobs 1 to 358 of 384. Part 1, [2](california-2.md)
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Satellite-based urban CO2 and air pollutant emissions](https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=intl-list) | Pasadena, CA | $83,820/yr | Nov 2 |
 | **Amazon Leo** | [ASIC NPI Planning Manager](https://spacejobs.now/jobs/amazon-leo/asic-npi-planning-manager?utm_source=github&utm_medium=intl-list) | Sunnyvale, California | $213,000–$287,500/yr | Nov 2 |
 | **Lockheed Martin** | [Electronics Engineer V, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v-responsible-engineer?utm_source=github&utm_medium=intl-list) | Sunnyvale, CA and 1 more | $161,300–$299,500/yr | Oct 31 |
-| **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $110,000–$160,000/yr | Oct 30 |
 | **Astrolab** | [Lead Avionics Test Engineer](https://spacejobs.now/jobs/astrolab/lead-avionics-test-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $160,000–$240,000/yr | Oct 30 |
 | **Astrolab** | [Sr. Integration Engineer](https://spacejobs.now/jobs/astrolab/sr-integration-engineer?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $150,000–$200,000/yr | Oct 30 |
 | **Astrolab** | [Electromechanical Engineer (All-Levels)](https://spacejobs.now/jobs/astrolab/electromechanical-engineer-all-levels?utm_source=github&utm_medium=intl-list) | Hawthorne, CA | $100,000–$230,000/yr | Oct 30 |
@@ -373,3 +371,5 @@ Jobs 1 to 358 of 384. Part 1, [2](california-2.md)
 | **E-Space** | [Senior EM/IR Engineer](https://spacejobs.now/jobs/e-space/senior-em-ir-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
 | **E-Space** | [FPGA SoC Embedded Engineer (RTOS, Xilinx/Intel)](https://spacejobs.now/jobs/e-space/fpga-soc-embedded-engineer-rtos-xilinx-intel?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 6 |
 | **E-Space** | [FPGA / VLSI Engineer](https://spacejobs.now/jobs/e-space/fpga-vlsi-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $170,000–$220,000/yr | May 6 |
+| **E-Space** | [Senior DV Engineer](https://spacejobs.now/jobs/e-space/senior-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |
+| **E-Space** | [Staff DV Engineer](https://spacejobs.now/jobs/e-space/staff-dv-engineer?utm_source=github&utm_medium=intl-list) | Santa Clara, CA | $120,000–$220,000/yr | May 5 |

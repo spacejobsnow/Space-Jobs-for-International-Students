@@ -4,6 +4,21 @@
  "updated": "2027-01-01",
  "jobs": [
   {
+   "company": "Rocketdyne",
+   "title": "HR Business Partner",
+   "location": "Jupiter, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$140,000\u2013$170,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://spacejobs.now/jobs/rocketdyne/hr-business-partner?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "General Atomics",
    "title": "Legal Intern (Year-Round)",
    "location": "San Diego, CA",
@@ -477,23 +492,6 @@
    ],
    "posted": "2026-12-27",
    "url": "https://spacejobs.now/jobs/booz-allen/space-systems-engineer-mid?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "EnduroSat",
-   "title": "Senior Systems Engineer",
-   "location": "Berlin, Germany and 2 more",
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "field": "systems-test",
-   "tags": [
-    "f-1-opt-cpt",
-    "in-germany",
-    "in-luxembourg"
-   ],
-   "posted": "2026-12-27",
-   "url": "https://spacejobs.now/jobs/endurosat/senior-systems-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "MIT Lincoln Laboratory",
@@ -3553,6 +3551,19 @@
    "url": "https://spacejobs.now/jobs/blue-canyon-technologies/operations-analytics-engineer-ii?utm_source=github&utm_medium=intl-list"
   },
   {
+   "company": "National Radio Astronomy Observatory",
+   "title": "Systems Engineer",
+   "location": "Charlottesville, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$130,000\u2013$150,000/yr",
+   "field": "systems-test",
+   "tags": [],
+   "posted": "2026-12-12",
+   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Shop Clerk A",
    "location": "Cape Canaveral, FL",
@@ -3701,19 +3712,6 @@
   },
   {
    "company": "National Radio Astronomy Observatory",
-   "title": "Systems Engineer",
-   "location": "Charlottesville, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$130,000\u2013$150,000/yr",
-   "field": "systems-test",
-   "tags": [],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "National Radio Astronomy Observatory",
    "title": "COR - Fiscal - Senior Accountant",
    "location": "Dunn Loring, VA and 1 more",
    "states": [
@@ -3848,36 +3846,6 @@
    ],
    "posted": "2026-12-11",
    "url": "https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "SSL Functional Tech II, Amazon Leo, SSL",
-   "location": "Redmond, Washington",
-   "states": [
-    "WA"
-   ],
-   "pay": "$33.50\u2013$37.50/hr",
-   "field": "manufacturing",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://spacejobs.now/jobs/amazon-leo/ssl-functional-tech-ii-amazon-leo-ssl?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Aerodyne Industries",
-   "title": "Ground Systems Support - Scheduler COMET 1126003 (A)",
-   "location": "FL",
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/ground-systems-support-scheduler-comet-1126003-a?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Lockheed Martin",
@@ -4920,7 +4888,7 @@
    "title": "Senior IT Project Manager",
    "location": "Remote (United States)",
    "states": [],
-   "pay": "$125,000\u2013$155,000/yr",
+   "pay": "$105,000\u2013$155,000/yr",
    "field": "business-programs",
    "tags": [
     "f-1-opt-cpt"
@@ -8319,21 +8287,6 @@
    "url": "https://spacejobs.now/jobs/loft-orbital/it-platform-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
-   "company": "Aerodyne Industries",
-   "title": "Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A",
-   "location": "Huntsville, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": "$70,000\u2013$80,000/yr",
-   "field": "mechanical-structures",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-11-13",
-   "url": "https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=intl-list"
-  },
-  {
    "company": "MMA Design",
    "title": "Quality Engineer",
    "location": "Broomfield, CO",
@@ -10699,21 +10652,6 @@
   },
   {
    "company": "Astrolab",
-   "title": "Sr. Network Engineer",
-   "location": "Hawthorne, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$110,000\u2013$160,000/yr",
-   "field": "ground-software",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Astrolab",
    "title": "Lead Avionics Test Engineer",
    "location": "Hawthorne, CA",
    "states": [
@@ -11285,21 +11223,6 @@
   },
   {
    "company": "Viasat",
-   "title": "Director, Strategy and Integration, Space Infrastructure",
-   "location": "Tempe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$180,500\u2013$285,000/yr",
-   "field": "business-programs",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Viasat",
    "title": "Senior Full Stack Software Engineer",
    "location": "Boston, MA",
    "states": [
@@ -11312,6 +11235,21 @@
    ],
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/viasat/senior-full-stack-software-engineer?utm_source=github&utm_medium=intl-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Director, Strategy and Integration, Space Infrastructure",
+   "location": "Tempe, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$180,500\u2013$285,000/yr",
+   "field": "business-programs",
+   "tags": [
+    "f-1-opt-cpt"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/viasat/director-strategy-and-integration-space-infrastructure?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "Viasat",
@@ -15918,21 +15856,6 @@
    ],
    "posted": "2026-08-11",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/principal-automation-and-ai-operations-engineer?utm_source=github&utm_medium=intl-list"
-  },
-  {
-   "company": "Comtech",
-   "title": "Staff Quality Assurance Engineer",
-   "location": "Chandler, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "field": "quality-safety",
-   "tags": [
-    "f-1-opt-cpt"
-   ],
-   "posted": "2026-08-11",
-   "url": "https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=intl-list"
   },
   {
    "company": "AST SpaceMobile",
