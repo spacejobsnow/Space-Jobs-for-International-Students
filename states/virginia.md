@@ -5,7 +5,7 @@ description: "70 open space roles in Virginia (Iridium, Lockheed Martin, Virgini
 
 # Space jobs in Virginia open to international students
 
-**70 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 31 Dec 2026.**
+**70 open at 15 companies, most at Iridium, Lockheed Martin, Virginia Space, National Radio Astronomy Observatory, Smithsonian National Air and Space Museum. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/virginia?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

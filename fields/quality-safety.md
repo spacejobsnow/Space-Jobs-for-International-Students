@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance space jobs open to international students (US)"
-description: "71 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "71 open quality and mission assurance roles at US space companies (AST SpaceMobile, Enjet Aero, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Rocketdyne), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Quality and mission assurance space jobs open to international students (US)
 
-**71 open at 21 companies, most at AST SpaceMobile, Enjet Aero, NASA Jet Propulsion Laboratory (JPL), Rocketdyne, Lockheed Martin. Updated 31 Dec 2026.**
+**71 open at 21 companies, most at AST SpaceMobile, Enjet Aero, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Rocketdyne. Updated 1 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/quality-safety?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
