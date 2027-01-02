@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal space jobs open to international students (US)"
-description: "74 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, ATI), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "74 open mechanical, structures and thermal roles at US space companies (Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Astrolab), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Mechanical, structures and thermal space jobs open to international students (US)
 
-**74 open at 23 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, ATI. Updated 1 Jan 2027.**
+**74 open at 23 companies, most at Observable Space, NASA Jet Propulsion Laboratory (JPL), E-Space, AST SpaceMobile, Astrolab. Updated 2 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/mechanical-structures?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

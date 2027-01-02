@@ -1,11 +1,11 @@
 ---
 title: "Propulsion space jobs open to international students (US)"
-description: "10 open propulsion roles at US space companies (Blue Canyon Technologies, Lockheed Martin, Rocketdyne, TriVector Services, Barber-Nichols), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "10 open propulsion roles at US space companies (Blue Canyon Technologies, Lockheed Martin, Voyager Technologies, TriVector Services, Barber-Nichols), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Propulsion space jobs open to international students (US)
 
-**10 open at 6 companies, most at Blue Canyon Technologies, Lockheed Martin, Rocketdyne, TriVector Services, Barber-Nichols. Updated 1 Jan 2027.**
+**10 open at 6 companies, most at Blue Canyon Technologies, Lockheed Martin, Voyager Technologies, TriVector Services, Barber-Nichols. Updated 2 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/propulsion?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 

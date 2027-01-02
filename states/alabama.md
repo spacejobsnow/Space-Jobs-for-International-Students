@@ -1,11 +1,11 @@
 ---
 title: "Space jobs in Alabama open to international students"
-description: "31 open space roles in Alabama (Lockheed Martin, Stellar Solutions, TriVector Services, ALL.SPACE, Beyond Gravity), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
+description: "31 open space roles in Alabama (Lockheed Martin, Stellar Solutions, ALL.SPACE, Beyond Gravity, TriVector Services), whose posting states no US citizenship, export-control or clearance requirement, updated daily."
 ---
 
 # Space jobs in Alabama open to international students
 
-**31 open at 6 companies, most at Lockheed Martin, Stellar Solutions, TriVector Services, ALL.SPACE, Beyond Gravity. Updated 1 Jan 2027.**
+**31 open at 6 companies, most at Lockheed Martin, Stellar Solutions, ALL.SPACE, Beyond Gravity, TriVector Services. Updated 2 Jan 2027.**
 
 US roles whose posting states no citizenship, export-control or clearance requirement, read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-non-us-citizens/alabama?utm_source=github&utm_medium=intl-list). Always read the full posting: each role's page says what it states.
 
